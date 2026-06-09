@@ -3,15 +3,225 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{{ bank_label }} Question Maker · Paper Cuts</title>
+    <title>{{ page_title }}</title>
+    <meta name="description" content="{{ page_description }}" />
+    <link
+      rel="icon"
+      type="image/png"
+      href="{{ url_for('static', filename='logo.png') }}"
+    />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap"
     />
     <link
       rel="stylesheet"
       href="{{ url_for('static', filename='styles.css') }}"
     />
+    <style>
+      :root {
+        --builder-bg: #08111f;
+        --builder-bg-deep: #020814;
+        --builder-panel: rgba(11, 20, 35, 0.92);
+        --builder-panel-strong: rgba(15, 27, 45, 0.96);
+        --builder-accent: #38bdf8;
+        --builder-accent-soft: rgba(56, 189, 248, 0.18);
+        --builder-accent-green: #22c55e;
+        --builder-accent-gold: #f59e0b;
+        --builder-accent-rose: #fb7185;
+        --builder-text: #f7fbff;
+        --builder-text-subtle: #9eb0c7;
+        --builder-border: rgba(130, 160, 200, 0.18);
+        --builder-shadow: 0 20px 40px rgba(0, 0, 0, 0.28);
+      }
+      body.page.page--builder {
+        font-family: "Source Sans 3", "Segoe UI", sans-serif;
+        background:
+          radial-gradient(circle at top left, rgba(56, 189, 248, 0.18), transparent 30%),
+          radial-gradient(circle at top right, rgba(251, 113, 133, 0.12), transparent 24%),
+          linear-gradient(180deg, var(--builder-bg), var(--builder-bg-deep));
+        color: var(--builder-text);
+      }
+      .shell {
+        width: min(1240px, 92vw);
+        padding-top: 36px;
+      }
+      .hero,
+      .stats-card,
+      .module {
+        position: relative;
+        overflow: hidden;
+        box-shadow: var(--builder-shadow);
+      }
+      .hero::before,
+      .stats-card::before,
+      .module::before {
+        content: "";
+        position: absolute;
+        inset: 0 auto auto 0;
+        width: 100%;
+        height: 4px;
+      }
+      .hero {
+        background:
+          linear-gradient(160deg, rgba(22, 42, 68, 0.95), rgba(9, 18, 31, 0.98)),
+          var(--builder-panel);
+        border: 1px solid rgba(115, 154, 203, 0.24);
+        padding: clamp(30px, 4vw, 42px);
+      }
+      .hero::before {
+        background: linear-gradient(90deg, var(--builder-accent), var(--builder-accent-rose), var(--builder-accent-gold));
+      }
+      .stats-card {
+        background:
+          linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent 18%),
+          var(--builder-panel-strong);
+        border: 1px solid var(--builder-border);
+      }
+      .stats-card::before {
+        background: linear-gradient(90deg, var(--builder-accent-green), transparent 72%);
+      }
+      .module {
+        background:
+          linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent 18%),
+          var(--builder-panel-strong);
+        border: 1px solid var(--builder-border);
+        border-radius: 22px;
+      }
+      .module--builder::before {
+        background: linear-gradient(90deg, var(--builder-accent), transparent 72%);
+      }
+      .module--preview::before {
+        background: linear-gradient(90deg, var(--builder-accent-gold), transparent 72%);
+      }
+      .module--feedback::before {
+        background: linear-gradient(90deg, var(--builder-accent-rose), transparent 72%);
+      }
+      .hero__title,
+      .module__title,
+      .pdf-card__title,
+      .selection-planner__header h3,
+      .title-page h3,
+      .topic-selector h3,
+      .section-heading h3 {
+        font-family: "Space Grotesk", sans-serif;
+        letter-spacing: -0.03em;
+      }
+      .hero__eyebrow,
+      .module__label {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        width: fit-content;
+        padding: 6px 12px;
+        border-radius: 999px;
+        font-size: 0.76rem;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+      .hero__eyebrow {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        color: var(--builder-text-subtle);
+      }
+      .hero__title {
+        margin-top: 16px;
+      }
+      .hero__subtitle,
+      .module__caption,
+      .module__meta,
+      .stats-card__hint,
+      .section-heading__hint {
+        color: var(--builder-text-subtle);
+      }
+      .module__label {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        color: var(--builder-text-subtle);
+      }
+      .bank-switcher__option {
+        background: rgba(255, 255, 255, 0.03);
+        border-color: rgba(255, 255, 255, 0.08);
+      }
+      .bank-switcher__option.is-active {
+        background: rgba(56, 189, 248, 0.18);
+        border-color: rgba(56, 189, 248, 0.45);
+        box-shadow: inset 0 0 0 1px rgba(56, 189, 248, 0.3);
+      }
+      .tab-buttons {
+        background: rgba(255, 255, 255, 0.04);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+      }
+      .tab-button.active {
+        background: linear-gradient(135deg, rgba(56, 189, 248, 0.2), rgba(20, 184, 166, 0.2));
+        box-shadow: inset 0 0 0 1px rgba(56, 189, 248, 0.34);
+      }
+      .tab-panel {
+        background: rgba(7, 12, 22, 0.68);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 18px;
+      }
+      .manual-search,
+      .title-page,
+      .pdf-layout,
+      .topic-selector,
+      .selection-planner,
+      .pdf-card,
+      .form--stacked {
+        background: rgba(7, 12, 22, 0.56);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 18px;
+        padding: 18px;
+      }
+      .points-bar {
+        background: rgba(255, 255, 255, 0.04);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 16px;
+        padding: 12px 16px;
+      }
+      .pdf-layout {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+      .pdf-layout__hint {
+        margin: 0;
+        color: var(--builder-text-subtle);
+        font-size: 0.92rem;
+      }
+      .btn--primary {
+        background: linear-gradient(135deg, #38bdf8, #14b8a6);
+        color: #061020;
+      }
+      .btn--ghost {
+        background: rgba(255, 255, 255, 0.04);
+        border-color: rgba(255, 255, 255, 0.08);
+      }
+      .stats-card__item,
+      .topic-chip,
+      .topic-checkbox,
+      .search-hint {
+        background: rgba(255, 255, 255, 0.04);
+        border-color: rgba(255, 255, 255, 0.08);
+      }
+      @media (max-width: 720px) {
+        .module,
+        .hero,
+        .stats-card {
+          border-radius: 18px;
+        }
+        .manual-search,
+        .title-page,
+        .pdf-layout,
+        .topic-selector,
+        .selection-planner,
+        .pdf-card,
+        .form--stacked {
+          padding: 14px;
+        }
+      }
+    </style>
   </head>
   <body
     class="page page--builder"
@@ -28,7 +238,18 @@
     <div class="shell">
       <div class="top-panel">
         <header class="hero">
-          <div class="hero__eyebrow">Paper Cuts</div>
+          <div class="hero__brand">
+            <div class="hero__eyebrow">Question bank builder</div>
+            <img
+              src="{{ url_for('static', filename='logo.png') }}"
+              alt="Paper Cuts logo"
+              class="hero__logo"
+              width="96"
+              height="96"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
           <h1 class="hero__title">{{ bank_label }}</h1>
           <p class="hero__subtitle">
             You can create your paper manually, search by keywords to find
@@ -77,18 +298,14 @@
                 randomTabPanel.scrollIntoView({ behavior: "smooth" });
               }
             </script>
-            <a class="btn btn--ghost" href="{{ review_url }}">
-              Review image deck
-            </a>
           </div>
         </header>
 
-        {% set topic_list = topics | list %}
         <aside class="stats-card glass" aria-label="Available points by topic">
           <h2 class="stats-card__title">Key totals</h2>
           <p class="stats-card__hint">Six busiest topics at a glance.</p>
           <div class="stats-card__grid">
-            {% for topic in topic_list[:6] %}
+            {% for topic in top_topics[:6] %}
             <div class="stats-card__item">
               <span class="stats-card__topic">{{ topic }}</span>
               <span class="stats-card__points"
@@ -97,7 +314,7 @@
             </div>
             {% endfor %}
           </div>
-          {% if topic_list|length > 6 %}
+          {% if top_topics|length > 6 %}
           <a class="stats-card__more" href="#manualTotals"
             >View full breakdown →</a
           >
@@ -124,7 +341,7 @@
       </nav>
 
       <main class="workspace">
-        <section class="module glass">
+        <section class="module module--builder glass">
           <div class="module__header">
             <div class="module__label">Question builder</div>
             <h2 class="module__title">
@@ -270,6 +487,13 @@
                   </div>
                 </section>
 
+                <section class="pdf-layout">
+                  <h3>PDF layout</h3>
+                  <p class="pdf-layout__hint">
+                    PDF layout currently uses the default rendering settings.
+                  </p>
+                </section>
+
                 {% for topic in topics %}
                 <input type="hidden" name="topics" value="{{ topic }}" />
                 {% endfor %}
@@ -309,6 +533,50 @@
                   </div>
                   <div class="points-bar__right"></div>
                 </div>
+
+                <div
+                  id="selectionPlanner"
+                  class="selection-planner is-hidden"
+                  aria-live="polite"
+                >
+                  <div class="selection-planner__header">
+                    <div>
+                      <h3>Question order</h3>
+                      <p>
+                        Use the arrows to fine-tune the order before you
+                        generate another PDF.
+                      </p>
+                    </div>
+                    <div class="planner-actions">
+                      <button
+                        type="button"
+                        class="btn btn--ghost selection-clear"
+                        id="clearSelectionButton"
+                      >
+                        Unselect all
+                      </button>
+                      <button
+                        type="button"
+                        class="btn btn--ghost download-summary"
+                        id="downloadSummaryButton"
+                        disabled
+                        title="Download the most recent question list"
+                      >
+                        Download summary
+                      </button>
+                      <button
+                        type="button"
+                        class="btn btn--ghost usage-reset"
+                        id="usageResetButton"
+                      >
+                        Reset usage
+                      </button>
+                    </div>
+                  </div>
+                  <ol id="selectedList" class="selection-planner__list"></ol>
+                </div>
+
+                <div id="selectedOrderInputs" aria-hidden="true"></div>
 
                 <div id="allQuestionGroups" class="all-question-groups"></div>
 
@@ -441,6 +709,13 @@
                   </div>
                 </section>
 
+                <section class="pdf-layout">
+                  <h3>PDF layout</h3>
+                  <p class="pdf-layout__hint">
+                    PDF layout currently uses the default rendering settings.
+                  </p>
+                </section>
+
                 <div class="form-actions">
                   <input
                     type="submit"
@@ -454,7 +729,7 @@
         </section>
 
         <section
-          class="module glass {% if not (question_pdf_url and answer_pdf_url) %}is-hidden{% endif %}"
+          class="module module--preview glass {% if not (question_pdf_url and answer_pdf_url) %}is-hidden{% endif %}"
           id="previewSection"
         >
           <div class="module__header">
@@ -490,7 +765,7 @@
           </div>
         </section>
 
-        <section class="module glass">
+        <section class="module module--feedback glass">
           <div class="module__header">
             <div class="module__label">Feedback loop</div>
             <h2 class="module__title">Log any issues or improvement ideas.</h2>
@@ -549,6 +824,7 @@
           }
         });
       });
+
     </script>
 
     <script>
@@ -594,15 +870,435 @@
       let searchTimeout = null;
       const bankData = {
         id: document.body?.dataset.bankId || "",
+        label: document.body?.dataset.bankLabel || "",
         imageBase: document.body?.dataset.imageBase || "",
         questionsBase: document.body?.dataset.questionsBase || "",
         searchUrl: document.body?.dataset.searchUrl || "",
       };
-      const questionsBase = bankData.questionsBase
-        ? bankData.questionsBase.endsWith("/")
-          ? bankData.questionsBase
-          : `${bankData.questionsBase}/`
-        : "/get_questions/";
+      const questionsBase = (() => {
+        const raw = (bankData.questionsBase || "").trim();
+        if (raw) {
+          return raw.replace(/\/+$/, "");
+        }
+        if (bankData.id) {
+          return `/bank/${encodeURIComponent(bankData.id)}/get_questions`;
+        }
+        return "/get_questions";
+      })();
+
+      const selectionPlannerEl = document.getElementById("selectionPlanner");
+      const selectionListEl = document.getElementById("selectedList");
+      const selectionInputsEl = document.getElementById("selectedOrderInputs");
+      const selectionStorageKey = bankData.id
+        ? `qb_manual_selection_${bankData.id}`
+        : null;
+      let isRestoringSelection = false;
+      const usageStorageKey = bankData.id
+        ? `qb_usage_${bankData.id}_v1`
+        : null;
+      let usageData = loadUsageData();
+      const summaryButton = document.getElementById("downloadSummaryButton");
+
+      const escapeSelector = (value) => {
+        if (window.CSS?.escape) {
+          return window.CSS.escape(value);
+        }
+        return String(value || "").replace(/["\\]/g, "\\$&");
+      };
+
+      const findCheckboxByKey = (key) => {
+        if (!key) {
+          return null;
+        }
+        const selector = `.question-checkbox[data-selection-key="${escapeSelector(
+          key
+        )}"]`;
+        return document.querySelector(selector);
+      };
+
+      function loadUsageData() {
+        if (!usageStorageKey || !window.localStorage) {
+          return {};
+        }
+        try {
+          const raw = window.localStorage.getItem(usageStorageKey);
+          if (!raw) {
+            return {};
+          }
+          const parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === "object") {
+            return parsed;
+          }
+        } catch (error) {
+          console.warn("Unable to load usage data", error);
+        }
+        return {};
+      }
+
+      function persistUsageData() {
+        if (!usageStorageKey || !window.localStorage) {
+          return;
+        }
+        try {
+          window.localStorage.setItem(
+            usageStorageKey,
+            JSON.stringify(usageData)
+          );
+        } catch (error) {
+          console.warn("Unable to save usage data", error);
+        }
+      }
+
+      function recordUsage(groupKeys) {
+        if (!Array.isArray(groupKeys) || !groupKeys.length) {
+          return;
+        }
+        const today = new Date().toISOString().slice(0, 10);
+        groupKeys.forEach((gkey) => {
+          if (!gkey) {
+            return;
+          }
+          const entry = usageData[gkey] || { count: 0, history: [] };
+          entry.count += 1;
+          entry.last_used = today;
+          const history = [today, ...(entry.history || [])].filter(
+            (value, index, array) => array.indexOf(value) === index
+          );
+          entry.history = history.slice(0, 6);
+          usageData[gkey] = entry;
+        });
+        persistUsageData();
+        refreshAllUsageBadges();
+      }
+
+      function clearManualSelection() {
+        document
+          .querySelectorAll(".question-checkbox:checked")
+          .forEach((checkbox) => {
+            checkbox.checked = false;
+            checkbox.dispatchEvent(new Event("change", { bubbles: true }));
+          });
+        selectedTopics.clear();
+        document
+          .querySelectorAll(".topic-checkbox input[type='checkbox']")
+          .forEach((topicCheckbox) => {
+            topicCheckbox.checked = false;
+            const topicDiv = document.getElementById(
+              `topic_questions_${topicCheckbox.value}`
+            );
+            if (topicDiv) {
+              topicDiv.classList.add("topic-hidden");
+              topicDiv.style.display = "none";
+            }
+          });
+        updateSelectedPoints();
+        updateGenerateVisibility();
+        setTimeout(() => {
+          if (summaryButton) {
+            summaryButton.disabled = true;
+            summaryButton.removeAttribute("data-pending-summary");
+          }
+        }, 0);
+      }
+
+      function resetUsageData() {
+        usageData = {};
+        persistUsageData();
+        refreshAllUsageBadges();
+      }
+
+      function getGroupKey(groupDiv) {
+        return groupDiv?.dataset.groupKey || null;
+      }
+
+      function refreshGroupUsageBadge(groupDiv) {
+        if (!groupDiv) {
+          return;
+        }
+        const badge = groupDiv.querySelector(".usage-badge");
+        if (!badge) {
+          return;
+        }
+        const groupKey = getGroupKey(groupDiv);
+        const entry = groupKey ? usageData[groupKey] : null;
+        if (entry?.count) {
+          badge.textContent = `${entry.count}× used`;
+          const uniqueDates = (entry.history || [])
+            .slice()
+            .sort()
+            .reverse()
+            .slice(0, 4);
+          badge.title = uniqueDates.length
+            ? `Last used: ${uniqueDates.join(", ")}`
+            : "Used previously";
+          badge.classList.remove("usage-badge--empty");
+        } else {
+          badge.textContent = "Unused";
+          badge.title = "Not used yet";
+          badge.classList.add("usage-badge--empty");
+        }
+      }
+
+      function refreshAllUsageBadges() {
+        document
+          .querySelectorAll(".question-group[data-group-key]")
+          .forEach((groupDiv) => refreshGroupUsageBadge(groupDiv));
+      }
+
+      function buildSelectionSummary(groupKeys) {
+        if (!Array.isArray(groupKeys) || !groupKeys.length) {
+          return "";
+        }
+        const lines = [];
+        if (bankData.label) {
+          lines.push(`Bank: ${bankData.label}`);
+        }
+        lines.push(`Generated: ${new Date().toLocaleString()}`);
+        lines.push("");
+
+        groupKeys.forEach((key, index) => {
+          const checkbox = findCheckboxByKey(key);
+          if (!checkbox) {
+            return;
+          }
+          const topic = checkbox.dataset.topicName || "Topic";
+          const label = checkbox.dataset.groupLabel || `Group`;
+          const points = checkbox.dataset.points || "";
+          const tags = checkbox.dataset.tagSummary || "";
+          const groupDiv = checkbox.closest(".question-group");
+          let questionIds = [];
+          try {
+            questionIds = JSON.parse(groupDiv?.dataset.questionIds || "[]");
+          } catch (error) {
+            questionIds = [];
+          }
+          lines.push(`Q${index + 1}: ${topic} — ${label}`);
+          if (points) {
+            lines.push(`  Points: ${points}`);
+          }
+          lines.push(
+            `  Questions: ${questionIds.length ? questionIds.join(", ") : "n/a"}`
+          );
+          lines.push(`  Tags: ${tags || "None"}`);
+          lines.push("");
+        });
+
+        return lines.join("\n");
+      }
+
+      function downloadSelectionSummary(groupKeys) {
+        const content = buildSelectionSummary(groupKeys);
+        if (!content.trim()) {
+          return;
+        }
+        const stamp = new Date().toISOString().replace(/[-:T]/g, "").slice(0, 15);
+        const filename = `paper_${bankData.id || "bank"}_${stamp}.txt`;
+        const blob = new Blob([content], { type: "text/plain" });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement("a");
+        link.href = url;
+        link.download = filename;
+        document.body.appendChild(link);
+        link.click();
+        setTimeout(() => {
+          document.body.removeChild(link);
+          URL.revokeObjectURL(url);
+        }, 100);
+      }
+
+      const selectionSummary = (() => {
+        const order = [];
+        const meta = new Map();
+
+        const buildInfo = (checkbox) => ({
+          key: checkbox.dataset.selectionKey,
+          topic: checkbox.dataset.topicName || "Topic",
+          title:
+            checkbox.dataset.groupLabel ||
+            `Question ${checkbox.dataset.orderIndex || ""}`,
+          points: Number(checkbox.dataset.points || 0),
+          questions: checkbox.dataset.questionSummary || "",
+          tags: checkbox.dataset.tagSummary || "",
+        });
+
+        const toggleVisibility = () => {
+          if (!selectionPlannerEl) {
+            return;
+          }
+          if (order.length) {
+            selectionPlannerEl.classList.remove("is-hidden");
+          } else {
+            selectionPlannerEl.classList.add("is-hidden");
+          }
+        };
+
+        const syncInputs = () => {
+          if (!selectionInputsEl) {
+            return;
+          }
+          selectionInputsEl.innerHTML = "";
+          order.forEach((key) => {
+            const input = document.createElement("input");
+            input.type = "hidden";
+            input.name = "selected_questions";
+            input.value = key;
+            selectionInputsEl.appendChild(input);
+          });
+        };
+
+        const renderList = () => {
+          if (!selectionListEl) {
+            return;
+          }
+          selectionListEl.innerHTML = "";
+          order.forEach((key, index) => {
+            const data = meta.get(key);
+            if (!data) {
+              return;
+            }
+            const item = document.createElement("li");
+            item.className = "selection-item";
+            item.dataset.key = key;
+
+            const infoWrap = document.createElement("div");
+            infoWrap.className = "selection-item__info";
+
+            const headline = document.createElement("div");
+            headline.className = "selection-item__headline";
+
+            const orderLabel = document.createElement("span");
+            orderLabel.className = "selection-item__index";
+            orderLabel.textContent = `${index + 1}.`;
+
+            const topicLabel = document.createElement("span");
+            topicLabel.className = "selection-item__topic";
+            topicLabel.textContent = data.topic;
+
+            const titleLabel = document.createElement("span");
+            titleLabel.className = "selection-item__title";
+            titleLabel.textContent = data.title;
+
+            headline.append(orderLabel, topicLabel, titleLabel);
+            infoWrap.appendChild(headline);
+
+            const metaLine = document.createElement("div");
+            metaLine.className = "selection-item__meta";
+            const detailBits = [
+              `${data.points || 0} pts`,
+              data.questions,
+              data.tags,
+            ].filter((text) => text && text.trim());
+            metaLine.textContent = detailBits.join(" • ");
+            infoWrap.appendChild(metaLine);
+
+            const actions = document.createElement("div");
+            actions.className = "selection-item__actions";
+
+            const upBtn = document.createElement("button");
+            upBtn.type = "button";
+            upBtn.className = "selection-item__btn";
+            upBtn.dataset.selectionAction = "move-up";
+            upBtn.dataset.key = key;
+            upBtn.setAttribute("aria-label", "Move up");
+            upBtn.textContent = "↑";
+            if (index === 0) {
+              upBtn.disabled = true;
+            }
+
+            const downBtn = document.createElement("button");
+            downBtn.type = "button";
+            downBtn.className = "selection-item__btn";
+            downBtn.dataset.selectionAction = "move-down";
+            downBtn.dataset.key = key;
+            downBtn.setAttribute("aria-label", "Move down");
+            downBtn.textContent = "↓";
+            if (index === order.length - 1) {
+              downBtn.disabled = true;
+            }
+
+            const removeBtn = document.createElement("button");
+            removeBtn.type = "button";
+            removeBtn.className = "selection-item__btn";
+            removeBtn.dataset.selectionAction = "remove";
+            removeBtn.dataset.key = key;
+            removeBtn.setAttribute("aria-label", "Remove");
+            removeBtn.textContent = "✕";
+
+            actions.append(upBtn, downBtn, removeBtn);
+            item.append(infoWrap, actions);
+            selectionListEl.appendChild(item);
+          });
+        };
+
+        const persist = () => {
+          if (!selectionStorageKey || !window.sessionStorage) {
+            return;
+          }
+          if (isRestoringSelection) {
+            return;
+          }
+          try {
+            if (!order.length) {
+              window.sessionStorage.removeItem(selectionStorageKey);
+            } else {
+              window.sessionStorage.setItem(
+                selectionStorageKey,
+                JSON.stringify({ order: [...order] })
+              );
+            }
+          } catch (error) {
+            console.warn("Unable to persist manual selection", error);
+          }
+        };
+
+        const sync = () => {
+          renderList();
+          syncInputs();
+          toggleVisibility();
+          persist();
+        };
+
+        return {
+          addFromCheckbox(checkbox) {
+            const key = checkbox.dataset.selectionKey;
+            if (!key) {
+              return;
+            }
+            if (!order.includes(key)) {
+              order.push(key);
+            }
+            meta.set(key, buildInfo(checkbox));
+            sync();
+          },
+          removeKey(key) {
+            const idx = order.indexOf(key);
+            if (idx !== -1) {
+              order.splice(idx, 1);
+            }
+            meta.delete(key);
+            sync();
+          },
+          move(key, offset) {
+            const idx = order.indexOf(key);
+            if (idx === -1) {
+              return;
+            }
+            const next = idx + offset;
+            if (next < 0 || next >= order.length) {
+              return;
+            }
+            const [item] = order.splice(idx, 1);
+            order.splice(next, 0, item);
+            sync();
+          },
+          forcePersist() {
+            persist();
+          },
+          getOrder() {
+            return [...order];
+          },
+        };
+      })();
 
       function hasAnyGroupSelected() {
         return (
@@ -618,7 +1314,157 @@
         }
       }
 
+      function refreshTopicSelectionActions(topicDiv) {
+        if (!topicDiv) {
+          return;
+        }
+        const groupCheckboxes = Array.from(
+          topicDiv.querySelectorAll(".question-checkbox")
+        );
+        const selectedCount = groupCheckboxes.filter(
+          (checkbox) => checkbox.checked
+        ).length;
+        const selectAllButton = topicDiv.querySelector(
+          '[data-topic-selection-action="select"]'
+        );
+        const clearButton = topicDiv.querySelector(
+          '[data-topic-selection-action="clear"]'
+        );
+
+        if (selectAllButton) {
+          selectAllButton.disabled =
+            !groupCheckboxes.length || selectedCount === groupCheckboxes.length;
+        }
+        if (clearButton) {
+          clearButton.disabled = selectedCount === 0;
+        }
+      }
+
+      function setTopicGroupSelection(topicDiv, checked) {
+        if (!topicDiv) {
+          return;
+        }
+        topicDiv.querySelectorAll(".question-checkbox").forEach((checkbox) => {
+          if (checkbox.checked === checked) {
+            return;
+          }
+          checkbox.checked = checked;
+          checkbox.dispatchEvent(new Event("change", { bubbles: true }));
+        });
+        refreshTopicSelectionActions(topicDiv);
+      }
+
       window.updateManualGenerate = updateGenerateVisibility;
+
+      document.addEventListener("change", (event) => {
+        const target = event.target;
+        if (!target || !target.classList) {
+          return;
+        }
+        if (!target.classList.contains("question-checkbox")) {
+          return;
+        }
+        const key = target.dataset.selectionKey;
+        if (!key) {
+          return;
+        }
+        if (target.checked) {
+          selectionSummary.addFromCheckbox(target);
+        } else {
+          selectionSummary.removeKey(key);
+        }
+        refreshTopicSelectionActions(target.closest(".topic-questions"));
+        updateGenerateVisibility();
+      });
+
+      document.addEventListener("click", (event) => {
+        const topicSelectionButton = event.target.closest(
+          "[data-topic-selection-action]"
+        );
+        if (topicSelectionButton) {
+          const topicDiv = topicSelectionButton.closest(".topic-questions");
+          setTopicGroupSelection(
+            topicDiv,
+            topicSelectionButton.dataset.topicSelectionAction === "select"
+          );
+          return;
+        }
+
+        const button = event.target.closest("[data-selection-action]");
+        if (!button) {
+          return;
+        }
+        const action = button.dataset.selectionAction;
+        const key = button.dataset.key;
+        if (!action || !key) {
+          return;
+        }
+        if (action === "move-up") {
+          selectionSummary.move(key, -1);
+        } else if (action === "move-down") {
+          selectionSummary.move(key, 1);
+        } else if (action === "remove") {
+          const checkbox = findCheckboxByKey(key);
+          if (checkbox) {
+            checkbox.checked = false;
+            checkbox.dispatchEvent(new Event("change", { bubbles: true }));
+          }
+        }
+      });
+
+      const usageResetButton = document.getElementById("usageResetButton");
+      if (usageResetButton) {
+        usageResetButton.addEventListener("click", () => {
+          if (
+            window.confirm(
+              "Reset the usage tracker for this bank on this device?"
+            )
+          ) {
+            resetUsageData();
+          }
+        });
+      }
+
+      const clearSelectionButton = document.getElementById(
+        "clearSelectionButton"
+      );
+      if (clearSelectionButton) {
+        clearSelectionButton.addEventListener("click", () => {
+          if (
+            window.confirm(
+              "Unselect all topics and question groups for this paper?"
+            )
+          ) {
+            clearManualSelection();
+          }
+        });
+      }
+
+      if (summaryButton) {
+        summaryButton.addEventListener("click", () => {
+          if (summaryButton.disabled) {
+            return;
+          }
+          let stored = [];
+          try {
+            stored = JSON.parse(summaryButton.dataset.pendingSummary || "[]");
+          } catch (error) {
+            stored = [];
+          }
+          if (!stored.length) {
+            stored = Array.from(
+              document.querySelectorAll(".question-checkbox:checked")
+            ).map((checkbox) => checkbox.dataset.selectionKey);
+          }
+          if (stored.length) {
+            downloadSelectionSummary(stored);
+            summaryButton.disabled = true;
+            summaryButton.removeAttribute("data-pending-summary");
+          }
+        });
+      }
+
+      refreshAllUsageBadges();
 
       async function loadQuestionsForTopic(checkbox) {
         const topic = checkbox.value;
@@ -630,6 +1476,8 @@
           if (existing) {
             existing.classList.remove("topic-hidden");
             existing.style.display = "";
+            setTopicQuestionsExpanded(topic, true);
+            refreshTopicSelectionActions(existing);
             updateSelectedPoints();
             updateGenerateVisibility();
             return;
@@ -657,8 +1505,9 @@
 
         try {
           const response = await fetch(
-            `${questionsBase}${encodeURIComponent(topic)}`
+            `${questionsBase}?topic=${encodeURIComponent(topic)}`
           );
+
           const groups = await response.json();
 
           const topicDiv = document.createElement("div");
@@ -667,14 +1516,49 @@
 
           const topicHeader = document.createElement("div");
           topicHeader.className = "topic-header";
-          topicHeader.innerHTML = `
-            <div class="topic-title-row">
-              <h3>${topic}</h3>
-              <button type="button" class="collapse-button" onclick="toggleTopicQuestions('${topic}')">
-                Collapse ▼
-              </button>
-            </div>
-          `;
+          const topicTitleRow = document.createElement("div");
+          topicTitleRow.className = "topic-title-row";
+          const topicTitle = document.createElement("h3");
+          topicTitle.textContent = topic;
+          const topicActions = document.createElement("div");
+          topicActions.className = "topic-actions";
+
+          const selectAllButton = document.createElement("button");
+          selectAllButton.type = "button";
+          selectAllButton.className =
+            "collapse-button topic-selection-button";
+          selectAllButton.dataset.topicSelectionAction = "select";
+          selectAllButton.textContent = "Select all";
+
+          const clearTopicButton = document.createElement("button");
+          clearTopicButton.type = "button";
+          clearTopicButton.className =
+            "collapse-button topic-selection-button";
+          clearTopicButton.dataset.topicSelectionAction = "clear";
+          clearTopicButton.textContent = "Clear topic";
+
+          const collapseButton = document.createElement("button");
+          collapseButton.type = "button";
+          collapseButton.className =
+            "collapse-button topic-collapse-button";
+          collapseButton.dataset.topicCollapse = "true";
+          collapseButton.setAttribute(
+            "aria-controls",
+            `${topic}_questions_container`
+          );
+          collapseButton.setAttribute("aria-expanded", "true");
+          collapseButton.textContent = "Collapse";
+          collapseButton.addEventListener("click", () =>
+            toggleTopicQuestions(topic)
+          );
+
+          topicActions.append(
+            selectAllButton,
+            clearTopicButton,
+            collapseButton
+          );
+          topicTitleRow.append(topicTitle, topicActions);
+          topicHeader.appendChild(topicTitleRow);
           topicDiv.appendChild(topicHeader);
 
           const questionsContainer = document.createElement("div");
@@ -685,13 +1569,30 @@
             const groupDiv = document.createElement("div");
             groupDiv.className = "question-group";
 
+            const questionIds = (group.questions || [])
+              .map((q) => q.question_id)
+              .filter((id) => !!id);
+            groupDiv.dataset.questionIds = JSON.stringify(questionIds);
+
+            const selectionKey = `${topic}|${groupIndex}`;
+            groupDiv.dataset.groupKey = selectionKey;
             const questionCheckbox = document.createElement("input");
             questionCheckbox.type = "checkbox";
-            questionCheckbox.name = "selected_questions";
-            questionCheckbox.value = `${topic}|${groupIndex}`;
+            questionCheckbox.value = selectionKey;
             questionCheckbox.id = `${topic}_group_${groupIndex}`;
             questionCheckbox.className = "question-checkbox";
             questionCheckbox.dataset.points = group.total_points || 0;
+            questionCheckbox.dataset.selectionKey = selectionKey;
+            questionCheckbox.dataset.topicName = topic;
+            questionCheckbox.dataset.groupLabel =
+              group.group_id || `Question ${groupIndex + 1}`;
+            questionCheckbox.dataset.orderIndex = String(groupIndex + 1);
+            const summaryIds =
+              questionIds.length > 3
+                ? `${questionIds.slice(0, 3).join(", ")}...`
+                : questionIds.join(", ");
+            questionCheckbox.dataset.questionSummary = summaryIds;
+            questionCheckbox.dataset.tagSummary = (group.tags || []).join(", ");
 
             const label = document.createElement("label");
             label.htmlFor = `${topic}_group_${groupIndex}`;
@@ -716,6 +1617,15 @@
                   .join("")}
               </div>
             `;
+
+            const questionHeader = label.querySelector(".question-header");
+            if (questionHeader) {
+              const usageBadge = document.createElement("span");
+              usageBadge.className = "usage-badge usage-badge--empty";
+              usageBadge.textContent = "Unused";
+              usageBadge.title = "Not used yet";
+              questionHeader.appendChild(usageBadge);
+            }
 
             const galleryTrigger = document.createElement("button");
             galleryTrigger.type = "button";
@@ -803,6 +1713,8 @@
 
           topicDiv.appendChild(questionsContainer);
           allQuestionGroups.appendChild(topicDiv);
+          refreshTopicSelectionActions(topicDiv);
+          refreshAllUsageBadges();
         } catch (error) {
           console.error("Error loading questions:", error);
         }
@@ -847,6 +1759,8 @@
         } else if (!document.getElementById(`topic_questions_${topic}`)) {
           await loadQuestionsForTopic(topicCheckbox);
         }
+
+        setTopicQuestionsExpanded(topic, true);
       }
 
       async function performQuestionSearch(term) {
@@ -936,21 +1850,113 @@
         });
       });
 
+      function setTopicQuestionsExpanded(topic, expanded) {
+        const container = document.getElementById(
+          `${topic}_questions_container`
+        );
+        if (!container) return;
+
+        const button =
+          container
+            .closest(".topic-questions")
+            ?.querySelector("[data-topic-collapse]");
+
+        container.style.display = expanded ? "flex" : "none";
+
+        if (!button) return;
+
+        button.textContent = expanded ? "Collapse" : "Expand";
+        button.setAttribute("aria-expanded", String(expanded));
+      }
+
       function toggleTopicQuestions(topic) {
         const container = document.getElementById(
           `${topic}_questions_container`
         );
-        const button =
-          container.previousElementSibling.querySelector(".collapse-button");
+        if (!container) return;
 
-        if (container.style.display === "none") {
-          container.style.display = "flex";
-          button.innerHTML = "Collapse ▼";
-        } else {
-          container.style.display = "none";
-          button.innerHTML = "Expand ▲";
-        }
+        setTopicQuestionsExpanded(
+          topic,
+          container.style.display === "none"
+        );
       }
+
+      async function restoreSelectionFromStorage() {
+        if (!selectionStorageKey || !window.sessionStorage) {
+          return;
+        }
+
+        let raw;
+        try {
+          raw = window.sessionStorage.getItem(selectionStorageKey);
+        } catch (error) {
+          console.warn("Unable to access saved selection state", error);
+          return;
+        }
+
+        if (!raw) {
+          return;
+        }
+
+        let saved;
+        try {
+          saved = JSON.parse(raw);
+        } catch (error) {
+          console.warn("Invalid saved selection data", error);
+          return;
+        }
+
+        const savedOrder = Array.isArray(saved?.order) ? saved.order : [];
+        if (!savedOrder.length) {
+          return;
+        }
+
+        const topicsToLoad = Array.from(
+          new Set(
+            savedOrder
+              .map((entry) =>
+                typeof entry === "string" ? entry.split("|")[0] : null
+              )
+              .filter(Boolean)
+          )
+        );
+
+        isRestoringSelection = true;
+
+        for (const topicName of topicsToLoad) {
+          const topicCheckbox = document.getElementById(`topic_${topicName}`);
+          if (!topicCheckbox) {
+            continue;
+          }
+          if (!topicCheckbox.checked) {
+            topicCheckbox.checked = true;
+            try {
+              await loadQuestionsForTopic(topicCheckbox);
+            } catch (error) {
+              console.warn("Unable to restore topic", topicName, error);
+            }
+          } else if (
+            !document.getElementById(`topic_questions_${topicName}`)
+          ) {
+            await loadQuestionsForTopic(topicCheckbox);
+          }
+        }
+
+        for (const key of savedOrder) {
+          const checkbox = findCheckboxByKey(key);
+          if (checkbox && !checkbox.checked) {
+            checkbox.checked = true;
+            checkbox.dispatchEvent(new Event("change", { bubbles: true }));
+          }
+        }
+
+        isRestoringSelection = false;
+        selectionSummary.forcePersist();
+        updateSelectedPoints();
+        updateGenerateVisibility();
+      }
+
+      restoreSelectionFromStorage();
     </script>
 
     <script>
@@ -1048,6 +2054,22 @@
             }
 
             updatePreview(data);
+
+            if (isCustom) {
+              const usedGroups = [];
+              document
+                .querySelectorAll(".question-checkbox:checked")
+                .forEach((checkbox) => {
+                  usedGroups.push(checkbox.dataset.selectionKey);
+                });
+              recordUsage(usedGroups);
+
+              if (summaryButton) {
+                summaryButton.disabled = false;
+                summaryButton.dataset.pendingSummary =
+                  JSON.stringify(usedGroups);
+              }
+            }
 
             if (data.warning_message && data.warning_message.trim()) {
               window.showCustomAlert(data.warning_message);

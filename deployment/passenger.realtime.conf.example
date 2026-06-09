@@ -1,0 +1,5 @@
+PassengerEnabled on
+PassengerAppRoot /path/to/questionBank
+PassengerAppType wsgi
+PassengerStartupFile passenger_wsgi_realtime.py
+PassengerPython /path/to/venv/bin/python3

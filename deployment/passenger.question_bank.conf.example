@@ -1,0 +1,10 @@
+PassengerEnabled on
+PassengerAppRoot /path/to/questionBank
+PassengerAppType wsgi
+PassengerStartupFile passenger_wsgi.py
+PassengerPython /path/to/venv/bin/python3
+
+Alias /static /path/to/questionBank/static
+<Directory /path/to/questionBank/static>
+    Require all granted
+</Directory>

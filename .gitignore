@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+student_records/
+questionRealTime/UserImages/

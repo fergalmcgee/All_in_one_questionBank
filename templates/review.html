@@ -6,59 +6,97 @@
     <title>{{ bank_label }} · Review Deck</title>
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap"
     />
     <style>
       :root {
         color-scheme: dark;
-        font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont,
-          "Segoe UI", sans-serif;
-        --bg: #0a1120;
-        --panel: rgba(12, 20, 36, 0.92);
-        --panel-strong: rgba(16, 28, 48, 0.96);
-        --border: rgba(110, 168, 255, 0.2);
-        --accent: #60a5fa;
-        --accent-soft: rgba(96, 165, 250, 0.18);
-        --text-main: #f4f7ff;
-        --text-subtle: #b9c3d8;
-        --text-soft: #94a3c2;
-        --danger: #f87171;
-        --warning: #fb923c;
-        --success: #34d399;
+        font-family: "Source Sans 3", "Segoe UI", sans-serif;
+        --bg: #08111f;
+        --bg-deep: #020814;
+        --panel: rgba(11, 20, 35, 0.92);
+        --panel-strong: rgba(15, 27, 45, 0.96);
+        --border: rgba(130, 160, 200, 0.18);
+        --accent: #38bdf8;
+        --accent-soft: rgba(56, 189, 248, 0.18);
+        --text-main: #f7fbff;
+        --text-subtle: #9eb0c7;
+        --text-soft: #71849b;
+        --danger: #fb7185;
+        --warning: #f59e0b;
+        --success: #22c55e;
+        --shadow: 0 20px 40px rgba(0, 0, 0, 0.28);
       }
       * {
         box-sizing: border-box;
       }
       body {
         margin: 0;
-        background: radial-gradient(
-            circle at top,
-            rgba(96, 165, 250, 0.16),
-            transparent 50%
-          ),
-          linear-gradient(180deg, #081021, #070d19);
+        background:
+          radial-gradient(circle at top left, rgba(56, 189, 248, 0.18), transparent 30%),
+          radial-gradient(circle at top right, rgba(251, 113, 133, 0.12), transparent 24%),
+          linear-gradient(180deg, var(--bg), var(--bg-deep));
         color: var(--text-main);
         min-height: 100vh;
         display: flex;
         flex-direction: column;
         gap: 24px;
-        padding: 28px clamp(10px, 4vw, 32px) 48px;
+        padding: 32px clamp(12px, 4vw, 32px) 56px;
       }
       header {
+        position: relative;
+        overflow: hidden;
         display: flex;
         flex-wrap: wrap;
         align-items: center;
         justify-content: space-between;
         gap: 18px;
-        background: var(--panel);
-        border: 1px solid var(--border);
-        border-radius: 18px;
-        padding: clamp(18px, 3vw, 28px);
-        box-shadow: 0 24px 70px rgba(6, 12, 24, 0.42);
+        background:
+          linear-gradient(160deg, rgba(22, 42, 68, 0.95), rgba(9, 18, 31, 0.98)),
+          var(--panel);
+        border: 1px solid rgba(115, 154, 203, 0.24);
+        border-radius: 24px;
+        padding: clamp(22px, 3vw, 30px);
+        box-shadow: var(--shadow);
+      }
+      header::before,
+      .panel::before {
+        content: "";
+        position: absolute;
+        inset: 0 auto auto 0;
+        width: 100%;
+        height: 4px;
+      }
+      header::before {
+        background: linear-gradient(90deg, var(--accent), var(--danger), var(--warning));
       }
       header h1 {
         margin: 0;
         font-size: clamp(1.6rem, 3vw, 2.2rem);
+        font-family: "Space Grotesk", sans-serif;
+        letter-spacing: -0.03em;
+      }
+      h2,
+      h3,
+      h4,
+      .stage-header__group {
+        font-family: "Space Grotesk", sans-serif;
+        letter-spacing: -0.02em;
+      }
+      .section-label {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        width: fit-content;
+        padding: 6px 12px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        color: var(--text-subtle);
+        font-size: 0.76rem;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
       }
       .header-meta {
         display: flex;
@@ -75,14 +113,15 @@
       .bank-switch a {
         text-decoration: none;
         color: var(--text-subtle);
-        border: 1px solid rgba(255, 255, 255, 0.12);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        background: rgba(255, 255, 255, 0.03);
         border-radius: 999px;
-        padding: 6px 12px;
+        padding: 8px 13px;
         font-size: 0.9rem;
       }
       .bank-switch a.is-active {
         background: var(--accent-soft);
-        border-color: rgba(96, 165, 250, 0.4);
+        border-color: rgba(56, 189, 248, 0.45);
         color: var(--text-main);
       }
       .layout {
@@ -92,12 +131,20 @@
         align-items: start;
       }
       .panel {
+        --panel-accent: var(--accent);
+        position: relative;
+        overflow: hidden;
         background: var(--panel-strong);
-        border-radius: 18px;
+        border-radius: 22px;
         border: 1px solid var(--border);
         padding: clamp(18px, 3vw, 26px);
-        box-shadow: 0 18px 42px rgba(4, 10, 20, 0.46);
+        box-shadow: var(--shadow);
       }
+      .panel::before {
+        background: linear-gradient(90deg, var(--panel-accent), transparent 72%);
+      }
+      #stagePanel { --panel-accent: var(--warning); }
+      aside.panel { --panel-accent: var(--danger); }
       .stage-header {
         display: flex;
         flex-wrap: wrap;
@@ -121,11 +168,12 @@
         gap: 8px;
       }
       .tag {
-        background: rgba(96, 165, 250, 0.16);
+        background: rgba(56, 189, 248, 0.16);
         border-radius: 999px;
-        padding: 4px 10px;
+        padding: 5px 11px;
         font-size: 0.8rem;
-        color: var(--accent);
+        color: #d6f2ff;
+        border: 1px solid rgba(56, 189, 248, 0.24);
       }
       .media-columns {
         display: grid;
@@ -149,9 +197,9 @@
         flex-direction: column;
         gap: 10px;
         border: 1px solid rgba(255, 255, 255, 0.08);
-        border-radius: 14px;
-        padding: 12px;
-        background: rgba(8, 14, 26, 0.82);
+        border-radius: 16px;
+        padding: 14px;
+        background: rgba(7, 12, 22, 0.82);
       }
       .media-block__title {
         display: flex;
@@ -196,7 +244,7 @@
         padding: 12px;
         border-radius: 12px;
         border: 1px solid rgba(255, 255, 255, 0.1);
-        background: rgba(12, 20, 32, 0.78);
+        background: rgba(7, 12, 22, 0.82);
         color: var(--text-main);
         font-weight: 600;
         cursor: pointer;
@@ -216,15 +264,31 @@
         outline-offset: 2px;
       }
       .status-button.is-active {
-        border-color: rgba(96, 165, 250, 0.72);
-        background: rgba(96, 165, 250, 0.16);
+        border-color: rgba(56, 189, 248, 0.52);
+        background: rgba(56, 189, 248, 0.14);
         transform: translateY(-1px);
       }
+      .status-button[data-status="ok"].is-active {
+        border-color: rgba(34, 197, 94, 0.52);
+        background: rgba(34, 197, 94, 0.14);
+      }
       .status-button[data-status="issue"] {
-        border-color: rgba(248, 113, 113, 0.24);
+        border-color: rgba(251, 113, 133, 0.24);
       }
       .status-button[data-status="missing"] {
-        border-color: rgba(251, 191, 36, 0.24);
+        border-color: rgba(245, 158, 11, 0.24);
+      }
+      .status-button[data-status="issue"].is-active {
+        border-color: rgba(251, 113, 133, 0.52);
+        background: rgba(251, 113, 133, 0.14);
+      }
+      .status-button[data-status="missing"].is-active {
+        border-color: rgba(245, 158, 11, 0.52);
+        background: rgba(245, 158, 11, 0.14);
+      }
+      .status-button[data-status="skip"].is-active {
+        border-color: rgba(148, 163, 184, 0.42);
+        background: rgba(148, 163, 184, 0.12);
       }
       .navigation-buttons {
         display: flex;
@@ -235,8 +299,8 @@
         flex: 1 1 140px;
         padding: 12px 16px;
         border-radius: 12px;
-        border: 1px solid rgba(255, 255, 255, 0.1);
-        background: rgba(18, 28, 46, 0.88);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        background: rgba(255, 255, 255, 0.04);
         color: var(--text-main);
         font-weight: 600;
         cursor: pointer;
@@ -250,7 +314,7 @@
         min-height: 110px;
         border-radius: 12px;
         border: 1px solid rgba(255, 255, 255, 0.12);
-        background: rgba(9, 16, 28, 0.92);
+        background: rgba(7, 12, 22, 0.92);
         color: var(--text-main);
         padding: 12px;
         resize: vertical;
@@ -270,11 +334,57 @@
       }
       .summary-item {
         border: 1px solid rgba(255, 255, 255, 0.08);
-        border-radius: 14px;
-        padding: 12px;
-        background: rgba(9, 16, 28, 0.82);
+        border-radius: 16px;
+        padding: 14px;
+        background: rgba(7, 12, 22, 0.82);
         display: grid;
         gap: 6px;
+      }
+      .summary-item[data-status="ok"] {
+        border-color: rgba(34, 197, 94, 0.36);
+        box-shadow: inset 4px 0 0 rgba(34, 197, 94, 0.88);
+      }
+      .summary-item[data-status="issue"] {
+        border-color: rgba(251, 113, 133, 0.36);
+        box-shadow: inset 4px 0 0 rgba(251, 113, 133, 0.88);
+      }
+      .summary-item[data-status="missing"] {
+        border-color: rgba(245, 158, 11, 0.36);
+        box-shadow: inset 4px 0 0 rgba(245, 158, 11, 0.88);
+      }
+      .summary-item[data-status="skip"] {
+        border-color: rgba(148, 163, 184, 0.28);
+        box-shadow: inset 4px 0 0 rgba(148, 163, 184, 0.68);
+      }
+      .summary-item__status {
+        display: inline-flex;
+        align-items: center;
+        width: fit-content;
+        padding: 5px 10px;
+        border-radius: 999px;
+        font-size: 0.82rem;
+        font-weight: 700;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+      }
+      .summary-item__status[data-status="ok"] {
+        background: rgba(34, 197, 94, 0.2);
+        color: #c9ffd9;
+        border-color: rgba(34, 197, 94, 0.34);
+      }
+      .summary-item__status[data-status="issue"] {
+        background: rgba(251, 113, 133, 0.2);
+        color: #ffd3d8;
+        border-color: rgba(251, 113, 133, 0.34);
+      }
+      .summary-item__status[data-status="missing"] {
+        background: rgba(245, 158, 11, 0.2);
+        color: #ffe2a6;
+        border-color: rgba(245, 158, 11, 0.34);
+      }
+      .summary-item__status[data-status="skip"] {
+        background: rgba(148, 163, 184, 0.16);
+        color: #dce5f3;
+        border-color: rgba(148, 163, 184, 0.26);
       }
       .summary-item__title {
         font-weight: 600;
@@ -305,6 +415,16 @@
           grid-template-columns: 1fr;
         }
       }
+      @media (max-width: 720px) {
+        body {
+          padding: 20px 12px 42px;
+        }
+        header,
+        .panel {
+          border-radius: 18px;
+          padding: 18px;
+        }
+      }
     </style>
   </head>
   <body
@@ -315,6 +435,7 @@
   >
     <header>
       <div>
+        <div class="section-label">Review deck</div>
         <h1>{{ bank_label }} · Review Deck</h1>
         <div class="header-meta" id="headerMeta">
           <span id="progressCount">Preparing review…</span>
@@ -343,6 +464,7 @@
       <section class="panel" id="stagePanel" aria-live="polite">
         <div class="stage-header">
           <div class="stage-header__titles">
+            <div class="section-label">Current group</div>
             <div class="stage-header__group" id="groupTitle"></div>
             <div class="tag-list" id="groupTags"></div>
             <div class="helper-text" id="groupInfo"></div>
@@ -363,6 +485,7 @@
       </section>
 
       <aside class="panel controls" aria-label="Review controls">
+        <div class="section-label">Controls</div>
         <div class="status-buttons">
           <button class="status-button" data-status="ok">
             <strong>Looks good</strong>
@@ -573,10 +696,13 @@
         entries.forEach((payload) => {
           const item = document.createElement("div");
           item.className = "summary-item";
+          item.dataset.status = payload.status || "";
           const title = document.createElement("div");
           title.className = "summary-item__title";
           title.textContent = `${payload.topic} · ${payload.label}`;
           const status = document.createElement("div");
+          status.className = "summary-item__status";
+          status.dataset.status = payload.status || "";
           status.textContent = `Status: ${payload.status}`;
           item.appendChild(title);
           item.appendChild(status);

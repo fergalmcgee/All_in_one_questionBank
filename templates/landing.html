@@ -4,6 +4,15 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Question Banks · Paper Cuts</title>
+    <meta
+      name="description"
+      content="Browse Paper Cuts question banks and generate classroom-ready worksheets in minutes."
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      href="{{ url_for('static', filename='logo.png') }}"
+    />
     <link
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
@@ -16,7 +25,17 @@
 
     <div class="shell landing-shell">
       <header class="hero hero--landing">
-        <div class="hero__eyebrow">Paper Cuts</div>
+        <div class="hero__brand hero__brand--landing">
+          <img
+            src="{{ url_for('static', filename='logo.png') }}"
+            alt="Paper Cuts logo"
+            class="hero__logo"
+            width="128"
+            height="128"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
         <h1 class="hero__title">Choose a question bank</h1>
         <p class="hero__subtitle">
           Select a subject to dive into its question library, manage notes, and

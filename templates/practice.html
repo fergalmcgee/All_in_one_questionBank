@@ -6,49 +6,106 @@
     <title>{{ bank_label }} Practice</title>
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap"
     />
     <style>
       :root {
         color-scheme: dark;
-        --bg: #0f1729;
-        --panel: rgba(18, 26, 42, 0.9);
-        --accent: #60a5fa;
-        --accent-soft: rgba(96, 165, 250, 0.2);
-        --text-main: #f9fbff;
-        --text-subtle: #bac4d6;
-        --border: rgba(96, 165, 250, 0.2);
-        font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
-          sans-serif;
+        --bg: #08111f;
+        --bg-deep: #020814;
+        --panel: rgba(11, 20, 35, 0.9);
+        --panel-strong: rgba(15, 27, 45, 0.96);
+        --accent: #38bdf8;
+        --accent-soft: rgba(56, 189, 248, 0.18);
+        --accent-warm: #fb7185;
+        --accent-gold: #f59e0b;
+        --accent-green: #22c55e;
+        --text-main: #f7fbff;
+        --text-subtle: #9eb0c7;
+        --text-muted: #71849b;
+        --border: rgba(130, 160, 200, 0.18);
+        --shadow: 0 20px 40px rgba(0, 0, 0, 0.28);
+        font-family: "Source Sans 3", "Segoe UI", sans-serif;
       }
       body {
         margin: 0;
-        background: radial-gradient(circle at top, rgba(96, 165, 250, 0.1), transparent 45%),
-          linear-gradient(180deg, #0b1220, #0c1324);
+        background:
+          radial-gradient(circle at top left, rgba(56, 189, 248, 0.18), transparent 28%),
+          radial-gradient(circle at top right, rgba(251, 113, 133, 0.12), transparent 24%),
+          linear-gradient(180deg, var(--bg), var(--bg-deep));
         color: var(--text-main);
         min-height: 100vh;
         display: flex;
         justify-content: center;
-        padding: 32px 16px 64px;
+        padding: 36px 18px 72px;
       }
       .app {
-        width: min(960px, 100%);
+        width: min(1120px, 100%);
         display: flex;
         flex-direction: column;
-        gap: 24px;
+        gap: 28px;
       }
       header {
-        background: var(--panel);
-        border: 1px solid var(--border);
-        padding: 24px;
-        border-radius: 18px;
+        position: relative;
+        overflow: hidden;
+        background:
+          linear-gradient(160deg, rgba(22, 42, 68, 0.95), rgba(9, 18, 31, 0.98)),
+          var(--panel);
+        border: 1px solid rgba(115, 154, 203, 0.24);
+        box-shadow: var(--shadow);
+        padding: 28px;
+        border-radius: 24px;
         display: flex;
         flex-direction: column;
-        gap: 16px;
+        gap: 18px;
+      }
+      header::before {
+        content: "";
+        position: absolute;
+        inset: 0 auto auto 0;
+        width: 100%;
+        height: 5px;
+        background: linear-gradient(90deg, var(--accent), var(--accent-warm), var(--accent-gold));
       }
       header h1 {
         margin: 0;
         font-size: clamp(1.8rem, 4vw, 2.4rem);
+        font-family: "Space Grotesk", sans-serif;
+        letter-spacing: -0.03em;
+      }
+      h2,
+      h3,
+      h4 {
+        margin: 0;
+        font-family: "Space Grotesk", sans-serif;
+        letter-spacing: -0.02em;
+      }
+      .section-label {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 6px 12px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        color: var(--text-subtle);
+        font-size: 0.76rem;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        width: fit-content;
+      }
+      .panel-head {
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        align-items: flex-start;
+        flex-wrap: wrap;
+      }
+      .panel-head > div {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
       }
       .bank-switch {
         display: flex;
@@ -58,15 +115,16 @@
       .bank-switch a {
         text-decoration: none;
         color: var(--text-subtle);
-        border: 1px solid var(--border);
-        padding: 6px 14px;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        background: rgba(255, 255, 255, 0.03);
+        padding: 8px 14px;
         border-radius: 999px;
         font-size: 0.9rem;
       }
       .bank-switch a.is-active {
-        background: var(--accent-soft);
+        background: rgba(56, 189, 248, 0.18);
         color: var(--text-main);
-        border-color: rgba(96, 165, 250, 0.5);
+        border-color: rgba(56, 189, 248, 0.45);
       }
       .controls {
         display: flex;
@@ -74,30 +132,62 @@
         gap: 16px;
         align-items: center;
       }
+      .controls label {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        color: var(--text-subtle);
+        font-size: 0.94rem;
+      }
       select,
       input,
       textarea,
       button {
         font: inherit;
-        border-radius: 10px;
-        border: 1px solid var(--border);
-        background: rgba(14, 20, 32, 0.9);
+        border-radius: 12px;
+        border: 1px solid rgba(130, 160, 200, 0.18);
+        background: rgba(8, 14, 24, 0.84);
         color: var(--text-main);
       }
       select,
       input {
-        padding: 10px 12px;
+        padding: 11px 13px;
+      }
+      textarea {
+        background: rgba(7, 12, 22, 0.92);
       }
       button {
         cursor: pointer;
-        padding: 10px 18px;
-        background: linear-gradient(135deg, #60a5fa, #6366f1);
+        padding: 11px 18px;
+        background: linear-gradient(135deg, #38bdf8, #14b8a6);
         border: none;
         font-weight: 600;
+        box-shadow: 0 10px 24px rgba(20, 184, 166, 0.16);
+      }
+      .action-link {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+        cursor: pointer;
+        padding: 10px 18px;
+        border-radius: 10px;
+        font: inherit;
+        font-weight: 600;
+      }
+      .action-link.primary {
+        background: linear-gradient(135deg, #38bdf8, #14b8a6);
+        color: var(--text-main);
+      }
+      .action-link.secondary {
+        background: rgba(56, 189, 248, 0.12);
+        border: 1px solid rgba(56, 189, 248, 0.28);
+        color: var(--text-main);
       }
       button.secondary {
-        background: rgba(96, 165, 250, 0.15);
-        border: 1px solid rgba(96, 165, 250, 0.3);
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        box-shadow: none;
       }
       button.badge {
         border-radius: 999px;
@@ -108,26 +198,48 @@
         gap: 8px;
       }
       button.badge.correct {
-        background: rgba(34, 197, 94, 0.2);
-        border-color: rgba(34, 197, 94, 0.4);
+        background: rgba(34, 197, 94, 0.18);
+        border-color: rgba(34, 197, 94, 0.45);
+        box-shadow: none;
       }
       button.badge.partial {
-        background: rgba(251, 191, 36, 0.2);
-        border-color: rgba(251, 191, 36, 0.4);
+        background: rgba(245, 158, 11, 0.18);
+        border-color: rgba(245, 158, 11, 0.48);
+        box-shadow: none;
       }
       button.badge.wrong {
-        background: rgba(248, 113, 113, 0.2);
-        border-color: rgba(248, 113, 113, 0.4);
+        background: rgba(251, 113, 133, 0.18);
+        border-color: rgba(251, 113, 133, 0.48);
+        box-shadow: none;
       }
       .panel {
-        background: var(--panel);
+        --panel-accent: var(--accent);
+        position: relative;
+        overflow: hidden;
+        background:
+          linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent 18%),
+          var(--panel-strong);
         border: 1px solid var(--border);
+        box-shadow: var(--shadow);
         padding: 24px;
-        border-radius: 18px;
+        border-radius: 22px;
         display: flex;
         flex-direction: column;
         gap: 18px;
       }
+      .panel::before {
+        content: "";
+        position: absolute;
+        inset: 0 auto auto 0;
+        width: 100%;
+        height: 4px;
+        background: linear-gradient(90deg, var(--panel-accent), transparent 72%);
+      }
+      #masteryPanel { --panel-accent: #22c55e; }
+      #searchPanel { --panel-accent: #38bdf8; }
+      #sessionPanel { --panel-accent: #f59e0b; }
+      #summaryPanel { --panel-accent: #fb7185; }
+      #historyPanel { --panel-accent: #818cf8; }
       .question-images,
       .answer-images {
         display: flex;
@@ -153,16 +265,33 @@
         justify-content: space-between;
         font-size: 0.95rem;
         color: var(--text-subtle);
+        padding: 10px 14px;
+        border-radius: 14px;
+        background: rgba(255, 255, 255, 0.04);
+        border: 1px solid rgba(255, 255, 255, 0.06);
       }
       .summary-list {
         display: grid;
         gap: 16px;
       }
       .summary-item {
-        border: 1px solid var(--border);
-        border-radius: 14px;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 18px;
         padding: 16px;
-        background: rgba(14, 20, 32, 0.9);
+        background: rgba(7, 12, 22, 0.82);
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.02);
+      }
+      .summary-item[data-status="correct"] {
+        border-color: rgba(34, 197, 94, 0.38);
+        box-shadow: inset 4px 0 0 rgba(34, 197, 94, 0.88);
+      }
+      .summary-item[data-status="partial"] {
+        border-color: rgba(245, 158, 11, 0.38);
+        box-shadow: inset 4px 0 0 rgba(245, 158, 11, 0.88);
+      }
+      .summary-item[data-status="wrong"] {
+        border-color: rgba(251, 113, 133, 0.38);
+        box-shadow: inset 4px 0 0 rgba(251, 113, 133, 0.88);
       }
       .badge-indicator {
         display: inline-flex;
@@ -171,20 +300,203 @@
         padding: 6px 14px;
         border-radius: 999px;
         font-size: 0.85rem;
+        font-weight: 700;
+        border: 1px solid rgba(255, 255, 255, 0.08);
       }
-      .badge-indicator.correct { background: rgba(34, 197, 94, 0.18); }
-      .badge-indicator.partial { background: rgba(251, 191, 36, 0.18); }
-      .badge-indicator.wrong { background: rgba(248, 113, 113, 0.18); }
+      .badge-indicator.correct {
+        background: rgba(34, 197, 94, 0.2);
+        color: #c9ffd9;
+        border-color: rgba(34, 197, 94, 0.34);
+      }
+      .badge-indicator.partial {
+        background: rgba(245, 158, 11, 0.2);
+        color: #ffe2a6;
+        border-color: rgba(245, 158, 11, 0.34);
+      }
+      .badge-indicator.wrong {
+        background: rgba(251, 113, 133, 0.2);
+        color: #ffd3d8;
+        border-color: rgba(251, 113, 133, 0.34);
+      }
       .hidden { display: none; }
+      .context-meta {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 10px;
+        font-size: 0.95rem;
+        color: var(--text-subtle);
+        align-items: center;
+        padding: 10px 14px;
+        border-radius: 14px;
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(255, 255, 255, 0.06);
+      }
+      .view-toggle {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.9rem;
+      }
+      .part-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 12px;
+        border-radius: 999px;
+        background: rgba(245, 158, 11, 0.14);
+        border: 1px solid rgba(245, 158, 11, 0.34);
+        color: var(--text-main);
+        font-size: 0.9rem;
+        width: fit-content;
+      }
+      .download-tools {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: center;
+      }
+      .download-status {
+        font-size: 0.9rem;
+        color: var(--text-subtle);
+      }
+      .summary-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        align-items: center;
+      }
+      .session-note {
+        font-size: 0.9rem;
+        color: var(--text-subtle);
+      }
+      .stack {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+      .mastery-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 12px;
+      }
+      .mastery-card,
+      .search-item {
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 18px;
+        padding: 16px;
+        background: rgba(7, 12, 22, 0.82);
+      }
+      .mastery-card strong {
+        display: block;
+        font-size: 1.6rem;
+        margin-top: 6px;
+      }
+      .mastery-list,
+      .search-results {
+        display: grid;
+        gap: 12px;
+      }
+      .mastery-row-head,
+      .search-row-head {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        align-items: flex-start;
+        flex-wrap: wrap;
+      }
+      .mastery-bar {
+        height: 10px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.08);
+        overflow: hidden;
+      }
+      .mastery-bar > span {
+        display: block;
+        height: 100%;
+        border-radius: inherit;
+        background: linear-gradient(90deg, #f59e0b, #22c55e);
+      }
+      .topic-meta,
+      .search-summary {
+        color: var(--text-subtle);
+        font-size: 0.9rem;
+      }
+      .search-controls {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        align-items: center;
+      }
+      .search-controls input {
+        flex: 1 1 260px;
+      }
+      .search-actions {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        align-items: center;
+      }
+      .search-status {
+        color: var(--text-subtle);
+        font-size: 0.9rem;
+      }
+      .status-pill {
+        display: inline-flex;
+        align-items: center;
+        padding: 6px 10px;
+        border-radius: 999px;
+        font-size: 0.82rem;
+        font-weight: 700;
+        border: 1px solid var(--border);
+      }
+      .status-pill.strong {
+        background: rgba(34, 197, 94, 0.22);
+        color: #c9ffd9;
+        border-color: rgba(34, 197, 94, 0.4);
+      }
+      .status-pill.secure {
+        background: rgba(56, 189, 248, 0.22);
+        color: #d6f2ff;
+        border-color: rgba(56, 189, 248, 0.4);
+      }
+      .status-pill.developing {
+        background: rgba(245, 158, 11, 0.22);
+        color: #ffe2a6;
+        border-color: rgba(245, 158, 11, 0.4);
+      }
+      .status-pill.needs-work {
+        background: rgba(251, 113, 133, 0.22);
+        color: #ffd3d8;
+        border-color: rgba(251, 113, 133, 0.4);
+      }
+      .empty-state {
+        color: var(--text-subtle);
+        font-size: 0.92rem;
+      }
+      @media (max-width: 720px) {
+        body {
+          padding: 20px 12px 48px;
+        }
+        header,
+        .panel {
+          padding: 18px;
+          border-radius: 18px;
+        }
+      }
     </style>
   </head>
   <body>
     <div class="app">
       <header>
         <div>
+          <div class="section-label">Student practice</div>
           <h1>{{ bank_label }} Practice</h1>
           <p style="margin: 0; color: var(--text-subtle);">
             Work through real questions. Reveal the mark scheme when you are ready and record whether you got it correct, partially correct, or need to revisit.
+          </p>
+          <p style="margin: 8px 0 0; color: var(--text-subtle); font-size: 0.92rem;">
+            Generate a practice set first, then download that exact question paper and answer paper as PDFs.
           </p>
         </div>
         <div class="bank-switch">
@@ -207,16 +519,93 @@
             </select>
           </label>
           <label>
-            Questions
+            Question groups
             <input id="countInput" type="number" min="1" max="30" value="8" />
           </label>
           <button id="startBtn">Start practice</button>
           <button id="restartBtn" class="secondary hidden">Start over</button>
+          <button id="downloadPapersBtn" class="secondary hidden">
+            Prepare current session papers
+          </button>
+        </div>
+        <p class="session-note">
+          A group may contain several parts. Choosing `8` means up to `8` question groups, not `8` single parts.
+        </p>
+        <div id="downloadTools" class="download-tools hidden">
+          <span id="downloadStatus" class="download-status"></span>
+          <a
+            id="questionPaperLink"
+            class="action-link secondary hidden"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Question paper PDF</a
+          >
+          <a
+            id="answerPaperLink"
+            class="action-link secondary hidden"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Answer paper PDF</a
+          >
         </div>
       </header>
 
+      <section id="masteryPanel" class="panel">
+        <div class="panel-head">
+          <div>
+            <div class="section-label">Mastery</div>
+            <h2>Mastery dashboard</h2>
+            <p style="margin: 0; color: var(--text-subtle);">
+              Progress is stored against an anonymous browser ID, so a login is not required for this device.
+            </p>
+          </div>
+          <button id="refreshMasteryBtn" class="secondary">Refresh mastery</button>
+        </div>
+        <p id="masteryStatus" class="search-status" style="margin: 0;"></p>
+        <div id="masterySummary" class="mastery-grid"></div>
+        <div id="masteryTopics" class="mastery-list"></div>
+      </section>
+
+      <section id="searchPanel" class="panel">
+        <div>
+          <div class="section-label">Search</div>
+          <h2>Add specific questions</h2>
+          <p style="margin: 0; color: var(--text-subtle);">
+            Search the bank, then add a matching question group directly into the current practice session.
+          </p>
+        </div>
+        <div class="search-controls">
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Search by keyword, concept or tag"
+            autocomplete="off"
+          />
+          <button id="searchBtn">Search</button>
+          <button id="clearSearchBtn" class="secondary">Clear</button>
+        </div>
+        <p id="searchStatus" class="search-status" style="margin: 0;"></p>
+        <div id="searchResults" class="search-results"></div>
+      </section>
+
       <section id="sessionPanel" class="panel hidden">
+        <div class="panel-head">
+          <div>
+            <div class="section-label">Live session</div>
+            <h2>Current question</h2>
+          </div>
+        </div>
         <div class="progress" id="progressBar"></div>
+        <p id="sessionMeta" class="session-note" style="margin: 0;"></p>
+        <div class="context-meta" id="contextMeta">
+          <span id="contextLabel"></span>
+          <button id="contextToggle" class="secondary view-toggle" style="margin-left: auto;">
+            Show full question context
+          </button>
+        </div>
+        <div id="partPill" class="part-pill hidden"></div>
         <div class="question-images" id="questionImages"></div>
         <textarea id="answerBox" placeholder="Write your answer here…"></textarea>
         <div>
@@ -249,16 +638,31 @@
       </section>
 
       <section id="summaryPanel" class="panel hidden">
-        <h2 style="margin: 0;">Session summary</h2>
+        <div>
+          <div class="section-label">Review</div>
+          <h2>Session summary</h2>
+        </div>
         <p id="summaryStats" style="color: var(--text-subtle);"></p>
+        <div class="summary-actions">
+          <button id="summaryDownloadBtn" class="secondary">
+            Prepare current session papers
+          </button>
+          <button id="retrySessionMistakesBtn" class="secondary">
+            Retry mistakes from this session
+          </button>
+        </div>
         <div class="summary-list" id="summaryList"></div>
       </section>
 
       <section id="historyPanel" class="panel">
-        <h2 style="margin: 0 0 6px;">Saved History (This Device)</h2>
+        <div>
+          <div class="section-label">History</div>
+          <h2>Saved review history</h2>
+        </div>
         <p style="margin: 0 0 12px; font-size: 0.85rem; color: var(--text-subtle);">
-          These entries stay inside this browser. Retry practice instantly or organise by topic without finishing a session.
+          These entries come from the saved review log for this anonymous student profile on this device.
         </p>
+        <p id="historyStatus" class="search-status" style="margin: 0 0 12px;"></p>
         <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 12px;">
           <label style="font-size: 0.9rem; color: var(--text-subtle); display: flex; gap: 6px; align-items: center;">
             <span>Topic</span>
@@ -277,15 +681,34 @@
     <script>
       const bankId = {{ bank_id|tojson }};
       const imageBase = `/bank/${bankId}/images/`;
+      const practicePdfUrl = {{ practice_pdf_url|tojson }};
 
       const topicSelect = document.getElementById("topicSelect");
       const countInput = document.getElementById("countInput");
       const startBtn = document.getElementById("startBtn");
       const restartBtn = document.getElementById("restartBtn");
+      const downloadPapersBtn = document.getElementById("downloadPapersBtn");
+      const downloadTools = document.getElementById("downloadTools");
+      const downloadStatus = document.getElementById("downloadStatus");
+      const questionPaperLink = document.getElementById("questionPaperLink");
+      const answerPaperLink = document.getElementById("answerPaperLink");
+      const masterySummary = document.getElementById("masterySummary");
+      const masteryTopics = document.getElementById("masteryTopics");
+      const masteryStatus = document.getElementById("masteryStatus");
+      const refreshMasteryBtn = document.getElementById("refreshMasteryBtn");
+      const searchInput = document.getElementById("searchInput");
+      const searchBtn = document.getElementById("searchBtn");
+      const clearSearchBtn = document.getElementById("clearSearchBtn");
+      const searchStatus = document.getElementById("searchStatus");
+      const searchResults = document.getElementById("searchResults");
       const sessionPanel = document.getElementById("sessionPanel");
       const summaryPanel = document.getElementById("summaryPanel");
       const progressBar = document.getElementById("progressBar");
+      const sessionMeta = document.getElementById("sessionMeta");
       const questionImages = document.getElementById("questionImages");
+      const contextLabel = document.getElementById("contextLabel");
+      const contextToggle = document.getElementById("contextToggle");
+      const partPill = document.getElementById("partPill");
       const answerImages = document.getElementById("answerImages");
       const answerBox = document.getElementById("answerBox");
       const revealBtn = document.getElementById("revealBtn");
@@ -294,6 +717,9 @@
       const responseStatus = document.getElementById("responseStatus");
       const summaryList = document.getElementById("summaryList");
       const summaryStats = document.getElementById("summaryStats");
+      const summaryDownloadBtn = document.getElementById("summaryDownloadBtn");
+      const retrySessionMistakesBtn = document.getElementById("retrySessionMistakesBtn");
+      const historyStatus = document.getElementById("historyStatus");
       const historyList = document.getElementById("historyList");
       const clearHistoryBtn = document.getElementById("clearHistoryBtn");
       const retryWrongBtn = document.getElementById("retryWrongBtn");
@@ -308,11 +734,298 @@
       let current = 0;
       let responses = [];
       let sessionId = null;
-      const historyKey = `practiceHistory_${bankId}`;
+      const studentKey = `practiceStudentId_${bankId}`;
+      const historyCacheKey = `practiceHistoryCache_${bankId}`;
+      let currentHistoryEntries = [];
+      let showContext = false;
+
+      function createStableId(prefix) {
+        if (window.crypto && typeof window.crypto.randomUUID === "function") {
+          return `${prefix}-${window.crypto.randomUUID()}`;
+        }
+        return `${prefix}-${Date.now()}-${Math.random().toString(16).slice(2)}`;
+      }
+
+      function getOrCreateStudentId() {
+        try {
+          const existing = window.localStorage?.getItem(studentKey);
+          if (existing) return existing;
+          const created = createStableId("student");
+          window.localStorage?.setItem(studentKey, created);
+          return created;
+        } catch (error) {
+          console.warn("Unable to persist anonymous student id", error);
+          return createStableId("student");
+        }
+      }
+
+      const studentId = getOrCreateStudentId();
+
+      function getTotalSessionPoints(items = questions) {
+        return (Array.isArray(items) ? items : []).reduce((total, item) => {
+          const points = Number(item?.points) || 0;
+          return total + points;
+        }, 0);
+      }
+
+      function getSessionGroupCount(items = questions) {
+        const groupKeys = new Set();
+        (Array.isArray(items) ? items : []).forEach((item, index) => {
+          const key = item?.group_id || item?.group_index || `group-${index}`;
+          groupKeys.add(String(key));
+        });
+        return groupKeys.size;
+      }
+
+      function resetDownloadState() {
+        if (downloadPapersBtn) {
+          downloadPapersBtn.disabled = !questions.length;
+          downloadPapersBtn.classList.toggle("hidden", !questions.length);
+        }
+        if (summaryDownloadBtn) {
+          summaryDownloadBtn.disabled = !questions.length;
+        }
+        if (downloadTools) {
+          downloadTools.classList.add("hidden");
+        }
+        if (downloadStatus) {
+          downloadStatus.textContent = "";
+        }
+        if (questionPaperLink) {
+          questionPaperLink.href = "#";
+          questionPaperLink.classList.add("hidden");
+        }
+        if (answerPaperLink) {
+          answerPaperLink.href = "#";
+          answerPaperLink.classList.add("hidden");
+        }
+      }
+
+      function showDownloadLinks(questionUrl, answerUrl, warningMessage) {
+        if (!downloadTools) return;
+        downloadTools.classList.remove("hidden");
+        const totalGroups = getSessionGroupCount();
+        const totalParts = questions.length;
+        if (downloadStatus) {
+          downloadStatus.textContent =
+            warningMessage ||
+            `Downloads ready for ${totalGroups} group${totalGroups === 1 ? "" : "s"} and ${totalParts} part${totalParts === 1 ? "" : "s"}.`;
+          downloadStatus.style.color = "var(--text-subtle)";
+        }
+        if (questionPaperLink) {
+          questionPaperLink.href = questionUrl || "#";
+          questionPaperLink.classList.toggle("hidden", !questionUrl);
+        }
+        if (answerPaperLink) {
+          answerPaperLink.href = answerUrl || "#";
+          answerPaperLink.classList.toggle("hidden", !answerUrl);
+        }
+      }
+
+      function renderMasterySummaryCards(payload) {
+        if (!masterySummary) return;
+        masterySummary.textContent = "";
+
+        const cards = [
+          {
+            label: "Overall mastery",
+            value: `${payload?.overall?.mastery_percent ?? 0}%`,
+            note: payload?.overall?.status || "No data",
+          },
+          {
+            label: "Tracked questions",
+            value: String(payload?.latest_question_count ?? 0),
+            note: `${payload?.attempt_count ?? 0} total attempts`,
+          },
+          {
+            label: "Points earned",
+            value: `${payload?.overall?.points_earned ?? 0} / ${payload?.overall?.points_available ?? 0}`,
+            note: "Latest result per question",
+          },
+          {
+            label: "Weakest topics",
+            value: String((payload?.weakest_topics || []).length),
+            note: (payload?.weakest_topics || []).slice(0, 3).join(", ") || "None yet",
+          },
+        ];
+
+        cards.forEach((card) => {
+          const block = document.createElement("div");
+          block.className = "mastery-card";
+          const label = document.createElement("div");
+          label.className = "topic-meta";
+          label.textContent = card.label;
+          const value = document.createElement("strong");
+          value.textContent = card.value;
+          const note = document.createElement("div");
+          note.className = "topic-meta";
+          note.textContent = card.note;
+          block.appendChild(label);
+          block.appendChild(value);
+          block.appendChild(note);
+          masterySummary.appendChild(block);
+        });
+      }
+
+      function statusClass(status) {
+        return String(status || "")
+          .toLowerCase()
+          .replace(/\s+/g, "-");
+      }
+
+      function renderMasteryTopics(payload) {
+        if (!masteryTopics) return;
+        masteryTopics.textContent = "";
+
+        const topics = Array.isArray(payload?.topics) ? payload.topics : [];
+        if (!topics.length) {
+          const empty = document.createElement("div");
+          empty.className = "empty-state";
+          empty.textContent = "No saved server-side review data yet. Complete a few questions to build your dashboard.";
+          masteryTopics.appendChild(empty);
+          return;
+        }
+
+        const frag = document.createDocumentFragment();
+        topics.forEach((topic) => {
+          const row = document.createElement("div");
+          row.className = "mastery-card stack";
+
+          const head = document.createElement("div");
+          head.className = "mastery-row-head";
+
+          const titleWrap = document.createElement("div");
+          const title = document.createElement("strong");
+          title.style.fontSize = "1rem";
+          title.style.margin = "0";
+          title.textContent = topic.topic;
+          const meta = document.createElement("div");
+          meta.className = "topic-meta";
+          meta.textContent =
+            `${topic.question_count} question${topic.question_count === 1 ? "" : "s"} · ` +
+            `${topic.points_earned} / ${topic.points_available} pts · ` +
+            `C ${topic.correct_count} · P ${topic.partial_count} · W ${topic.wrong_count}`;
+          titleWrap.appendChild(title);
+          titleWrap.appendChild(meta);
+
+          const badge = document.createElement("span");
+          badge.className = `status-pill ${statusClass(topic.status)}`;
+          badge.textContent = `${topic.status} · ${topic.mastery_percent}%`;
+
+          head.appendChild(titleWrap);
+          head.appendChild(badge);
+
+          const bar = document.createElement("div");
+          bar.className = "mastery-bar";
+          const fill = document.createElement("span");
+          fill.style.width = `${Math.max(0, Math.min(topic.mastery_percent || 0, 100))}%`;
+          bar.appendChild(fill);
+
+          const actions = document.createElement("div");
+          actions.className = "search-actions";
+          const practiceBtn = document.createElement("button");
+          practiceBtn.className = "secondary";
+          practiceBtn.textContent = "Practice this topic";
+          practiceBtn.addEventListener("click", () => {
+            topicSelect.value = topic.topic;
+            startSession();
+          });
+
+          actions.appendChild(practiceBtn);
+          row.appendChild(head);
+          row.appendChild(bar);
+          row.appendChild(actions);
+          frag.appendChild(row);
+        });
+
+        masteryTopics.appendChild(frag);
+      }
+
+      function fetchMastery() {
+        if (masteryStatus) {
+          masteryStatus.textContent = "Loading mastery...";
+        }
+        return fetch(
+          `/practice/${bankId}/mastery?student_id=${encodeURIComponent(studentId)}`
+        )
+          .then((res) => res.json().then((payload) => ({ res, payload })))
+          .then(({ res, payload }) => {
+            if (!res.ok || !payload?.success) {
+              throw new Error(payload?.error || "Failed to load mastery");
+            }
+            renderMasterySummaryCards(payload);
+            renderMasteryTopics(payload);
+            if (masteryStatus) {
+              const latest = payload.latest_attempt
+                ? `Last attempt ${new Date(payload.latest_attempt).toLocaleString()}.`
+                : "No attempts saved yet.";
+              masteryStatus.textContent = latest;
+            }
+          })
+          .catch((error) => {
+            console.error(error);
+            if (masteryStatus) {
+              masteryStatus.textContent = error.message || "Could not load mastery.";
+            }
+          });
+      }
+
+      function prepareDownloads() {
+        if (!questions.length) {
+          alert("Start a practice session first.");
+          return;
+        }
+
+        if (downloadPapersBtn) {
+          downloadPapersBtn.disabled = true;
+        }
+        if (downloadTools) {
+          downloadTools.classList.remove("hidden");
+        }
+        if (downloadStatus) {
+          downloadStatus.textContent = "Preparing PDFs...";
+          downloadStatus.style.color = "var(--text-subtle)";
+        }
+
+        fetch(practicePdfUrl, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({ questions }),
+        })
+          .then((res) => res.json().then((payload) => ({ res, payload })))
+          .then(({ res, payload }) => {
+            if (!res.ok || !payload?.success) {
+              throw new Error(payload?.error || "Failed to prepare downloads");
+            }
+            showDownloadLinks(
+              payload.question_pdf_url,
+              payload.answer_pdf_url,
+              payload.warning_message
+            );
+          })
+          .catch((error) => {
+            console.error(error);
+            if (downloadStatus) {
+              downloadStatus.textContent = error.message || "Could not prepare downloads.";
+              downloadStatus.style.color = "#f87171";
+            }
+          })
+          .finally(() => {
+            if (downloadPapersBtn) {
+              downloadPapersBtn.disabled = !questions.length;
+            }
+          });
+      }
 
       function loadHistoryEntries() {
+        return currentHistoryEntries;
+      }
+
+      function loadCachedHistoryEntries() {
         try {
-          const raw = window.localStorage?.getItem(historyKey);
+          const raw = window.localStorage?.getItem(historyCacheKey);
           if (!raw) return [];
           const parsed = JSON.parse(raw);
           return Array.isArray(parsed) ? parsed : [];
@@ -324,40 +1037,19 @@
 
       function persistHistory(entries) {
         try {
-          window.localStorage?.setItem(historyKey, JSON.stringify(entries));
+          window.localStorage?.setItem(historyCacheKey, JSON.stringify(entries));
         } catch (error) {
           console.warn('Unable to save practice history', error);
         }
       }
 
-      function appendToHistory(entry) {
-        const entries = loadHistoryEntries();
-        if (entry.question_id) {
-          for (let i = entries.length - 1; i >= 0; i -= 1) {
-            if (entries[i]?.question_id === entry.question_id) {
-              entries.splice(i, 1);
-            }
-          }
-        }
-        if (entry.rating === 'correct') {
-          persistHistory(entries);
-          renderHistory(entries);
-          return;
-        }
-        entries.unshift(entry);
-        while (entries.length > 200) {
-          entries.pop();
-        }
-        persistHistory(entries);
-        renderHistory(entries);
-      }
-
       function clearHistory() {
         try {
-          window.localStorage?.removeItem(historyKey);
+          window.localStorage?.removeItem(historyCacheKey);
         } catch (error) {
           console.warn('Unable to clear practice history', error);
         }
+        currentHistoryEntries = [];
         renderHistory([]);
       }
 
@@ -399,7 +1091,7 @@
         }
       }
 
-      function renderHistory(entries = loadHistoryEntries()) {
+      function renderHistory(entries = currentHistoryEntries) {
         if (!historyList) return;
         updateTopicOptions(entries);
         historyList.textContent = '';
@@ -419,13 +1111,24 @@
         filtered.slice(0, 30).forEach((item) => {
           const block = document.createElement('div');
           block.className = 'summary-item';
+          block.dataset.status = item.rating || '';
 
           const title = document.createElement('div');
           title.className = 'summary-item__title';
           title.textContent = `${item.question_id || 'Question'} · ${item.topic || ''}`.trim();
 
           const ratingLine = document.createElement('div');
-          ratingLine.textContent = `Result: ${item.rating || 'n/a'}`;
+          ratingLine.className = `badge-indicator ${item.rating || ''}`;
+          ratingLine.textContent =
+            item.rating === 'correct'
+              ? 'Correct'
+              : item.rating === 'partial'
+              ? 'Partial'
+              : item.rating === 'wrong'
+              ? 'Needs work'
+              : item.rating === 'skip'
+              ? 'Skipped'
+              : 'Not rated';
 
           const whenLine = document.createElement('div');
           whenLine.style.color = 'var(--text-subtle)';
@@ -446,6 +1149,39 @@
           frag.appendChild(block);
         });
         historyList.appendChild(frag);
+      }
+
+      function fetchHistory() {
+        if (historyStatus) {
+          historyStatus.textContent = 'Loading saved history...';
+        }
+
+        return fetch(
+          `/practice/${bankId}/responses?student_id=${encodeURIComponent(studentId)}&limit=200`
+        )
+          .then((res) => res.json().then((payload) => ({ res, payload })))
+          .then(({ res, payload }) => {
+            if (!res.ok || !Array.isArray(payload?.responses)) {
+              throw new Error(payload?.error || 'Failed to load saved history');
+            }
+            currentHistoryEntries = payload.responses;
+            persistHistory(currentHistoryEntries);
+            renderHistory(currentHistoryEntries);
+            if (historyStatus) {
+              historyStatus.textContent = `${currentHistoryEntries.length} saved review entr${currentHistoryEntries.length === 1 ? 'y' : 'ies'}.`;
+            }
+          })
+          .catch((error) => {
+            console.error(error);
+            const cached = loadCachedHistoryEntries();
+            currentHistoryEntries = cached;
+            renderHistory(currentHistoryEntries);
+            if (historyStatus) {
+              historyStatus.textContent = cached.length
+                ? 'Showing cached history because the server could not be reached.'
+                : (error.message || 'Could not load saved history.');
+            }
+          });
       }
 
       function buildImageElements(container, paths) {
@@ -469,7 +1205,17 @@
       }
 
       function updateProgress() {
-        progressBar.textContent = `Question ${current + 1} of ${questions.length}`;
+        const totalPoints = getTotalSessionPoints();
+        const totalGroups = getSessionGroupCount();
+        const currentQuestion = questions[current] || {};
+        const currentGroup = currentQuestion.group_index || 1;
+        progressBar.textContent = `Part ${current + 1} of ${questions.length} · Group ${currentGroup} of ${totalGroups} · ${totalPoints} pts`;
+        if (sessionMeta) {
+          const isFinalPart = current + 1 === questions.length;
+          sessionMeta.textContent = isFinalPart
+            ? "This is the final part of the current session. Rating this answer will take you to the session summary."
+            : `Current session: ${totalGroups} question groups across ${questions.length} parts.`;
+        }
       }
 
       function showQuestion() {
@@ -477,7 +1223,22 @@
         if (!q) return;
 
         updateProgress();
-        buildImageElements(questionImages, q.question_images);
+        const groupLabel = q.group_label || (q.group_index ? `Group ${q.group_index}` : 'Question');
+        const partLabel = q.part_number && q.part_count
+          ? `Part ${q.part_number} of ${q.part_count}`
+          : q.part_number ? `Part ${q.part_number}` : '';
+        if (contextLabel) {
+          contextLabel.textContent = [groupLabel, q.topic, partLabel].filter(Boolean).join(' · ');
+        }
+        if (partPill) {
+          const labelText = partLabel || groupLabel;
+          partPill.textContent = labelText ? `Answering: ${labelText}` : '';
+          partPill.classList.toggle('hidden', !labelText);
+        }
+
+        const groupImages = Array.isArray(q.group_images) && q.group_images.length ? q.group_images : null;
+        const imagesToShow = showContext && groupImages ? groupImages : q.question_images;
+        buildImageElements(questionImages, imagesToShow);
         buildImageElements(answerImages, q.answer_images);
         answerImages.parentElement.classList.toggle(
           "hidden",
@@ -498,16 +1259,69 @@
       }
 
       function createSessionId() {
-        if (window.crypto && typeof window.crypto.randomUUID === "function") {
-          return window.crypto.randomUUID();
+        return createStableId("sess");
+      }
+
+      function beginSessionWithQuestions(items) {
+        questions = Array.isArray(items) ? items.slice() : [];
+        current = 0;
+        responses = new Array(questions.length);
+        sessionId = createSessionId();
+        showContext = false;
+        if (contextToggle) {
+          contextToggle.textContent = "Show full question context";
         }
-        return `sess-${Date.now()}-${Math.random().toString(16).slice(2)}`;
+        sessionPanel.classList.toggle("hidden", !questions.length);
+        summaryPanel.classList.add("hidden");
+        restartBtn.classList.toggle("hidden", !questions.length);
+        resetDownloadState();
+        if (questions.length) {
+          showQuestion();
+        }
+      }
+
+      function appendQuestionsToSession(items) {
+        const incoming = Array.isArray(items) ? items.filter(Boolean) : [];
+        if (!incoming.length) {
+          return;
+        }
+
+        const existingGroupCount = getSessionGroupCount();
+        const adjusted = incoming.map((item) => {
+          const incomingIndex = Number(item?.group_index) || 1;
+          const nextIndex = existingGroupCount + incomingIndex;
+          return {
+            ...item,
+            group_index: nextIndex,
+            group_label: `Group ${nextIndex}`,
+          };
+        });
+
+        if (!questions.length || !summaryPanel.classList.contains("hidden")) {
+          beginSessionWithQuestions(adjusted);
+          return;
+        }
+
+        const existingResponses = responses.slice();
+        questions = questions.concat(adjusted);
+        responses = new Array(questions.length);
+        existingResponses.forEach((entry, index) => {
+          responses[index] = entry;
+        });
+        resetDownloadState();
+        updateProgress();
       }
 
       function startSession() {
         const topic = topicSelect.value;
         const count = Math.max(1, Math.min(Number(countInput.value) || 8, 30));
         sessionId = createSessionId();
+        questions = [];
+        resetDownloadState();
+        showContext = false;
+        if (contextToggle) {
+          contextToggle.textContent = 'Show full question context';
+        }
 
         fetch(
           `/practice/${bankId}/session?count=${count}&topic=${encodeURIComponent(
@@ -516,20 +1330,14 @@
         )
           .then((res) => res.json())
           .then((data) => {
-            questions = data;
-            current = 0;
-            responses = new Array(questions.length);
-            if (!questions.length) {
+            if (!data.length) {
               alert("No questions found for this selection.");
               return;
             }
-            sessionPanel.classList.remove("hidden");
-            summaryPanel.classList.add("hidden");
-            restartBtn.classList.remove("hidden");
+            beginSessionWithQuestions(data);
             if (responseStatus) {
               responseStatus.textContent = "";
             }
-            showQuestion();
             renderHistory();
           })
           .catch((err) => {
@@ -552,10 +1360,15 @@
         form.append("rating", rating);
         form.append("answer_text", answer);
         form.append("session_id", sessionId || "");
+        form.append("student_id", studentId);
         form.append("group_index", question.group_index ?? "");
         form.append("part_number", question.part_number ?? "");
         form.append("part_count", question.part_count ?? "");
         form.append("points", question.points ?? "");
+        (question.question_images || []).forEach((path) => form.append("question_images", path));
+        (question.answer_images || []).forEach((path) => form.append("answer_images", path));
+        (question.group_images || []).forEach((path) => form.append("group_images", path));
+        (question.group_answer_images || []).forEach((path) => form.append("group_answer_images", path));
 
         if (answerUpload && answerUpload.files && answerUpload.files[0]) {
           form.append("attachment", answerUpload.files[0]);
@@ -586,6 +1399,7 @@
               responseStatus.textContent = "Could not save response. Check your connection.";
               responseStatus.style.color = "#f87171";
             }
+            throw error;
           })
           .finally(() => {
             if (answerUpload) {
@@ -602,17 +1416,9 @@
           answer,
           rating,
         };
-        persistResponse(question, rating, answer).catch(() => {});
-        appendToHistory({
-          question_id: question?.id || question?.question_id || '',
-          topic: question?.topic || '',
-          rating,
-          answer_text: answer,
-          timestamp: new Date().toISOString(),
-          points: question?.points ?? null,
-          question_images: question?.question_images || [],
-          answer_images: question?.answer_images || [],
-        });
+        persistResponse(question, rating, answer)
+          .then(() => Promise.all([fetchMastery(), fetchHistory()]))
+          .catch(() => {});
         if (current + 1 < questions.length) {
           current += 1;
           showQuestion();
@@ -626,6 +1432,7 @@
         summaryPanel.classList.remove("hidden");
         const totals = { correct: 0, partial: 0, wrong: 0 };
         const listFrag = document.createDocumentFragment();
+        const totalPoints = getTotalSessionPoints();
 
         responses.forEach((entry, idx) => {
           const { question, rating, answer } = entry || {};
@@ -636,6 +1443,7 @@
 
           const item = document.createElement("div");
           item.className = "summary-item";
+          item.dataset.status = rating || "";
           const badge = document.createElement("div");
           badge.className = `badge-indicator ${rating || ""}`;
           badge.textContent = rating
@@ -669,13 +1477,181 @@
 
         summaryList.textContent = "";
         summaryList.appendChild(listFrag);
-        summaryStats.textContent = `Correct: ${totals.correct} · Partial: ${totals.partial} · Needs work: ${totals.wrong}`;
+        const totalGroups = getSessionGroupCount();
+        summaryStats.textContent = `Correct: ${totals.correct} · Partial: ${totals.partial} · Needs work: ${totals.wrong} · ${totalGroups} groups · ${questions.length} parts · Total: ${totalPoints} pts`;
+        if (retrySessionMistakesBtn) {
+          const hasMistakes = responses.some((entry) => {
+            const rating = entry?.rating;
+            return rating === "wrong" || rating === "partial";
+          });
+          retrySessionMistakesBtn.disabled = !hasMistakes;
+        }
+        if (summaryDownloadBtn) {
+          summaryDownloadBtn.disabled = !questions.length;
+        }
+      }
+
+      function retrySessionMistakes() {
+        const retryItems = responses
+          .filter((entry) => entry?.question && (entry.rating === "wrong" || entry.rating === "partial"))
+          .map((entry) => entry.question);
+
+        if (!retryItems.length) {
+          alert("No mistakes from this session to retry.");
+          return;
+        }
+
+        const nextQuestions = retryItems.map((question, index) => ({
+          ...question,
+          group_label: question.group_label || `Retry ${index + 1}`,
+          part_number: question.part_number || index + 1,
+          part_count: question.part_count || retryItems.length,
+        }));
+        beginSessionWithQuestions(nextQuestions);
+      }
+
+      function renderSearchResults(results) {
+        if (!searchResults) return;
+        searchResults.textContent = "";
+
+        if (!results) {
+          return;
+        }
+
+        if (!Array.isArray(results) || !results.length) {
+          const empty = document.createElement("div");
+          empty.className = "empty-state";
+          empty.textContent = "No matching question groups found.";
+          searchResults.appendChild(empty);
+          return;
+        }
+
+        const frag = document.createDocumentFragment();
+        results.forEach((result) => {
+          const block = document.createElement("div");
+          block.className = "search-item stack";
+
+          const head = document.createElement("div");
+          head.className = "search-row-head";
+
+          const titleWrap = document.createElement("div");
+          const title = document.createElement("strong");
+          title.style.fontSize = "1rem";
+          title.textContent = result.group_title || "Question group";
+          const meta = document.createElement("div");
+          meta.className = "topic-meta";
+          meta.textContent = result.topic || "";
+          titleWrap.appendChild(title);
+          titleWrap.appendChild(meta);
+
+          const addBtn = document.createElement("button");
+          addBtn.className = "secondary";
+          addBtn.textContent = questions.length ? "Add to session" : "Start session with this";
+          addBtn.addEventListener("click", () => {
+            addBtn.disabled = true;
+            fetch(
+              `/practice/${bankId}/group?topic=${encodeURIComponent(result.topic || "")}&group_index=${encodeURIComponent(result.group_index)}`
+            )
+              .then((res) => res.json().then((payload) => ({ res, payload })))
+              .then(({ res, payload }) => {
+                if (!res.ok || !payload?.success) {
+                  throw new Error(payload?.error || "Failed to load question group");
+                }
+                appendQuestionsToSession(payload.items || []);
+                if (searchStatus) {
+                  const addedCount = Array.isArray(payload.items) ? payload.items.length : 0;
+                  searchStatus.textContent =
+                    `Added ${addedCount} part${addedCount === 1 ? "" : "s"} from ${result.group_title}.`;
+                }
+              })
+              .catch((error) => {
+                console.error(error);
+                if (searchStatus) {
+                  searchStatus.textContent = error.message || "Could not add that question group.";
+                }
+              })
+              .finally(() => {
+                addBtn.disabled = false;
+              });
+          });
+
+          const summary = document.createElement("div");
+          summary.className = "search-summary";
+          summary.textContent = result.summary || "No preview available.";
+
+          head.appendChild(titleWrap);
+          head.appendChild(addBtn);
+          block.appendChild(head);
+          block.appendChild(summary);
+          frag.appendChild(block);
+        });
+
+        searchResults.appendChild(frag);
+      }
+
+      function runSearch() {
+        const query = (searchInput?.value || "").trim();
+        if (!query || query.length < 2) {
+          if (searchStatus) {
+            searchStatus.textContent = "Enter at least 2 characters to search.";
+          }
+          renderSearchResults([]);
+          return;
+        }
+
+        if (searchStatus) {
+          searchStatus.textContent = "Searching question bank...";
+        }
+
+        fetch(`/bank/${bankId}/search_questions?q=${encodeURIComponent(query)}`)
+          .then((res) => res.json().then((payload) => ({ res, payload })))
+          .then(({ res, payload }) => {
+            if (!res.ok || !Array.isArray(payload)) {
+              throw new Error("Search failed");
+            }
+            renderSearchResults(payload);
+            if (searchStatus) {
+              searchStatus.textContent = `${payload.length} result${payload.length === 1 ? "" : "s"} found.`;
+            }
+          })
+          .catch((error) => {
+            console.error(error);
+            if (searchStatus) {
+              searchStatus.textContent = error.message || "Could not search right now.";
+            }
+          });
       }
 
       if (clearHistoryBtn) {
         clearHistoryBtn.addEventListener('click', () => {
           if (confirm('Clear all saved answers on this device?')) {
-            clearHistory();
+            if (historyStatus) {
+              historyStatus.textContent = 'Clearing saved history...';
+            }
+            fetch(`/practice/${bankId}/responses/clear`, {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json',
+              },
+              body: JSON.stringify({ student_id: studentId }),
+            })
+              .then((res) => res.json().then((payload) => ({ res, payload })))
+              .then(({ res, payload }) => {
+                if (!res.ok || !payload?.success) {
+                  throw new Error(payload?.error || 'Failed to clear saved history');
+                }
+                clearHistory();
+                if (historyStatus) {
+                  historyStatus.textContent = 'Saved history cleared.';
+                }
+                fetchMastery();
+              })
+              .catch((error) => {
+                console.error(error);
+                if (historyStatus) {
+                  historyStatus.textContent = error.message || 'Could not clear saved history.';
+                }
+              });
           }
         });
       }
@@ -696,21 +1672,18 @@
           return;
         }
 
-        questions = entries.map((entry, index) => ({
+        const nextQuestions = entries.map((entry, index) => ({
           id: entry.question_id,
           question_images: entry.question_images || [],
           answer_images: entry.answer_images || [],
+          group_images: entry.group_images || entry.question_images || [],
+          group_answer_images: entry.group_answer_images || entry.answer_images || [],
           topic: entry.topic || 'Review',
           points: entry.points ?? 0,
           part_number: index + 1,
           part_count: entries.length,
         }));
-        current = 0;
-        responses = new Array(questions.length);
-        sessionPanel.classList.remove('hidden');
-        summaryPanel.classList.add('hidden');
-        restartBtn.classList.remove('hidden');
-        showQuestion();
+        beginSessionWithQuestions(nextQuestions);
       }
 
       retryWrongBtn?.addEventListener('click', () => {
@@ -721,14 +1694,57 @@
         queueFromHistory('partial');
       });
 
-      renderHistory();
+      currentHistoryEntries = loadCachedHistoryEntries();
+      renderHistory(currentHistoryEntries);
+      resetDownloadState();
+      fetchMastery();
+      fetchHistory();
 
       startBtn.addEventListener("click", startSession);
       restartBtn.addEventListener("click", startSession);
+      downloadPapersBtn?.addEventListener("click", prepareDownloads);
+      summaryDownloadBtn?.addEventListener("click", prepareDownloads);
+      retrySessionMistakesBtn?.addEventListener("click", retrySessionMistakes);
+      refreshMasteryBtn?.addEventListener("click", fetchMastery);
+      searchBtn?.addEventListener("click", runSearch);
+      clearSearchBtn?.addEventListener("click", () => {
+        if (searchInput) {
+          searchInput.value = "";
+        }
+        if (searchStatus) {
+          searchStatus.textContent = "";
+        }
+        renderSearchResults(null);
+      });
+      searchInput?.addEventListener("keydown", (evt) => {
+        if (evt.key === "Enter") {
+          evt.preventDefault();
+          runSearch();
+        }
+      });
       revealBtn.addEventListener("click", revealAnswer);
+      contextToggle?.addEventListener('click', () => {
+        showContext = !showContext;
+        contextToggle.textContent = showContext ? 'Hide full question context' : 'Show full question context';
+        showQuestion();
+      });
       ratingButtons.forEach((btn) =>
         btn.addEventListener("click", () => recordRating(btn.dataset.rating))
       );
+
+      // Keep focus in the answer box when inserting code; Tab inserts spaces
+      answerBox.addEventListener('keydown', (evt) => {
+        if (!evt.ctrlKey && !evt.metaKey && !evt.shiftKey && evt.key === 'Tab') {
+          evt.preventDefault();
+          const start = answerBox.selectionStart;
+          const end = answerBox.selectionEnd;
+          const tab = '    '; // 4 spaces
+          const value = answerBox.value;
+          answerBox.value = value.slice(0, start) + tab + value.slice(end);
+          const cursor = start + tab.length;
+          answerBox.selectionStart = answerBox.selectionEnd = cursor;
+        }
+      });
     </script>
   </body>
 </html>
