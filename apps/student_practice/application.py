@@ -105,6 +105,10 @@ SEO_COPY = {
         "title": "Cambridge IGCSE Computer Science Practice | Paper Cuts",
         "description": "Generate randomised IGCSE Computer Science sessions with instant feedback and optional uploads.",
     },
+    "ECAS": {
+        "title": "Cambridge AS Economics Practice Bank | Paper Cuts",
+        "description": "Practise AS Economics multiple-choice question sets with image-based answer references.",
+    },
     "PHAS": {
         "title": "Cambridge AS Physics Question Practice | Paper Cuts",
         "description": "Work through AS Physics question groups, log your score, and build confidence before exams.",

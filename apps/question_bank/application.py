@@ -95,6 +95,10 @@ SEO_COPY = {
         "title": "Cambridge IGCSE Computer Science Question Bank | Paper Cuts",
         "description": "Find IGCSE Computer Science questions by concept, preview images, and generate printable worksheets in minutes.",
     },
+    "ECAS": {
+        "title": "Cambridge AS Economics Question Bank | Paper Cuts",
+        "description": "Build AS Economics multiple-choice test papers from image-based questions and answer keys.",
+    },
     "PHAS": {
         "title": "Cambridge AS Physics Question Bank | Paper Cuts",
         "description": "Create tailored AS Physics worksheets with searchable Cambridge questions, tags, and automatic mark totals.",

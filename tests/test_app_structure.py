@@ -24,6 +24,7 @@ from shared.bank_generation import (
     normalize_questions_for_pdf,
     select_questions_from_form,
 )
+from shared.bank_media import draw_title_page
 from shared.bank_pdf import render_question_and_answer_pdfs
 from shared.bank_notifications import notify_feedback_submission
 from shared.bank_routes import build_base_additional
@@ -40,6 +41,7 @@ class AppStructureTests(unittest.TestCase):
         client = question_bank_app.test_client()
         self.assertEqual(client.get("/").status_code, 200)
         self.assertEqual(client.get("/bank/CSAS").status_code, 200)
+        self.assertEqual(client.get("/bank/ECAS").status_code, 200)
         self.assertEqual(client.get("/robots.txt").status_code, 200)
         self.assertEqual(client.get("/sitemap.xml").status_code, 200)
 
@@ -87,6 +89,7 @@ class AppStructureTests(unittest.TestCase):
         client = student_practice_app.test_client()
         self.assertEqual(client.get("/").status_code, 302)
         self.assertEqual(client.get("/practice/CSAS").status_code, 200)
+        self.assertEqual(client.get("/practice/ECAS").status_code, 200)
         self.assertEqual(client.get("/robots.txt").status_code, 200)
         self.assertEqual(client.get("/sitemap.xml").status_code, 200)
 
@@ -293,6 +296,63 @@ class SharedHelperTests(unittest.TestCase):
             default_title_notes="default",
         )
         self.assertIsNone(options)
+
+    def test_build_title_page_options_can_hide_mark_table(self) -> None:
+        form = MultiDict(
+            [
+                ("title_page_enabled", "1"),
+                ("title_page_show_marks_table", "0"),
+            ]
+        )
+
+        options = build_title_page_options(
+            form,
+            bank_id="ECAS",
+            bank_config={"label": "Economics AS"},
+            normalized_questions=[{"question_id": "Q1"}],
+            total_points=60,
+            collect_mark_breakdown=lambda *_args, **_kwargs: [{"label": "Q 1", "total": 1}],
+            default_title_notes="default",
+        )
+
+        self.assertIsNotNone(options)
+        self.assertFalse(options["show_marks_table"])
+        self.assertEqual(options["breakdown"], [{"label": "Q 1", "total": 1}])
+
+    def test_build_title_page_options_shows_mark_table_by_default(self) -> None:
+        form = MultiDict([("title_page_enabled", "1")])
+
+        options = build_title_page_options(
+            form,
+            bank_id="CSAS",
+            bank_config={"label": "Computer Science AS"},
+            normalized_questions=[],
+            total_points=0,
+            collect_mark_breakdown=lambda *_args, **_kwargs: [],
+            default_title_notes="default",
+        )
+
+        self.assertIsNotNone(options)
+        self.assertTrue(options["show_marks_table"])
+
+    def test_draw_title_page_skips_mark_table_when_disabled(self) -> None:
+        canvas = MagicMock()
+
+        with patch("shared.bank_media.draw_marks_table") as draw_marks_table:
+            draw_title_page(
+                canvas,
+                {"label": "Economics AS"},
+                {
+                    "title": "Economics AS",
+                    "notes": "default",
+                    "total_points": 60,
+                    "breakdown": [{"label": "Q 1", "total": 1}],
+                    "show_marks_table": False,
+                },
+                default_title_notes="default",
+            )
+
+        draw_marks_table.assert_not_called()
 
     def test_answer_pdf_starts_groups_with_compact_and_underscored_subpart_ids(self) -> None:
         class FakeCanvas:

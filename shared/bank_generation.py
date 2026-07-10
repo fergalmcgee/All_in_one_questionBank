@@ -98,6 +98,14 @@ def build_title_page_options(
     if not form.get("title_page_enabled"):
         return None
 
+    def get_form_value(name: str, default: str = "") -> str:
+        getlist = getattr(form, "getlist", None)
+        if callable(getlist):
+            values = getlist(name)
+            if values:
+                return values[-1]
+        return form.get(name, default)
+
     breakdown = collect_mark_breakdown(normalized_questions, bank_id)
     notes_text = form.get("title_page_notes", "") or ""
     notes_text = notes_text.strip() or default_title_notes
@@ -108,4 +116,5 @@ def build_title_page_options(
         "notes": notes_text,
         "total_points": total_points,
         "breakdown": breakdown,
+        "show_marks_table": get_form_value("title_page_show_marks_table", "1") == "1",
     }

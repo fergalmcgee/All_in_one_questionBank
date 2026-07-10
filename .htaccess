@@ -1,0 +1,15 @@
+# Route papercuts.school to the QuestionBank Passenger app
+PassengerEnabled on
+PassengerAppRoot /home/papesbdy/questionBank
+PassengerAppType wsgi
+PassengerStartupFile passenger_wsgi.py
+PassengerPython /home/papesbdy/virtualenv/questionBank/3.10/bin/python3
+
+# Serve /static directly (faster)
+Alias /static /home/papesbdy/questionBank/static
+<Directory /home/papesbdy/questionBank/static>
+    Require all granted
+</Directory>
+
+# Optional: fall back index if someone lists /
+DirectoryIndex disabled

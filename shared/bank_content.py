@@ -26,6 +26,12 @@ QUESTION_BANKS: Dict[str, Dict[str, Any]] = {
         "search_placeholder": "Look up IGCSE concepts — e.g. lossy, sensors, flowchart",
         "search_examples": ["lossy compression", "sensor", "flowchart", "binary"],
     },
+    "ECAS": {
+        "label": "Economics AS",
+        "json": "ASQuestions.json",
+        "search_placeholder": "Search AS Economics MCQs — e.g. opportunity cost, demand, inflation",
+        "search_examples": ["opportunity cost", "demand", "inflation", "market failure"],
+    },
     "PHAS": {
         "label": "Physics AS",
         "json": "ASPhysicsQB.json",

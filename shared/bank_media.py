@@ -157,5 +157,5 @@ def draw_title_page(canvas_obj: Any, bank_config: Dict[str, Any], options: Dict[
         y -= 6
 
     breakdown = options.get("breakdown") or []
-    if breakdown:
+    if options.get("show_marks_table", True) and breakdown:
         draw_marks_table(canvas_obj, breakdown, margin=margin, bottom_margin=120)
