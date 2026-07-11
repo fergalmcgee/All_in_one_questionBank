@@ -58,6 +58,32 @@ class AppStructureTests(unittest.TestCase):
         self.assertIn('querySelector("[data-topic-collapse]")', content)
         self.assertNotIn('querySelector(".collapse-button")', content)
 
+    def test_pdf_view_routes_disable_browser_cache(self) -> None:
+        filename = "question_bank_cache_test.pdf"
+        pdf_path = Path(tempfile.gettempdir()) / filename
+        pdf_path.write_bytes(b"%PDF-1.4\n% test pdf\n")
+        try:
+            cases = [
+                question_bank_app,
+                student_practice_app,
+            ]
+            for flask_app in cases:
+                with self.subTest(app=flask_app.name):
+                    response = flask_app.test_client().get(f"/view_pdf/{filename}")
+
+                try:
+                    self.assertEqual(response.status_code, 200)
+                    self.assertEqual(
+                        response.headers["Cache-Control"],
+                        "no-store, no-cache, must-revalidate, max-age=0",
+                    )
+                    self.assertEqual(response.headers["Pragma"], "no-cache")
+                    self.assertEqual(response.headers["Expires"], "0")
+                finally:
+                    response.close()
+        finally:
+            pdf_path.unlink(missing_ok=True)
+
     def test_feedback_routes_save_notes_and_attempt_notifications(self) -> None:
         cases = [
             (question_bank_module, question_bank_app, "Teacher question bank"),

@@ -511,7 +511,15 @@ def generate_pdf(bank_id):
 # Define a route to serve the generated PDFs
 @app.route('/view_pdf/<filename>')
 def view_pdf(filename):
-    return send_from_directory(tempfile.gettempdir(), filename)
+    response = send_from_directory(
+        tempfile.gettempdir(),
+        filename,
+        conditional=False,
+    )
+    response.headers["Cache-Control"] = "no-store, no-cache, must-revalidate, max-age=0"
+    response.headers["Pragma"] = "no-cache"
+    response.headers["Expires"] = "0"
+    return response
 
 def is_unrelated(question):
     return shared_is_unrelated(question)
@@ -656,7 +664,7 @@ def generate_pdfs(questions, bank_config, title_page_options=None, is_custom=Fal
         get_full_image_path=get_full_image_path,
         draw_title_page=draw_title_page,
         title_page_options=title_page_options,
-        unique_filenames=False,
+        unique_filenames=True,
         question_page_break_mode="conservative",
     )
     return (
