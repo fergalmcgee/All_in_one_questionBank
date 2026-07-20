@@ -1,0 +1,242 @@
+{
+  "report_version": 1,
+  "application": "Question Bank Importer",
+  "application_version": "1.1",
+  "created_at": "2026-07-16T05:04:46",
+  "master_path": "/Users/fergal.mcgee/Documents/Projects/QuestionBankTest/CSIG/IGTheory.json",
+  "import_paths": [
+    "/Users/fergal.mcgee/Downloads/CS_M26_12.json"
+  ],
+  "master_subject": "Computer Science",
+  "master_hash_before": "c7baddda35a9d5c0a9453e5e6bb2309f3d1c99bed0a0f63833bb28f9ddd90466",
+  "master_hash_after": "188114b4b30fc2b21dea033fa4e3c1100254b9d982bbe69a37b8d79fcd9723d1",
+  "backup_path": "/Users/fergal.mcgee/Documents/Projects/QuestionBankTest/CSIG/backups/IGTheory_20260716_050446.json",
+  "options": {
+    "allow_new_topics": false,
+    "validate_image_files": false,
+    "project_root": "/Users/fergal.mcgee/Documents/Projects/QuestionBankTest/CSIG",
+    "require_all_question_fields": true,
+    "create_reports": true,
+    "sort_new_groups": false
+  },
+  "stats": {
+    "master_groups_before": 378,
+    "master_questions_before": 1043,
+    "groups_after": 391,
+    "questions_after": 1078,
+    "groups_added": 13,
+    "questions_added": 35,
+    "groups_skipped_identical": 0,
+    "groups_blocked": 0,
+    "errors": 0,
+    "warnings": 8
+  },
+  "topic_resolution": {
+    "Data Representation": "Data Representation",
+    "Data Transmission": "Data Transmission",
+    "Hardware": "Hardware",
+    "Software": "Software",
+    "The Internet": "The Internet",
+    "Cyber Security": "Cyber Security",
+    "Robotics": "Robotics",
+    "Automation": "Automation"
+  },
+  "unmatched_topics": [],
+  "source_hashes": {
+    "/Users/fergal.mcgee/Documents/Projects/QuestionBankTest/CSIG/IGTheory.json": "c7baddda35a9d5c0a9453e5e6bb2309f3d1c99bed0a0f63833bb28f9ddd90466",
+    "/Users/fergal.mcgee/Downloads/CS_M26_12.json": "c97a8200ba9f0a46aa4cd816341cd6c3e714e8c7f7d9ded538fe5f1d578dcf43"
+  },
+  "actions": [
+    {
+      "source_file": "CS_M26_12.json",
+      "source_topic": "Data Representation",
+      "target_topic": "Data Representation",
+      "group_id": "DR_M26_12_1",
+      "question_count": 2,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "CS_M26_12.json",
+      "source_topic": "Data Representation",
+      "target_topic": "Data Representation",
+      "group_id": "DR_M26_12_6",
+      "question_count": 5,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "CS_M26_12.json",
+      "source_topic": "Data Transmission",
+      "target_topic": "Data Transmission",
+      "group_id": "DT_M26_12_3",
+      "question_count": 2,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "CS_M26_12.json",
+      "source_topic": "Data Transmission",
+      "target_topic": "Data Transmission",
+      "group_id": "DT_M26_12_4",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "CS_M26_12.json",
+      "source_topic": "Data Transmission",
+      "target_topic": "Data Transmission",
+      "group_id": "DT_M26_12_7",
+      "question_count": 4,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "CS_M26_12.json",
+      "source_topic": "Data Transmission",
+      "target_topic": "Data Transmission",
+      "group_id": "DT_M26_12_9",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "CS_M26_12.json",
+      "source_topic": "Hardware",
+      "target_topic": "Hardware",
+      "group_id": "HW_M26_12_5",
+      "question_count": 5,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "CS_M26_12.json",
+      "source_topic": "Software",
+      "target_topic": "Software",
+      "group_id": "SW_M26_12_8",
+      "question_count": 3,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "CS_M26_12.json",
+      "source_topic": "Software",
+      "target_topic": "Software",
+      "group_id": "SW_M26_12_9",
+      "question_count": 2,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "CS_M26_12.json",
+      "source_topic": "The Internet",
+      "target_topic": "The Internet",
+      "group_id": "IU_M26_12_2",
+      "question_count": 5,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "CS_M26_12.json",
+      "source_topic": "Cyber Security",
+      "target_topic": "Cyber Security",
+      "group_id": "CS_M26_12_8",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "CS_M26_12.json",
+      "source_topic": "Robotics",
+      "target_topic": "Robotics",
+      "group_id": "ROB_M26_12_3",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "CS_M26_12.json",
+      "source_topic": "Automation",
+      "target_topic": "Automation",
+      "group_id": "AET_M26_12_3",
+      "question_count": 3,
+      "action": "add",
+      "reason": "exact"
+    }
+  ],
+  "issues": [
+    {
+      "severity": "warning",
+      "code": "ANSWER_NAME_CONVENTION",
+      "message": "No answer image ends with 'NET_S23_13_9bA.png'.",
+      "source_file": "IGTheory.json",
+      "topic": "The Internet",
+      "group_id": "NET_S23_13_9",
+      "question_id": "NET_S23_13_9b"
+    },
+    {
+      "severity": "warning",
+      "code": "ANSWER_NAME_CONVENTION",
+      "message": "No answer image ends with 'CS_W25_21_5A.png'.",
+      "source_file": "IGTheory.json",
+      "topic": "Lifecycle",
+      "group_id": "LC_W25_21_5",
+      "question_id": "CS_W25_21_5"
+    },
+    {
+      "severity": "warning",
+      "code": "ANSWER_NAME_CONVENTION",
+      "message": "No answer image ends with 'CS_W25_21_2A.png'.",
+      "source_file": "IGTheory.json",
+      "topic": "Valid & Verification",
+      "group_id": "VV_W25_21_2",
+      "question_id": "CS_W25_21_2"
+    },
+    {
+      "severity": "warning",
+      "code": "ANSWER_NAME_CONVENTION",
+      "message": "No answer image ends with 'CS_W25_22_1A.png'.",
+      "source_file": "IGTheory.json",
+      "topic": "Programming Concepts",
+      "group_id": "PC_W25_22_1",
+      "question_id": "CS_W25_22_1"
+    },
+    {
+      "severity": "warning",
+      "code": "ANSWER_NAME_CONVENTION",
+      "message": "No answer image ends with 'CS_W25_21_3A.png'.",
+      "source_file": "IGTheory.json",
+      "topic": "Programming Concepts",
+      "group_id": "PC_W25_21_3",
+      "question_id": "CS_W25_21_3"
+    },
+    {
+      "severity": "warning",
+      "code": "ANSWER_NAME_CONVENTION",
+      "message": "No answer image ends with 'CS_W25_21_1A.png'.",
+      "source_file": "IGTheory.json",
+      "topic": "Databases",
+      "group_id": "DB_W25_21_1",
+      "question_id": "CS_W25_21_1"
+    },
+    {
+      "severity": "warning",
+      "code": "ANSWER_NAME_CONVENTION",
+      "message": "No answer image ends with 'CS_W25_22_8A.png'.",
+      "source_file": "IGTheory.json",
+      "topic": "Big Programming Question",
+      "group_id": "BPQ_W25_22_8",
+      "question_id": "CS_W25_22_8"
+    },
+    {
+      "severity": "warning",
+      "code": "ANSWER_NAME_CONVENTION",
+      "message": "No answer image ends with 'CS_W25_21_11A.png'.",
+      "source_file": "IGTheory.json",
+      "topic": "Big Programming Question",
+      "group_id": "BPQ_W25_21_11",
+      "question_id": "CS_W25_21_11"
+    }
+  ]
+}

@@ -5,6 +5,9 @@ import re
 from typing import Any, Callable, Dict, Iterable, List
 
 
+DIFFICULTY_LEVELS = ("easy", "medium", "hard")
+
+
 def natural_key(value: Any) -> List[Any]:
     if not value:
         return []
@@ -43,6 +46,30 @@ def calculate_topic_points(topic_data: Iterable[Dict[str, Any]]) -> int:
         for question in group["questions"]:
             total_points += get_question_points(question)
     return total_points
+
+
+def calculate_difficulty_breakdown(
+    questions: Iterable[Dict[str, Any]],
+    *,
+    get_points: Callable[[Dict[str, Any]], int] = get_question_points,
+) -> Dict[str, int]:
+    """Return mark totals for the supported difficulty levels."""
+    breakdown = {level: 0 for level in DIFFICULTY_LEVELS}
+    for question in questions:
+        difficulty = str(question.get("difficulty", "")).strip().lower()
+        if difficulty in breakdown:
+            breakdown[difficulty] += max(0, get_points(question))
+    return breakdown
+
+
+def dominant_difficulty(breakdown: Dict[str, int]) -> str | None:
+    """Return the mark-weighted dominant level, favouring harder levels on ties."""
+    if not any(breakdown.get(level, 0) for level in DIFFICULTY_LEVELS):
+        return None
+    return max(
+        DIFFICULTY_LEVELS,
+        key=lambda level: (breakdown.get(level, 0), DIFFICULTY_LEVELS.index(level)),
+    )
 
 
 def get_question_id(question: Dict[str, Any]) -> str:

@@ -45,6 +45,32 @@
         flex-direction: column;
         gap: 28px;
       }
+      .app.is-practising #sessionPanel {
+        order: 1;
+      }
+      .app.is-practising #masteryPanel,
+      .app.is-practising #searchPanel,
+      .app.is-practising #historyPanel {
+        order: 2;
+      }
+      .app.is-practising:not(.show-supporting-panels) #masteryPanel,
+      .app.is-practising:not(.show-supporting-panels) #searchPanel,
+      .app.is-practising:not(.show-supporting-panels) #historyPanel {
+        display: none;
+      }
+      .app.is-practising > header {
+        padding: 18px 22px;
+        gap: 12px;
+      }
+      .app.is-practising > header .practice-intro,
+      .app.is-practising > header .bank-switch,
+      .app.is-practising > header .session-note {
+        display: none;
+      }
+      .app.is-practising > header .controls label,
+      .app.is-practising > header #startBtn {
+        display: none;
+      }
       header {
         position: relative;
         overflow: hidden;
@@ -240,6 +266,13 @@
       #sessionPanel { --panel-accent: #f59e0b; }
       #summaryPanel { --panel-accent: #fb7185; }
       #historyPanel { --panel-accent: #818cf8; }
+      #sessionPanel {
+        scroll-margin-top: 18px;
+      }
+      .app.is-practising #sessionPanel {
+        border-color: rgba(245, 158, 11, 0.42);
+        box-shadow: 0 24px 56px rgba(0, 0, 0, 0.38);
+      }
       .question-images,
       .answer-images {
         display: flex;
@@ -370,6 +403,42 @@
         font-size: 0.9rem;
         color: var(--text-subtle);
       }
+      .focus-actions,
+      .mark-actions,
+      .mark-entry {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: center;
+      }
+      .mark-assessment {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        padding: 16px;
+        border-radius: 16px;
+        background: rgba(245, 158, 11, 0.08);
+        border: 1px solid rgba(245, 158, 11, 0.26);
+      }
+      .mark-assessment__title {
+        font-weight: 700;
+      }
+      .mark-assessment__hint {
+        margin: 0;
+        color: var(--text-subtle);
+        font-size: 0.9rem;
+      }
+      .mark-entry label {
+        color: var(--text-subtle);
+        font-size: 0.92rem;
+      }
+      .mark-entry input {
+        width: 84px;
+      }
+      .mark-total {
+        color: var(--text-main);
+        font-weight: 700;
+      }
       .stack {
         display: flex;
         flex-direction: column;
@@ -487,9 +556,9 @@
     </style>
   </head>
   <body>
-    <div class="app">
+    <div class="app" id="practiceApp">
       <header>
-        <div>
+        <div class="practice-intro">
           <div class="section-label">Student practice</div>
           <h1>{{ bank_label }} Practice</h1>
           <p style="margin: 0; color: var(--text-subtle);">
@@ -519,7 +588,7 @@
             </select>
           </label>
           <label>
-            Question groups
+            Exam questions
             <input id="countInput" type="number" min="1" max="30" value="8" />
           </label>
           <button id="startBtn">Start practice</button>
@@ -529,7 +598,7 @@
           </button>
         </div>
         <p class="session-note">
-          A group may contain several parts. Choosing `8` means up to `8` question groups, not `8` single parts.
+          Each exam question may contain several lettered parts. Choosing 8 means up to 8 complete exam questions.
         </p>
         <div id="downloadTools" class="download-tools hidden">
           <span id="downloadStatus" class="download-status"></span>
@@ -573,7 +642,7 @@
           <div class="section-label">Search</div>
           <h2>Add specific questions</h2>
           <p style="margin: 0; color: var(--text-subtle);">
-            Search the bank, then add a matching question group directly into the current practice session.
+            Search the bank, then add a complete exam question directly to the current practice session.
           </p>
         </div>
         <div class="search-controls">
@@ -590,11 +659,16 @@
         <div id="searchResults" class="search-results"></div>
       </section>
 
-      <section id="sessionPanel" class="panel hidden">
+      <section id="sessionPanel" class="panel hidden" tabindex="-1" aria-labelledby="currentQuestionHeading">
         <div class="panel-head">
           <div>
             <div class="section-label">Live session</div>
-            <h2>Current question</h2>
+            <h2 id="currentQuestionHeading">Current exam question</h2>
+          </div>
+          <div class="focus-actions">
+            <button id="toggleSupportingPanelsBtn" class="secondary" type="button" aria-expanded="false">
+              Show progress &amp; search
+            </button>
           </div>
         </div>
         <div class="progress" id="progressBar"></div>
@@ -628,10 +702,21 @@
               Attach a photo or scan if you drew a diagram or wrote calculations.
             </p>
           </div>
-          <div style="display: flex; gap: 12px; flex-wrap: wrap;">
-            <button class="badge correct" data-rating="correct">✅ I was correct</button>
-            <button class="badge partial" data-rating="partial">🟠 Partially correct</button>
-            <button class="badge wrong" data-rating="wrong">❌ Need more work</button>
+          <div class="mark-assessment">
+            <div class="mark-assessment__title">Award your marks</div>
+            <p class="mark-assessment__hint">
+              Compare your answer with the mark scheme, then enter the number of marks you earned.
+            </p>
+            <div class="mark-entry">
+              <label for="awardedMarks">Marks earned</label>
+              <input id="awardedMarks" type="number" min="0" step="1" inputmode="numeric" />
+              <span class="mark-total">out of <span id="availableMarks">0</span></span>
+            </div>
+            <div class="mark-actions">
+              <button id="saveMarksBtn" type="button">Save marks &amp; continue</button>
+              <button id="fullMarksBtn" class="secondary" type="button">Use full marks</button>
+              <button id="skipQuestionBtn" class="secondary" type="button">Skip for now</button>
+            </div>
           </div>
           <p id="responseStatus" style="margin: 6px 0 0; font-size: 0.85rem; color: var(--text-subtle);"></p>
         </div>
@@ -670,8 +755,8 @@
               <option value="">All topics</option>
             </select>
           </label>
-          <button id="retryWrongBtn" class="secondary">Retry needs work</button>
-          <button id="retryPartialBtn" class="secondary">Retry partial answers</button>
+          <button id="retryWrongBtn" class="secondary">Retry zero-mark answers</button>
+          <button id="retryPartialBtn" class="secondary">Retry partial-mark answers</button>
           <button id="clearHistoryBtn" class="secondary">Clear history</button>
         </div>
         <div class="summary-list" id="historyList" style="max-height: 320px; overflow-y: auto;"></div>
@@ -683,6 +768,7 @@
       const imageBase = `/bank/${bankId}/images/`;
       const practicePdfUrl = {{ practice_pdf_url|tojson }};
 
+      const practiceApp = document.getElementById("practiceApp");
       const topicSelect = document.getElementById("topicSelect");
       const countInput = document.getElementById("countInput");
       const startBtn = document.getElementById("startBtn");
@@ -714,6 +800,12 @@
       const revealBtn = document.getElementById("revealBtn");
       const answerSection = document.getElementById("answerSection");
       const answerUpload = document.getElementById("answerUpload");
+      const awardedMarks = document.getElementById("awardedMarks");
+      const availableMarks = document.getElementById("availableMarks");
+      const saveMarksBtn = document.getElementById("saveMarksBtn");
+      const fullMarksBtn = document.getElementById("fullMarksBtn");
+      const skipQuestionBtn = document.getElementById("skipQuestionBtn");
+      const toggleSupportingPanelsBtn = document.getElementById("toggleSupportingPanelsBtn");
       const responseStatus = document.getElementById("responseStatus");
       const summaryList = document.getElementById("summaryList");
       const summaryStats = document.getElementById("summaryStats");
@@ -725,10 +817,6 @@
       const retryWrongBtn = document.getElementById("retryWrongBtn");
       const retryPartialBtn = document.getElementById("retryPartialBtn");
       const historyTopicSelect = document.getElementById("historyTopicSelect");
-
-      const ratingButtons = Array.from(
-        answerSection.querySelectorAll("button[data-rating]")
-      );
 
       let questions = [];
       let current = 0;
@@ -761,11 +849,28 @@
 
       const studentId = getOrCreateStudentId();
 
-      function getTotalSessionPoints(items = questions) {
+      function getTotalSessionMarks(items = questions) {
         return (Array.isArray(items) ? items : []).reduce((total, item) => {
-          const points = Number(item?.points) || 0;
-          return total + points;
+          const marks = Number(item?.points) || 0;
+          return total + marks;
         }, 0);
+      }
+
+      function getAvailableMarks(question) {
+        const marks = Number(question?.points);
+        return Number.isFinite(marks) && marks > 0 ? marks : 1;
+      }
+
+      function setPracticeFocus(active) {
+        if (!practiceApp) return;
+        practiceApp.classList.toggle("is-practising", active);
+        if (!active) {
+          practiceApp.classList.remove("show-supporting-panels");
+        }
+        if (toggleSupportingPanelsBtn) {
+          toggleSupportingPanelsBtn.setAttribute("aria-expanded", "false");
+          toggleSupportingPanelsBtn.textContent = "Show progress & search";
+        }
       }
 
       function getSessionGroupCount(items = questions) {
@@ -809,7 +914,7 @@
         if (downloadStatus) {
           downloadStatus.textContent =
             warningMessage ||
-            `Downloads ready for ${totalGroups} group${totalGroups === 1 ? "" : "s"} and ${totalParts} part${totalParts === 1 ? "" : "s"}.`;
+            `Downloads ready for ${totalGroups} exam question${totalGroups === 1 ? "" : "s"} and ${totalParts} part${totalParts === 1 ? "" : "s"}.`;
           downloadStatus.style.color = "var(--text-subtle)";
         }
         if (questionPaperLink) {
@@ -838,7 +943,7 @@
             note: `${payload?.attempt_count ?? 0} total attempts`,
           },
           {
-            label: "Points earned",
+            label: "Marks earned",
             value: `${payload?.overall?.points_earned ?? 0} / ${payload?.overall?.points_available ?? 0}`,
             note: "Latest result per question",
           },
@@ -903,7 +1008,7 @@
           meta.className = "topic-meta";
           meta.textContent =
             `${topic.question_count} question${topic.question_count === 1 ? "" : "s"} · ` +
-            `${topic.points_earned} / ${topic.points_available} pts · ` +
+            `${topic.points_earned} / ${topic.points_available} marks · ` +
             `C ${topic.correct_count} · P ${topic.partial_count} · W ${topic.wrong_count}`;
           titleWrap.appendChild(title);
           titleWrap.appendChild(meta);
@@ -1119,16 +1224,18 @@
 
           const ratingLine = document.createElement('div');
           ratingLine.className = `badge-indicator ${item.rating || ''}`;
-          ratingLine.textContent =
-            item.rating === 'correct'
-              ? 'Correct'
-              : item.rating === 'partial'
-              ? 'Partial'
-              : item.rating === 'wrong'
-              ? 'Needs work'
-              : item.rating === 'skip'
-              ? 'Skipped'
-              : 'Not rated';
+          const hasRecordedMarks = item.marks_awarded !== undefined && item.marks_awarded !== null;
+          ratingLine.textContent = hasRecordedMarks
+            ? `${item.marks_awarded} / ${item.marks_available || item.points || 1} marks`
+            : item.rating === 'correct'
+            ? 'Full marks'
+            : item.rating === 'partial'
+            ? 'Partial marks'
+            : item.rating === 'wrong'
+            ? 'Zero marks'
+            : item.rating === 'skip'
+            ? 'Skipped'
+            : 'Not assessed';
 
           const whenLine = document.createElement('div');
           whenLine.style.color = 'var(--text-subtle)';
@@ -1199,22 +1306,22 @@
           if (normalized.startsWith("/")) normalized = normalized.slice(1);
           if (normalized.startsWith("images/")) normalized = normalized.slice(7);
           img.src = `${imageBase}${normalized}`;
-          img.alt = "Question image";
+          img.alt = `Exam question image ${container.children.length + 1}`;
           container.appendChild(img);
         });
       }
 
       function updateProgress() {
-        const totalPoints = getTotalSessionPoints();
+        const totalMarks = getTotalSessionMarks();
         const totalGroups = getSessionGroupCount();
         const currentQuestion = questions[current] || {};
         const currentGroup = currentQuestion.group_index || 1;
-        progressBar.textContent = `Part ${current + 1} of ${questions.length} · Group ${currentGroup} of ${totalGroups} · ${totalPoints} pts`;
+        progressBar.textContent = `Part ${current + 1} of ${questions.length} · Exam question ${currentGroup} of ${totalGroups} · ${totalMarks} marks total`;
         if (sessionMeta) {
           const isFinalPart = current + 1 === questions.length;
           sessionMeta.textContent = isFinalPart
-            ? "This is the final part of the current session. Rating this answer will take you to the session summary."
-            : `Current session: ${totalGroups} question groups across ${questions.length} parts.`;
+            ? "This is the final part. Saving your marks will take you to the session summary."
+            : `Current session: ${totalGroups} exam questions across ${questions.length} parts.`;
         }
       }
 
@@ -1223,7 +1330,7 @@
         if (!q) return;
 
         updateProgress();
-        const groupLabel = q.group_label || (q.group_index ? `Group ${q.group_index}` : 'Question');
+        const groupLabel = q.group_label || (q.group_index ? `Exam question ${q.group_index}` : 'Exam question');
         const partLabel = q.part_number && q.part_count
           ? `Part ${q.part_number} of ${q.part_count}`
           : q.part_number ? `Part ${q.part_number}` : '';
@@ -1249,6 +1356,14 @@
         answerSection.classList.add("hidden");
         revealBtn.disabled = false;
         revealBtn.textContent = "Reveal answer";
+        const marksAvailable = getAvailableMarks(q);
+        if (availableMarks) {
+          availableMarks.textContent = String(marksAvailable);
+        }
+        if (awardedMarks) {
+          awardedMarks.max = String(marksAvailable);
+          awardedMarks.value = responses[current]?.marksAwarded ?? "";
+        }
         if (answerUpload) {
           answerUpload.value = "";
         }
@@ -1277,6 +1392,11 @@
         resetDownloadState();
         if (questions.length) {
           showQuestion();
+          setPracticeFocus(true);
+          window.requestAnimationFrame(() => {
+            sessionPanel.scrollIntoView({ behavior: "smooth", block: "start" });
+            answerBox.focus({ preventScroll: true });
+          });
         }
       }
 
@@ -1293,7 +1413,7 @@
           return {
             ...item,
             group_index: nextIndex,
-            group_label: `Group ${nextIndex}`,
+            group_label: `Exam question ${nextIndex}`,
           };
         });
 
@@ -1349,9 +1469,12 @@
       function revealAnswer() {
         answerSection.classList.remove("hidden");
         revealBtn.disabled = true;
+        if (awardedMarks) {
+          awardedMarks.focus({ preventScroll: true });
+        }
       }
 
-      function persistResponse(question, rating, answer) {
+      function persistResponse(question, rating, answer, marksAwarded, marksAvailable) {
         if (!question) return Promise.resolve();
         const form = new FormData();
         form.append("question_id", question.id || "");
@@ -1365,6 +1488,8 @@
         form.append("part_number", question.part_number ?? "");
         form.append("part_count", question.part_count ?? "");
         form.append("points", question.points ?? "");
+        form.append("marks_awarded", marksAwarded ?? "");
+        form.append("marks_available", marksAvailable ?? "");
         (question.question_images || []).forEach((path) => form.append("question_images", path));
         (question.answer_images || []).forEach((path) => form.append("answer_images", path));
         (question.group_images || []).forEach((path) => form.append("group_images", path));
@@ -1408,15 +1533,38 @@
           });
       }
 
-      function recordRating(rating) {
+      function recordMarks(skip = false) {
         const answer = answerBox.value.trim();
         const question = questions[current];
+        if (!question) return;
+
+        const marksAvailable = getAvailableMarks(question);
+        const enteredMarks = Number(awardedMarks?.value);
+        if (!skip && (!Number.isFinite(enteredMarks) || enteredMarks < 0 || enteredMarks > marksAvailable)) {
+          if (responseStatus) {
+            responseStatus.textContent = `Enter a mark from 0 to ${marksAvailable}.`;
+            responseStatus.style.color = "#fbbf24";
+          }
+          awardedMarks?.focus();
+          return;
+        }
+
+        const marksAwarded = skip ? 0 : enteredMarks;
+        const rating = skip
+          ? "skip"
+          : marksAwarded >= marksAvailable
+          ? "correct"
+          : marksAwarded > 0
+          ? "partial"
+          : "wrong";
         responses[current] = {
           question,
           answer,
           rating,
+          marksAwarded,
+          marksAvailable,
         };
-        persistResponse(question, rating, answer)
+        persistResponse(question, rating, answer, marksAwarded, marksAvailable)
           .then(() => Promise.all([fetchMastery(), fetchHistory()]))
           .catch(() => {});
         if (current + 1 < questions.length) {
@@ -1430,29 +1578,23 @@
       function showSummary() {
         sessionPanel.classList.add("hidden");
         summaryPanel.classList.remove("hidden");
-        const totals = { correct: 0, partial: 0, wrong: 0 };
         const listFrag = document.createDocumentFragment();
-        const totalPoints = getTotalSessionPoints();
+        const totalMarks = getTotalSessionMarks();
+        let marksEarned = 0;
 
         responses.forEach((entry, idx) => {
-          const { question, rating, answer } = entry || {};
+          const { question, rating, answer, marksAwarded = 0, marksAvailable = 0 } = entry || {};
           if (!question) return;
-          if (rating && totals.hasOwnProperty(rating)) {
-            totals[rating] += 1;
-          }
+          marksEarned += Number(marksAwarded) || 0;
 
           const item = document.createElement("div");
           item.className = "summary-item";
           item.dataset.status = rating || "";
           const badge = document.createElement("div");
           badge.className = `badge-indicator ${rating || ""}`;
-          badge.textContent = rating
-            ? rating === "correct"
-              ? "✅ Correct"
-              : rating === "partial"
-              ? "🟠 Partial"
-              : "❌ Needs work"
-            : "Not rated";
+          badge.textContent = rating === "skip"
+            ? "Skipped"
+            : `${marksAwarded} / ${marksAvailable} marks`;
 
           const title = document.createElement("h4");
           title.style.margin = "0 0 12px";
@@ -1478,22 +1620,28 @@
         summaryList.textContent = "";
         summaryList.appendChild(listFrag);
         const totalGroups = getSessionGroupCount();
-        summaryStats.textContent = `Correct: ${totals.correct} · Partial: ${totals.partial} · Needs work: ${totals.wrong} · ${totalGroups} groups · ${questions.length} parts · Total: ${totalPoints} pts`;
+        summaryStats.textContent = `${marksEarned} of ${totalMarks} marks earned · ${totalGroups} exam questions · ${questions.length} parts`;
         if (retrySessionMistakesBtn) {
           const hasMistakes = responses.some((entry) => {
-            const rating = entry?.rating;
-            return rating === "wrong" || rating === "partial";
+            return entry?.rating === "skip" || Number(entry?.marksAwarded) < Number(entry?.marksAvailable);
           });
           retrySessionMistakesBtn.disabled = !hasMistakes;
         }
         if (summaryDownloadBtn) {
           summaryDownloadBtn.disabled = !questions.length;
         }
+        setPracticeFocus(false);
+        window.requestAnimationFrame(() => {
+          summaryPanel.scrollIntoView({ behavior: "smooth", block: "start" });
+        });
       }
 
       function retrySessionMistakes() {
         const retryItems = responses
-          .filter((entry) => entry?.question && (entry.rating === "wrong" || entry.rating === "partial"))
+          .filter((entry) =>
+            entry?.question &&
+            (entry.rating === "skip" || Number(entry.marksAwarded) < Number(entry.marksAvailable))
+          )
           .map((entry) => entry.question);
 
         if (!retryItems.length) {
@@ -1521,7 +1669,7 @@
         if (!Array.isArray(results) || !results.length) {
           const empty = document.createElement("div");
           empty.className = "empty-state";
-          empty.textContent = "No matching question groups found.";
+          empty.textContent = "No matching exam questions found.";
           searchResults.appendChild(empty);
           return;
         }
@@ -1537,7 +1685,7 @@
           const titleWrap = document.createElement("div");
           const title = document.createElement("strong");
           title.style.fontSize = "1rem";
-          title.textContent = result.group_title || "Question group";
+          title.textContent = result.group_title || "Exam question";
           const meta = document.createElement("div");
           meta.className = "topic-meta";
           meta.textContent = result.topic || "";
@@ -1555,7 +1703,7 @@
               .then((res) => res.json().then((payload) => ({ res, payload })))
               .then(({ res, payload }) => {
                 if (!res.ok || !payload?.success) {
-                  throw new Error(payload?.error || "Failed to load question group");
+                  throw new Error(payload?.error || "Failed to load exam question");
                 }
                 appendQuestionsToSession(payload.items || []);
                 if (searchStatus) {
@@ -1567,7 +1715,7 @@
               .catch((error) => {
                 console.error(error);
                 if (searchStatus) {
-                  searchStatus.textContent = error.message || "Could not add that question group.";
+                  searchStatus.textContent = error.message || "Could not add that exam question.";
                 }
               })
               .finally(() => {
@@ -1728,9 +1876,27 @@
         contextToggle.textContent = showContext ? 'Hide full question context' : 'Show full question context';
         showQuestion();
       });
-      ratingButtons.forEach((btn) =>
-        btn.addEventListener("click", () => recordRating(btn.dataset.rating))
-      );
+      saveMarksBtn?.addEventListener("click", () => recordMarks(false));
+      fullMarksBtn?.addEventListener("click", () => {
+        if (awardedMarks) {
+          awardedMarks.value = String(getAvailableMarks(questions[current]));
+          awardedMarks.focus();
+        }
+      });
+      skipQuestionBtn?.addEventListener("click", () => recordMarks(true));
+      awardedMarks?.addEventListener("keydown", (evt) => {
+        if (evt.key === "Enter") {
+          evt.preventDefault();
+          recordMarks(false);
+        }
+      });
+      toggleSupportingPanelsBtn?.addEventListener("click", () => {
+        const isOpen = practiceApp?.classList.toggle("show-supporting-panels") || false;
+        toggleSupportingPanelsBtn.setAttribute("aria-expanded", String(isOpen));
+        toggleSupportingPanelsBtn.textContent = isOpen
+          ? "Hide progress & search"
+          : "Show progress & search";
+      });
 
       // Keep focus in the answer box when inserting code; Tab inserts spaces
       answerBox.addEventListener('keydown', (evt) => {

@@ -33,6 +33,7 @@ from shared.bank_generation import (
 from shared.bank_helpers import (
     available_bank_options,
     build_question_lookup,
+    calculate_difficulty_breakdown as shared_calculate_difficulty_breakdown,
     calculate_topic_points as shared_calculate_topic_points,
     collect_mark_breakdown as shared_collect_mark_breakdown,
     generate_questions as shared_generate_questions,
@@ -98,6 +99,10 @@ SEO_COPY = {
     "ECAS": {
         "title": "Cambridge AS Economics Question Bank | Paper Cuts",
         "description": "Build AS Economics multiple-choice test papers from image-based questions and answer keys.",
+    },
+    "ECIG": {
+        "title": "Cambridge IGCSE Economics Question Bank | Paper Cuts",
+        "description": "Build IGCSE Economics papers from syllabus-mapped image-based questions and answer keys.",
     },
     "PHAS": {
         "title": "Cambridge AS Physics Question Bank | Paper Cuts",
@@ -473,6 +478,10 @@ def generate_pdf(bank_id):
         selected_questions,
         get_question_points=get_question_points,
     )
+    difficulty_breakdown = shared_calculate_difficulty_breakdown(
+        (item.get('question', item) for item in normalized_questions),
+        get_points=get_question_points,
+    )
 
     title_page_options = shared_build_title_page_options(
         request.form,
@@ -497,6 +506,7 @@ def generate_pdf(bank_id):
             'answer_pdf_url': answer_pdf_url,
             'warning_message': warning_message,
             'total_points': total_points,
+            'difficulty_breakdown': difficulty_breakdown,
         })
 
     template_data.update({
@@ -504,6 +514,7 @@ def generate_pdf(bank_id):
         'answer_pdf_url': answer_pdf_url,
         'warning_message': warning_message,
         'total_points': total_points,
+        'difficulty_breakdown': difficulty_breakdown,
     })
 
     return render_template('index.html', **template_data)

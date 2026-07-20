@@ -1,0 +1,201 @@
+Question Bank Importer v1.3
+Created: 2026-07-18T18:05:30
+Master: /Users/fergal.mcgee/Documents/Projects/QuestionBankTest/ECIG/IGCSEEconomics.json
+Backup: /Users/fergal.mcgee/Documents/Projects/QuestionBankTest/ECIG/backups/IGCSEEconomics_20260718_180530.json
+Master SHA-256 before: 7cee9e72de7413d0809c1f723804fa272b8722735f66cffb932006aef67de50c
+Master SHA-256 after:  4733670c4ab26ec006bf5f1bb32d29b6558368bc947481b9a9bcb756147fa861
+
+SUMMARY
+  Groups before:            165
+  Questions before:         165
+  Groups added:             180
+  Questions added:          180
+  Identical groups skipped: 0
+  Blocked groups:           0
+  Errors:                   0
+  Warnings:                 0
+
+ACTIONS
+  [ADD] EC_S23_11_01 | 1.1 The nature of the basic economic problem -> 1.1 The nature of the basic economic problem | 1 question(s) | exact
+  [ADD] EC_S23_11_03 | 1.2 Factors of production -> 1.2 Factors of production | 1 question(s) | exact
+  [ADD] EC_S23_11_02 | 1.4 Production possibility curve (PPC) diagrams -> 1.4 Production possibility curve (PPC) diagrams | 1 question(s) | exact
+  [ADD] EC_S23_11_05 | 2.2 Demand -> 2.2 Demand | 1 question(s) | exact
+  [ADD] EC_S23_11_09 | 2.3 Supply -> 2.3 Supply | 1 question(s) | exact
+  [ADD] EC_S23_11_07 | 2.6 Price elasticity of demand (PED) -> 2.6 Price elasticity of demand (PED) | 1 question(s) | exact
+  [ADD] EC_S23_11_06 | 2.7 Price elasticity of supply (PES) -> 2.7 Price elasticity of supply (PES) | 1 question(s) | exact
+  [ADD] EC_S23_11_08 | 2.9 Market failure -> 2.9 Market failure | 1 question(s) | exact
+  [ADD] EC_S23_11_10 | 2.10 Mixed economic system -> 2.10 Mixed economic system | 1 question(s) | exact
+  [ADD] EC_S23_11_21 | 2.10 Mixed economic system -> 2.10 Mixed economic system | 1 question(s) | exact
+  [ADD] EC_S23_11_11 | 3.1 Money and banking -> 3.1 Money and banking | 1 question(s) | exact
+  [ADD] EC_S23_11_12 | 3.2 Households -> 3.2 Households | 1 question(s) | exact
+  [ADD] EC_S23_11_19 | 3.2 Households -> 3.2 Households | 1 question(s) | exact
+  [ADD] EC_S23_11_13 | 3.3 Workers -> 3.3 Workers | 1 question(s) | exact
+  [ADD] EC_S23_11_14 | 3.4 Firms -> 3.4 Firms | 1 question(s) | exact
+  [ADD] EC_S23_11_16 | 3.4 Firms -> 3.4 Firms | 1 question(s) | exact
+  [ADD] EC_S23_11_15 | 3.6 Firms’ costs, revenue and objectives -> 3.6 Firms’ costs, revenue and objectives | 1 question(s) | exact
+  [ADD] EC_S23_11_04 | 4.1 Government macroeconomic intervention -> 4.1 Government macroeconomic intervention | 1 question(s) | exact
+  [ADD] EC_S23_11_17 | 4.1 Government macroeconomic intervention -> 4.1 Government macroeconomic intervention | 1 question(s) | exact
+  [ADD] EC_S23_11_18 | 4.3 Monetary policy -> 4.3 Monetary policy | 1 question(s) | exact
+  [ADD] EC_S23_11_20 | 4.4 Supply-side policy -> 4.4 Supply-side policy | 1 question(s) | exact
+  [ADD] EC_S23_11_22 | 4.6 Employment and unemployment -> 4.6 Employment and unemployment | 1 question(s) | exact
+  [ADD] EC_S23_11_23 | 4.7 Inflation -> 4.7 Inflation | 1 question(s) | exact
+  [ADD] EC_S23_11_24 | 5.1 Living standards -> 5.1 Living standards | 1 question(s) | exact
+  [ADD] EC_S23_11_25 | 5.3 Population -> 5.3 Population | 1 question(s) | exact
+  [ADD] EC_S23_11_26 | 5.4 Differences in economic development between countries -> 5.4 Differences in economic development between countries | 1 question(s) | exact
+  [ADD] EC_S23_11_27 | 6.2 Globalisation and trade restrictions -> 6.2 Globalisation and trade restrictions | 1 question(s) | exact
+  [ADD] EC_S23_11_28 | 6.2 Globalisation and trade restrictions -> 6.2 Globalisation and trade restrictions | 1 question(s) | exact
+  [ADD] EC_S23_11_29 | 6.3 Foreign exchange rates -> 6.3 Foreign exchange rates | 1 question(s) | exact
+  [ADD] EC_S23_11_30 | 6.4 Current account of the balance of payments -> 6.4 Current account of the balance of payments | 1 question(s) | exact
+  [ADD] EC_S23_12_01 | 1.1 The nature of the basic economic problem -> 1.1 The nature of the basic economic problem | 1 question(s) | exact
+  [ADD] EC_S23_12_03 | 1.3 Opportunity cost -> 1.3 Opportunity cost | 1 question(s) | exact
+  [ADD] EC_S23_12_02 | 1.4 Production possibility curve (PPC) diagrams -> 1.4 Production possibility curve (PPC) diagrams | 1 question(s) | exact
+  [ADD] EC_S23_12_05 | 2.2 Demand -> 2.2 Demand | 1 question(s) | exact
+  [ADD] EC_S23_12_07 | 2.3 Supply -> 2.3 Supply | 1 question(s) | exact
+  [ADD] EC_S23_12_09 | 2.5 Price changes -> 2.5 Price changes | 1 question(s) | exact
+  [ADD] EC_S23_12_06 | 2.6 Price elasticity of demand (PED) -> 2.6 Price elasticity of demand (PED) | 1 question(s) | exact
+  [ADD] EC_S23_12_08 | 2.9 Market failure -> 2.9 Market failure | 1 question(s) | exact
+  [ADD] EC_S23_12_10 | 2.10 Mixed economic system -> 2.10 Mixed economic system | 1 question(s) | exact
+  [ADD] EC_S23_12_18 | 2.10 Mixed economic system -> 2.10 Mixed economic system | 1 question(s) | exact
+  [ADD] EC_S23_12_11 | 3.1 Money and banking -> 3.1 Money and banking | 1 question(s) | exact
+  [ADD] EC_S23_12_12 | 3.1 Money and banking -> 3.1 Money and banking | 1 question(s) | exact
+  [ADD] EC_S23_12_13 | 3.3 Workers -> 3.3 Workers | 1 question(s) | exact
+  [ADD] EC_S23_12_16 | 3.4 Firms -> 3.4 Firms | 1 question(s) | exact
+  [ADD] EC_S23_12_14 | 3.6 Firms’ costs, revenue and objectives -> 3.6 Firms’ costs, revenue and objectives | 1 question(s) | exact
+  [ADD] EC_S23_12_15 | 3.6 Firms’ costs, revenue and objectives -> 3.6 Firms’ costs, revenue and objectives | 1 question(s) | exact
+  [ADD] EC_S23_12_04 | 4.1 Government macroeconomic intervention -> 4.1 Government macroeconomic intervention | 1 question(s) | exact
+  [ADD] EC_S23_12_17 | 4.2 Fiscal policy -> 4.2 Fiscal policy | 1 question(s) | exact
+  [ADD] EC_S23_12_20 | 4.4 Supply-side policy -> 4.4 Supply-side policy | 1 question(s) | exact
+  [ADD] EC_S23_12_21 | 4.5 Economic growth -> 4.5 Economic growth | 1 question(s) | exact
+  [ADD] EC_S23_12_22 | 4.6 Employment and unemployment -> 4.6 Employment and unemployment | 1 question(s) | exact
+  [ADD] EC_S23_12_23 | 4.6 Employment and unemployment -> 4.6 Employment and unemployment | 1 question(s) | exact
+  [ADD] EC_S23_12_19 | 4.7 Inflation -> 4.7 Inflation | 1 question(s) | exact
+  [ADD] EC_S23_12_24 | 5.2 Poverty -> 5.2 Poverty | 1 question(s) | exact
+  [ADD] EC_S23_12_25 | 5.2 Poverty -> 5.2 Poverty | 1 question(s) | exact
+  [ADD] EC_S23_12_26 | 5.4 Differences in economic development between countries -> 5.4 Differences in economic development between countries | 1 question(s) | exact
+  [ADD] EC_S23_12_28 | 6.2 Globalisation and trade restrictions -> 6.2 Globalisation and trade restrictions | 1 question(s) | exact
+  [ADD] EC_S23_12_29 | 6.3 Foreign exchange rates -> 6.3 Foreign exchange rates | 1 question(s) | exact
+  [ADD] EC_S23_12_27 | 6.4 Current account of the balance of payments -> 6.4 Current account of the balance of payments | 1 question(s) | exact
+  [ADD] EC_S23_12_30 | 6.4 Current account of the balance of payments -> 6.4 Current account of the balance of payments | 1 question(s) | exact
+  [ADD] EC_S23_13_01 | 1.1 The nature of the basic economic problem -> 1.1 The nature of the basic economic problem | 1 question(s) | exact
+  [ADD] EC_S23_13_02 | 1.4 Production possibility curve (PPC) diagrams -> 1.4 Production possibility curve (PPC) diagrams | 1 question(s) | exact
+  [ADD] EC_S23_13_06 | 2.3 Supply -> 2.3 Supply | 1 question(s) | exact
+  [ADD] EC_S23_13_05 | 2.4 Price determination -> 2.4 Price determination | 1 question(s) | exact
+  [ADD] EC_S23_13_09 | 2.5 Price changes -> 2.5 Price changes | 1 question(s) | exact
+  [ADD] EC_S23_13_07 | 2.7 Price elasticity of supply (PES) -> 2.7 Price elasticity of supply (PES) | 1 question(s) | exact
+  [ADD] EC_S23_13_08 | 2.9 Market failure -> 2.9 Market failure | 1 question(s) | exact
+  [ADD] EC_S23_13_17 | 2.9 Market failure -> 2.9 Market failure | 1 question(s) | exact
+  [ADD] EC_S23_13_10 | 2.10 Mixed economic system -> 2.10 Mixed economic system | 1 question(s) | exact
+  [ADD] EC_S23_13_22 | 2.10 Mixed economic system -> 2.10 Mixed economic system | 1 question(s) | exact
+  [ADD] EC_S23_13_11 | 3.1 Money and banking -> 3.1 Money and banking | 1 question(s) | exact
+  [ADD] EC_S23_13_12 | 3.1 Money and banking -> 3.1 Money and banking | 1 question(s) | exact
+  [ADD] EC_S23_13_03 | 3.3 Workers -> 3.3 Workers | 1 question(s) | exact
+  [ADD] EC_S23_13_13 | 3.3 Workers -> 3.3 Workers | 1 question(s) | exact
+  [ADD] EC_S23_13_14 | 3.4 Firms -> 3.4 Firms | 1 question(s) | exact
+  [ADD] EC_S23_13_15 | 3.4 Firms -> 3.4 Firms | 1 question(s) | exact
+  [ADD] EC_S23_13_16 | 3.4 Firms -> 3.4 Firms | 1 question(s) | exact
+  [ADD] EC_S23_13_04 | 4.1 Government macroeconomic intervention -> 4.1 Government macroeconomic intervention | 1 question(s) | exact
+  [ADD] EC_S23_13_19 | 4.2 Fiscal policy -> 4.2 Fiscal policy | 1 question(s) | exact
+  [ADD] EC_S23_13_20 | 4.4 Supply-side policy -> 4.4 Supply-side policy | 1 question(s) | exact
+  [ADD] EC_S23_13_21 | 4.5 Economic growth -> 4.5 Economic growth | 1 question(s) | exact
+  [ADD] EC_S23_13_23 | 4.7 Inflation -> 4.7 Inflation | 1 question(s) | exact
+  [ADD] EC_S23_13_24 | 5.2 Poverty -> 5.2 Poverty | 1 question(s) | exact
+  [ADD] EC_S23_13_25 | 5.3 Population -> 5.3 Population | 1 question(s) | exact
+  [ADD] EC_S23_13_26 | 5.4 Differences in economic development between countries -> 5.4 Differences in economic development between countries | 1 question(s) | exact
+  [ADD] EC_S23_13_27 | 6.1 Specialisation and free trade -> 6.1 Specialisation and free trade | 1 question(s) | exact
+  [ADD] EC_S23_13_28 | 6.2 Globalisation and trade restrictions -> 6.2 Globalisation and trade restrictions | 1 question(s) | exact
+  [ADD] EC_S23_13_18 | 6.3 Foreign exchange rates -> 6.3 Foreign exchange rates | 1 question(s) | exact
+  [ADD] EC_S23_13_29 | 6.3 Foreign exchange rates -> 6.3 Foreign exchange rates | 1 question(s) | exact
+  [ADD] EC_S23_13_30 | 6.4 Current account of the balance of payments -> 6.4 Current account of the balance of payments | 1 question(s) | exact
+  [ADD] EC_S24_11_01 | 1.1 The nature of the basic economic problem -> 1.1 The nature of the basic economic problem | 1 question(s) | exact
+  [ADD] EC_S24_11_02 | 1.3 Opportunity cost -> 1.3 Opportunity cost | 1 question(s) | exact
+  [ADD] EC_S24_11_03 | 1.4 Production possibility curve (PPC) diagrams -> 1.4 Production possibility curve (PPC) diagrams | 1 question(s) | exact
+  [ADD] EC_S24_11_04 | 2.2 Demand -> 2.2 Demand | 1 question(s) | exact
+  [ADD] EC_S24_11_06 | 2.2 Demand -> 2.2 Demand | 1 question(s) | exact
+  [ADD] EC_S24_11_05 | 2.3 Supply -> 2.3 Supply | 1 question(s) | exact
+  [ADD] EC_S24_11_07 | 2.6 Price elasticity of demand (PED) -> 2.6 Price elasticity of demand (PED) | 1 question(s) | exact
+  [ADD] EC_S24_11_08 | 2.8 Market economic system -> 2.8 Market economic system | 1 question(s) | exact
+  [ADD] EC_S24_11_09 | 2.9 Market failure -> 2.9 Market failure | 1 question(s) | exact
+  [ADD] EC_S24_11_10 | 3.3 Workers -> 3.3 Workers | 1 question(s) | exact
+  [ADD] EC_S24_11_11 | 3.3 Workers -> 3.3 Workers | 1 question(s) | exact
+  [ADD] EC_S24_11_24 | 3.3 Workers -> 3.3 Workers | 1 question(s) | exact
+  [ADD] EC_S24_11_15 | 3.4 Firms -> 3.4 Firms | 1 question(s) | exact
+  [ADD] EC_S24_11_12 | 3.5 Firms and production -> 3.5 Firms and production | 1 question(s) | exact
+  [ADD] EC_S24_11_13 | 3.6 Firms’ costs, revenue and objectives -> 3.6 Firms’ costs, revenue and objectives | 1 question(s) | exact
+  [ADD] EC_S24_11_14 | 3.6 Firms’ costs, revenue and objectives -> 3.6 Firms’ costs, revenue and objectives | 1 question(s) | exact
+  [ADD] EC_S24_11_16 | 3.7 Types of markets -> 3.7 Types of markets | 1 question(s) | exact
+  [ADD] EC_S24_11_17 | 4.1 Government macroeconomic intervention -> 4.1 Government macroeconomic intervention | 1 question(s) | exact
+  [ADD] EC_S24_11_18 | 4.2 Fiscal policy -> 4.2 Fiscal policy | 1 question(s) | exact
+  [ADD] EC_S24_11_19 | 4.3 Monetary policy -> 4.3 Monetary policy | 1 question(s) | exact
+  [ADD] EC_S24_11_20 | 4.4 Supply-side policy -> 4.4 Supply-side policy | 1 question(s) | exact
+  [ADD] EC_S24_11_21 | 4.5 Economic growth -> 4.5 Economic growth | 1 question(s) | exact
+  [ADD] EC_S24_11_22 | 4.6 Employment and unemployment -> 4.6 Employment and unemployment | 1 question(s) | exact
+  [ADD] EC_S24_11_23 | 4.7 Inflation -> 4.7 Inflation | 1 question(s) | exact
+  [ADD] EC_S24_11_25 | 5.3 Population -> 5.3 Population | 1 question(s) | exact
+  [ADD] EC_S24_11_26 | 5.4 Differences in economic development between countries -> 5.4 Differences in economic development between countries | 1 question(s) | exact
+  [ADD] EC_S24_11_27 | 6.1 Specialisation and free trade -> 6.1 Specialisation and free trade | 1 question(s) | exact
+  [ADD] EC_S24_11_28 | 6.2 Globalisation and trade restrictions -> 6.2 Globalisation and trade restrictions | 1 question(s) | exact
+  [ADD] EC_S24_11_29 | 6.3 Foreign exchange rates -> 6.3 Foreign exchange rates | 1 question(s) | exact
+  [ADD] EC_S24_11_30 | 6.4 Current account of the balance of payments -> 6.4 Current account of the balance of payments | 1 question(s) | exact
+  [ADD] EC_S24_12_01 | 1.1 The nature of the basic economic problem -> 1.1 The nature of the basic economic problem | 1 question(s) | exact
+  [ADD] EC_S24_12_02 | 1.3 Opportunity cost -> 1.3 Opportunity cost | 1 question(s) | exact
+  [ADD] EC_S24_12_03 | 1.4 Production possibility curve (PPC) diagrams -> 1.4 Production possibility curve (PPC) diagrams | 1 question(s) | exact
+  [ADD] EC_S24_12_05 | 2.2 Demand -> 2.2 Demand | 1 question(s) | exact
+  [ADD] EC_S24_12_06 | 2.2 Demand -> 2.2 Demand | 1 question(s) | exact
+  [ADD] EC_S24_12_07 | 2.4 Price determination -> 2.4 Price determination | 1 question(s) | exact
+  [ADD] EC_S24_12_08 | 2.7 Price elasticity of supply (PES) -> 2.7 Price elasticity of supply (PES) | 1 question(s) | exact
+  [ADD] EC_S24_12_09 | 2.10 Mixed economic system -> 2.10 Mixed economic system | 1 question(s) | exact
+  [ADD] EC_S24_12_17 | 2.10 Mixed economic system -> 2.10 Mixed economic system | 1 question(s) | exact
+  [ADD] EC_S24_12_19 | 2.10 Mixed economic system -> 2.10 Mixed economic system | 1 question(s) | exact
+  [ADD] EC_S24_12_15 | 3.1 Money and banking -> 3.1 Money and banking | 1 question(s) | exact
+  [ADD] EC_S24_12_11 | 3.2 Households -> 3.2 Households | 1 question(s) | exact
+  [ADD] EC_S24_12_10 | 3.3 Workers -> 3.3 Workers | 1 question(s) | exact
+  [ADD] EC_S24_12_12 | 3.4 Firms -> 3.4 Firms | 1 question(s) | exact
+  [ADD] EC_S24_12_13 | 3.6 Firms’ costs, revenue and objectives -> 3.6 Firms’ costs, revenue and objectives | 1 question(s) | exact
+  [ADD] EC_S24_12_14 | 3.6 Firms’ costs, revenue and objectives -> 3.6 Firms’ costs, revenue and objectives | 1 question(s) | exact
+  [ADD] EC_S24_12_16 | 3.7 Types of markets -> 3.7 Types of markets | 1 question(s) | exact
+  [ADD] EC_S24_12_04 | 4.1 Government macroeconomic intervention -> 4.1 Government macroeconomic intervention | 1 question(s) | exact
+  [ADD] EC_S24_12_20 | 4.4 Supply-side policy -> 4.4 Supply-side policy | 1 question(s) | exact
+  [ADD] EC_S24_12_21 | 4.5 Economic growth -> 4.5 Economic growth | 1 question(s) | exact
+  [ADD] EC_S24_12_22 | 4.6 Employment and unemployment -> 4.6 Employment and unemployment | 1 question(s) | exact
+  [ADD] EC_S24_12_18 | 4.7 Inflation -> 4.7 Inflation | 1 question(s) | exact
+  [ADD] EC_S24_12_23 | 4.7 Inflation -> 4.7 Inflation | 1 question(s) | exact
+  [ADD] EC_S24_12_24 | 5.1 Living standards -> 5.1 Living standards | 1 question(s) | exact
+  [ADD] EC_S24_12_26 | 5.3 Population -> 5.3 Population | 1 question(s) | exact
+  [ADD] EC_S24_12_25 | 5.4 Differences in economic development between countries -> 5.4 Differences in economic development between countries | 1 question(s) | exact
+  [ADD] EC_S24_12_27 | 6.2 Globalisation and trade restrictions -> 6.2 Globalisation and trade restrictions | 1 question(s) | exact
+  [ADD] EC_S24_12_28 | 6.3 Foreign exchange rates -> 6.3 Foreign exchange rates | 1 question(s) | exact
+  [ADD] EC_S24_12_29 | 6.3 Foreign exchange rates -> 6.3 Foreign exchange rates | 1 question(s) | exact
+  [ADD] EC_S24_12_30 | 6.4 Current account of the balance of payments -> 6.4 Current account of the balance of payments | 1 question(s) | exact
+  [ADD] EC_S24_13_01 | 1.1 The nature of the basic economic problem -> 1.1 The nature of the basic economic problem | 1 question(s) | exact
+  [ADD] EC_S24_13_02 | 1.2 Factors of production -> 1.2 Factors of production | 1 question(s) | exact
+  [ADD] EC_S24_13_03 | 1.3 Opportunity cost -> 1.3 Opportunity cost | 1 question(s) | exact
+  [ADD] EC_S24_13_04 | 2.1 The role of markets in allocating resources -> 2.1 The role of markets in allocating resources | 1 question(s) | exact
+  [ADD] EC_S24_13_06 | 2.6 Price elasticity of demand (PED) -> 2.6 Price elasticity of demand (PED) | 1 question(s) | exact
+  [ADD] EC_S24_13_08 | 2.7 Price elasticity of supply (PES) -> 2.7 Price elasticity of supply (PES) | 1 question(s) | exact
+  [ADD] EC_S24_13_09 | 2.10 Mixed economic system -> 2.10 Mixed economic system | 1 question(s) | exact
+  [ADD] EC_S24_13_18 | 2.10 Mixed economic system -> 2.10 Mixed economic system | 1 question(s) | exact
+  [ADD] EC_S24_13_10 | 3.1 Money and banking -> 3.1 Money and banking | 1 question(s) | exact
+  [ADD] EC_S24_13_05 | 3.3 Workers -> 3.3 Workers | 1 question(s) | exact
+  [ADD] EC_S24_13_12 | 3.3 Workers -> 3.3 Workers | 1 question(s) | exact
+  [ADD] EC_S24_13_07 | 3.4 Firms -> 3.4 Firms | 1 question(s) | exact
+  [ADD] EC_S24_13_13 | 3.4 Firms -> 3.4 Firms | 1 question(s) | exact
+  [ADD] EC_S24_13_14 | 3.4 Firms -> 3.4 Firms | 1 question(s) | exact
+  [ADD] EC_S24_13_11 | 3.5 Firms and production -> 3.5 Firms and production | 1 question(s) | exact
+  [ADD] EC_S24_13_15 | 3.5 Firms and production -> 3.5 Firms and production | 1 question(s) | exact
+  [ADD] EC_S24_13_16 | 3.6 Firms’ costs, revenue and objectives -> 3.6 Firms’ costs, revenue and objectives | 1 question(s) | exact
+  [ADD] EC_S24_13_20 | 4.2 Fiscal policy -> 4.2 Fiscal policy | 1 question(s) | exact
+  [ADD] EC_S24_13_19 | 4.3 Monetary policy -> 4.3 Monetary policy | 1 question(s) | exact
+  [ADD] EC_S24_13_21 | 4.5 Economic growth -> 4.5 Economic growth | 1 question(s) | exact
+  [ADD] EC_S24_13_22 | 4.6 Employment and unemployment -> 4.6 Employment and unemployment | 1 question(s) | exact
+  [ADD] EC_S24_13_17 | 4.7 Inflation -> 4.7 Inflation | 1 question(s) | exact
+  [ADD] EC_S24_13_23 | 4.7 Inflation -> 4.7 Inflation | 1 question(s) | exact
+  [ADD] EC_S24_13_24 | 5.1 Living standards -> 5.1 Living standards | 1 question(s) | exact
+  [ADD] EC_S24_13_25 | 5.2 Poverty -> 5.2 Poverty | 1 question(s) | exact
+  [ADD] EC_S24_13_26 | 5.3 Population -> 5.3 Population | 1 question(s) | exact
+  [ADD] EC_S24_13_27 | 6.1 Specialisation and free trade -> 6.1 Specialisation and free trade | 1 question(s) | exact
+  [ADD] EC_S24_13_28 | 6.2 Globalisation and trade restrictions -> 6.2 Globalisation and trade restrictions | 1 question(s) | exact
+  [ADD] EC_S24_13_29 | 6.3 Foreign exchange rates -> 6.3 Foreign exchange rates | 1 question(s) | exact
+  [ADD] EC_S24_13_30 | 6.4 Current account of the balance of payments -> 6.4 Current account of the balance of payments | 1 question(s) | exact
+
+ISSUES
+  None

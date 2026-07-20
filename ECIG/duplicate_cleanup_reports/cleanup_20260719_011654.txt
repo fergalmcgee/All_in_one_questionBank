@@ -1,0 +1,38 @@
+Question Bank Importer v1.4 — Duplicate cleanup
+Master: /Users/fergal.mcgee/Documents/Projects/QuestionBankTest/ECIG/IGCSEEconomics.json
+Backup: /Users/fergal.mcgee/Documents/Projects/QuestionBankTest/ECIG/backups/IGCSEEconomics_20260719_011654_before_duplicate_cleanup.json
+Questions removed: 32
+Empty groups removed: 32
+
+REMOVED EC_W22_13_28 | 6.4 Current account of the balance of payments | EC_W22_13_28 | Vietnamese companies buy insurance from companies in the US. How will this transaction be recorded in the Vietnamese balance of payments?
+REMOVED EC_W22_13_27 | 6.4 Current account of the balance of payments | EC_W22_13_27 | The table shows some details from a country’s balance of payments. The country has no secondary income. What is the country’s balance on its current account?
+REMOVED EC_W22_12_28 | 6.4 Current account of the balance of payments | EC_W22_12_28 | Vietnamese companies buy insurance from companies in the US. How will this transaction be recorded in the Vietnamese balance of payments?
+REMOVED EC_S21_12_30 | 6.4 Current account of the balance of payments | EC_S21_12_30 | A country has a deficit on its current account of its balance of payments. What could increase the size of its deficit?
+REMOVED EC_S21_13_30 | 6.4 Current account of the balance of payments | EC_S21_13_30 | A country has a deficit on its current account of its balance of payments. What could increase the size of its deficit?
+REMOVED EC_S21_12_24 | 5.3 Population | EC_S21_12_24 | The diagrams show birth rate (BR) and death rate (DR) in three countries, X, Y and Z, in two years, 1 and 2. There was no migration. Where was there a rise in population in year 1 
+REMOVED EC_S21_13_24 | 5.3 Population | EC_S21_13_24 | The diagrams show birth rate (BR) and death rate (DR) in three countries, X, Y and Z, in two years, 1 and 2. There was no migration. Where was there a rise in population in year 1 
+REMOVED EC_S21_12_25 | 5.2 Poverty | EC_S21_12_25 | The richest 60% of the population of a high-income economy received an increase in income. The income of the rest of the population did not change. What happened to absolute and re
+REMOVED EC_S21_13_25 | 5.2 Poverty | EC_S21_13_25 | The richest 60% of the population of a high-income economy received an increase in income. The income of the rest of the population did not change. What happened to absolute and re
+REMOVED EC_S21_12_26 | 5.1 Living standards | EC_S21_12_26 | Gross Domestic Product (GDP) is a better measure of comparative living standards when it is adjusted for the effects of
+REMOVED EC_S21_13_26 | 5.1 Living standards | EC_S21_13_26 | Gross Domestic Product (GDP) is a better measure of comparative living standards when it is adjusted for the effects of
+REMOVED EC_S22_12_26 | 5.1 Living standards | EC_S22_12_26 | The table shows some economic indicators. Which increase in the first indicator is most likely to lead to an increase in the second indicator?
+REMOVED EC_S22_13_26 | 5.1 Living standards | EC_S22_13_26 | The table shows some economic indicators. Which increase in the first indicator is most likely to lead to an increase in the second indicator?
+REMOVED EC_S21_12_23 | 4.7 Inflation | EC_S21_12_23 | In a year, two changes occurred in a company. Company directors’ salaries increased by 15%. Office workers’ wages increased by 5%. The rate of inflation was 3.4%. What happened to 
+REMOVED EC_S21_13_23 | 4.7 Inflation | EC_S21_13_23 | In a year, two changes occurred in a company. Company directors’ salaries increased by 15%. Office workers’ wages increased by 5%. The rate of inflation was 3.4%. What happened to 
+REMOVED EC_S21_12_22 | 4.6 Employment and unemployment | EC_S21_12_22 | The table compares the distribution of employment in selected industries in two years. How did the distribution of employment change between year 1 and year 2?
+REMOVED EC_S21_13_22 | 4.6 Employment and unemployment | EC_S21_13_22 | The table compares the distribution of employment in selected industries in two years. How did the distribution of employment change between year 1 and year 2?
+REMOVED EC_S21_12_21 | 4.5 Economic growth | EC_S21_12_21 | Economic growth can be defined as
+REMOVED EC_S21_13_21 | 4.5 Economic growth | EC_S21_13_21 | Economic growth can be defined as
+REMOVED EC_W22_13_12 | 3.3 Workers | EC_W22_13_12 | A musician has a choice of playing for an orchestra in either Germany or England. Which combination of incomes and cost of living is most likely to cause her to choose the German o
+REMOVED EC_W22_12_12 | 3.3 Workers | EC_W22_12_12 | A musician has a choice of playing for an orchestra in either Germany or England. Which combination of incomes and cost of living is most likely to cause her to choose the German o
+REMOVED EC_W22_13_11 | 3.2 Households | EC_W22_13_11 | Which statement about different income groups is correct?
+REMOVED EC_W22_12_11 | 3.2 Households | EC_W22_12_11 | Which statement about different income groups is correct?
+REMOVED EC_W22_13_10 | 3.1 Money and banking | EC_W22_13_10 | Which advantage do coins have that makes them more suitable than paper banknotes to act as money?
+REMOVED EC_W22_13_09 | 3.1 Money and banking | EC_W22_13_09 | Which organisations can directly fund the growth of firms?
+REMOVED EC_W22_12_10 | 3.1 Money and banking | EC_W22_12_10 | Which advantage do coins have that makes them more suitable than paper banknotes to act as money?
+REMOVED EC_W22_12_09 | 3.1 Money and banking | EC_W22_12_09 | Which organisations can directly fund the growth of firms?
+REMOVED EC_W22_12_01 | 1.3 Opportunity cost | EC_W22_12_01 | The Chinese government is concerned about the level of poverty and the need for more resources in low-income regions of the country. As a result, it is increasing its expenditure i
+REMOVED EC_S22_12_02 | 1.3 Opportunity cost | EC_S22_12_02 | A student has nothing to do on a Friday evening. She withdraws $5 from the $100 she has in a savings account and buys a present to take to a party, to which admission is free. What
+REMOVED EC_S22_13_02 | 1.3 Opportunity cost | EC_S22_13_02 | A student has nothing to do on a Friday evening. She withdraws $5 from the $100 she has in a savings account and buys a present to take to a party, to which admission is free. What
+REMOVED EC_W22_13_02 | 1.2 Factors of production | EC_W22_13_02 | An airline needs people and equipment. These can be divided into factors of production. What is allocated to its correct factor of production?
+REMOVED EC_W22_12_02 | 1.2 Factors of production | EC_W22_12_02 | An airline needs people and equipment. These can be divided into factors of production. What is allocated to its correct factor of production?

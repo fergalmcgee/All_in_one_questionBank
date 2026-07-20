@@ -1,0 +1,41 @@
+Question Bank Importer v1.1
+Created: 2026-07-16T05:04:46
+Master: /Users/fergal.mcgee/Documents/Projects/QuestionBankTest/CSIG/IGTheory.json
+Backup: /Users/fergal.mcgee/Documents/Projects/QuestionBankTest/CSIG/backups/IGTheory_20260716_050446.json
+Master SHA-256 before: c7baddda35a9d5c0a9453e5e6bb2309f3d1c99bed0a0f63833bb28f9ddd90466
+Master SHA-256 after:  188114b4b30fc2b21dea033fa4e3c1100254b9d982bbe69a37b8d79fcd9723d1
+
+SUMMARY
+  Groups before:            378
+  Questions before:         1043
+  Groups added:             13
+  Questions added:          35
+  Identical groups skipped: 0
+  Blocked groups:           0
+  Errors:                   0
+  Warnings:                 8
+
+ACTIONS
+  [ADD] DR_M26_12_1 | Data Representation -> Data Representation | 2 question(s) | exact
+  [ADD] DR_M26_12_6 | Data Representation -> Data Representation | 5 question(s) | exact
+  [ADD] DT_M26_12_3 | Data Transmission -> Data Transmission | 2 question(s) | exact
+  [ADD] DT_M26_12_4 | Data Transmission -> Data Transmission | 1 question(s) | exact
+  [ADD] DT_M26_12_7 | Data Transmission -> Data Transmission | 4 question(s) | exact
+  [ADD] DT_M26_12_9 | Data Transmission -> Data Transmission | 1 question(s) | exact
+  [ADD] HW_M26_12_5 | Hardware -> Hardware | 5 question(s) | exact
+  [ADD] SW_M26_12_8 | Software -> Software | 3 question(s) | exact
+  [ADD] SW_M26_12_9 | Software -> Software | 2 question(s) | exact
+  [ADD] IU_M26_12_2 | The Internet -> The Internet | 5 question(s) | exact
+  [ADD] CS_M26_12_8 | Cyber Security -> Cyber Security | 1 question(s) | exact
+  [ADD] ROB_M26_12_3 | Robotics -> Robotics | 1 question(s) | exact
+  [ADD] AET_M26_12_3 | Automation -> Automation | 3 question(s) | exact
+
+ISSUES
+  [WARNING] ANSWER_NAME_CONVENTION: No answer image ends with 'NET_S23_13_9bA.png'. (IGTheory.json / The Internet / NET_S23_13_9 / NET_S23_13_9b)
+  [WARNING] ANSWER_NAME_CONVENTION: No answer image ends with 'CS_W25_21_5A.png'. (IGTheory.json / Lifecycle / LC_W25_21_5 / CS_W25_21_5)
+  [WARNING] ANSWER_NAME_CONVENTION: No answer image ends with 'CS_W25_21_2A.png'. (IGTheory.json / Valid & Verification / VV_W25_21_2 / CS_W25_21_2)
+  [WARNING] ANSWER_NAME_CONVENTION: No answer image ends with 'CS_W25_22_1A.png'. (IGTheory.json / Programming Concepts / PC_W25_22_1 / CS_W25_22_1)
+  [WARNING] ANSWER_NAME_CONVENTION: No answer image ends with 'CS_W25_21_3A.png'. (IGTheory.json / Programming Concepts / PC_W25_21_3 / CS_W25_21_3)
+  [WARNING] ANSWER_NAME_CONVENTION: No answer image ends with 'CS_W25_21_1A.png'. (IGTheory.json / Databases / DB_W25_21_1 / CS_W25_21_1)
+  [WARNING] ANSWER_NAME_CONVENTION: No answer image ends with 'CS_W25_22_8A.png'. (IGTheory.json / Big Programming Question / BPQ_W25_22_8 / CS_W25_22_8)
+  [WARNING] ANSWER_NAME_CONVENTION: No answer image ends with 'CS_W25_21_11A.png'. (IGTheory.json / Big Programming Question / BPQ_W25_21_11 / CS_W25_21_11)

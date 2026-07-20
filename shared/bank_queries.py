@@ -2,6 +2,12 @@ from __future__ import annotations
 
 from typing import Any, Callable, Dict, List
 
+from .bank_helpers import (
+    DIFFICULTY_LEVELS,
+    calculate_difficulty_breakdown,
+    dominant_difficulty,
+)
+
 
 def format_topic_groups(
     questions_data: Dict[str, Any],
@@ -17,7 +23,11 @@ def format_topic_groups(
         group_questions = []
         group_total_points = 0
 
-        group_tags = group.get("tags", [])
+        group_tags = [
+            tag
+            for tag in group.get("tags", [])
+            if str(tag).strip().lower() not in DIFFICULTY_LEVELS
+        ]
         group_tag_text = f" - [{', '.join(group_tags)}]" if group_tags else ""
 
         for question in group["questions"]:
@@ -29,20 +39,28 @@ def format_topic_groups(
 
             group_questions.append(
                 {
-                    "question": f"Q{question.get('question_id', '')} ({points} points){question_tag_text}",
+                    "question": f"Q{question.get('question_id', '')} ({points} marks){question_tag_text}",
                     "points": points,
                     "question_id": question.get("question_id", ""),
+                    "difficulty": str(question.get("difficulty", "")).strip().lower(),
                     "tags": question_tags,
                     "images": question.get("images", []),
                     "answer_images": question.get("answer_images", []),
                 }
             )
 
+        difficulty_breakdown = calculate_difficulty_breakdown(
+            group.get("questions", []),
+            get_points=get_question_points,
+        )
+
         formatted_groups.append(
             {
-                "group_id": group.get("group_id", f"Group {group_index + 1}"),
+                "group_id": group.get("group_id", f"Exam question {group_index + 1}"),
                 "questions": group_questions,
                 "total_points": group_total_points,
+                "difficulty_breakdown": difficulty_breakdown,
+                "dominant_difficulty": dominant_difficulty(difficulty_breakdown),
                 "tags": group_tags,
                 "tag_text": group_tag_text,
             }
@@ -66,7 +84,7 @@ def search_question_groups(
 
     for topic, groups in questions_data.items():
         for group_index, group in enumerate(groups):
-            group_title = group.get("group_id", f"Group {group_index + 1}")
+            group_title = group.get("group_id", f"Exam question {group_index + 1}")
             group_tags = [tag.lower() for tag in group.get("tags", [])]
 
             group_match = normalized_term in group_title.lower() or any(
@@ -107,7 +125,7 @@ def search_question_groups(
                     {
                         "topic": topic,
                         "group_index": group_index,
-                        "group_title": f"{group_title} ({sum(get_question_points(q) for q in group.get('questions', []))} pts)",
+                        "group_title": f"{group_title} ({sum(get_question_points(q) for q in group.get('questions', []))} marks)",
                         "summary": summary,
                     }
                 )

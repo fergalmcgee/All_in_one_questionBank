@@ -1,0 +1,231 @@
+Question Bank Importer v1.0
+Created: 2026-07-16T03:08:15
+Master: /Users/fergal.mcgee/Documents/Projects/QuestionBankTest/ECAS/ASQuestions.json
+Backup: /Users/fergal.mcgee/Documents/Projects/QuestionBankTest/ECAS/backups/ASQuestions_20260716_030815.json
+Master SHA-256 before: 461c6f7d0fbcd4c8f2d99f1cc3503ae252b7440aad6a963733ec2e0d455e93e4
+Master SHA-256 after:  c052d1f30bc3e4fc6ef7fdd160ca2b00d8dbe8b9e10d9b33a566cf78d96e8f11
+
+SUMMARY
+  Groups before:            898
+  Questions before:         898
+  Groups added:             210
+  Questions added:          210
+  Identical groups skipped: 0
+  Blocked groups:           0
+  Errors:                   0
+  Warnings:                 0
+
+ACTIONS
+  [ADD] EC_M21_12_01 | 1.1 Scarcity, choice and opportunity cost -> 1.1 Scarcity, choice and opportunity cost | 1 question(s) | exact
+  [ADD] EC_M21_12_02 | 1.5 Production possibility curves -> 1.5 Production possibility curves | 1 question(s) | exact
+  [ADD] EC_M21_12_03 | 1.3 Factors of production -> 1.3 Factors of production | 1 question(s) | exact
+  [ADD] EC_M21_12_04 | 1.2 Economic methodology -> 1.2 Economic methodology | 1 question(s) | exact
+  [ADD] EC_M21_12_05 | 2.1 Demand and supply curves -> 2.1 Demand and supply curves | 1 question(s) | exact
+  [ADD] EC_M21_12_11 | 2.1 Demand and supply curves -> 2.1 Demand and supply curves | 1 question(s) | exact
+  [ADD] EC_M21_12_06 | 3.2 Methods and effects of government intervention in markets -> 3.2 Methods and effects of government intervention in markets | 1 question(s) | exact
+  [ADD] EC_M21_12_12 | 3.2 Methods and effects of government intervention in markets -> 3.2 Methods and effects of government intervention in markets | 1 question(s) | exact
+  [ADD] EC_M21_12_14 | 3.2 Methods and effects of government intervention in markets -> 3.2 Methods and effects of government intervention in markets | 1 question(s) | exact
+  [ADD] EC_M21_12_17 | 3.2 Methods and effects of government intervention in markets -> 3.2 Methods and effects of government intervention in markets | 1 question(s) | exact
+  [ADD] EC_M21_12_07 | 2.4 Interaction of demand and supply -> 2.4 Interaction of demand and supply | 1 question(s) | exact
+  [ADD] EC_M21_12_09 | 2.4 Interaction of demand and supply -> 2.4 Interaction of demand and supply | 1 question(s) | exact
+  [ADD] EC_M21_12_08 | 2.5 Consumer and producer surplus -> 2.5 Consumer and producer surplus | 1 question(s) | exact
+  [ADD] EC_M21_12_10 | 2.3 Price elasticity of supply -> 2.3 Price elasticity of supply | 1 question(s) | exact
+  [ADD] EC_M21_12_13 | 2.2 Price elasticity, income elasticity and cross elasticity of demand -> 2.2 Price elasticity, income elasticity and cross elasticity of demand | 1 question(s) | exact
+  [ADD] EC_M21_12_15 | 3.3 Addressing income and wealth inequality -> 3.3 Addressing income and wealth inequality | 1 question(s) | exact
+  [ADD] EC_M21_12_16 | 3.3 Addressing income and wealth inequality -> 3.3 Addressing income and wealth inequality | 1 question(s) | exact
+  [ADD] EC_M21_12_18 | 3.1 Reasons for government intervention in markets -> 3.1 Reasons for government intervention in markets | 1 question(s) | exact
+  [ADD] EC_M21_12_19 | 4.6 Price stability -> 4.6 Price stability | 1 question(s) | exact
+  [ADD] EC_M21_12_26 | 4.6 Price stability -> 4.6 Price stability | 1 question(s) | exact
+  [ADD] EC_M21_12_27 | 4.6 Price stability -> 4.6 Price stability | 1 question(s) | exact
+  [ADD] EC_M21_12_20 | 6.1 The reasons for international trade -> 6.1 The reasons for international trade | 1 question(s) | exact
+  [ADD] EC_M21_12_21 | 6.4 Exchange rates -> 6.4 Exchange rates | 1 question(s) | exact
+  [ADD] EC_M21_12_22 | 6.4 Exchange rates -> 6.4 Exchange rates | 1 question(s) | exact
+  [ADD] EC_M21_12_23 | 6.5 Policies to correct imbalances in the current account of the balance of payments -> 6.5 Policies to correct imbalances in the current account of the balance of payments | 1 question(s) | exact
+  [ADD] EC_M21_12_24 | 6.2 Protectionism -> 6.2 Protectionism | 1 question(s) | exact
+  [ADD] EC_M21_12_25 | 6.3 Current account of the balance of payments -> 6.3 Current account of the balance of payments | 1 question(s) | exact
+  [ADD] EC_M21_12_28 | 5.3 Monetary policy -> 5.3 Monetary policy | 1 question(s) | exact
+  [ADD] EC_M21_12_29 | 5.4 Supply-side policy -> 5.4 Supply-side policy | 1 question(s) | exact
+  [ADD] EC_M21_12_30 | 5.4 Supply-side policy -> 5.4 Supply-side policy | 1 question(s) | exact
+  [ADD] EC_S21_11_01 | 1.2 Economic methodology -> 1.2 Economic methodology | 1 question(s) | exact
+  [ADD] EC_S21_11_04 | 1.2 Economic methodology -> 1.2 Economic methodology | 1 question(s) | exact
+  [ADD] EC_S21_11_02 | 1.3 Factors of production -> 1.3 Factors of production | 1 question(s) | exact
+  [ADD] EC_S21_11_03 | 3.1 Reasons for government intervention in markets -> 3.1 Reasons for government intervention in markets | 1 question(s) | exact
+  [ADD] EC_S21_11_16 | 3.1 Reasons for government intervention in markets -> 3.1 Reasons for government intervention in markets | 1 question(s) | exact
+  [ADD] EC_S21_11_05 | 2.1 Demand and supply curves -> 2.1 Demand and supply curves | 1 question(s) | exact
+  [ADD] EC_S21_11_07 | 2.1 Demand and supply curves -> 2.1 Demand and supply curves | 1 question(s) | exact
+  [ADD] EC_S21_11_13 | 2.1 Demand and supply curves -> 2.1 Demand and supply curves | 1 question(s) | exact
+  [ADD] EC_S21_11_06 | 2.4 Interaction of demand and supply -> 2.4 Interaction of demand and supply | 1 question(s) | exact
+  [ADD] EC_S21_11_11 | 2.4 Interaction of demand and supply -> 2.4 Interaction of demand and supply | 1 question(s) | exact
+  [ADD] EC_S21_11_08 | 2.2 Price elasticity, income elasticity and cross elasticity of demand -> 2.2 Price elasticity, income elasticity and cross elasticity of demand | 1 question(s) | exact
+  [ADD] EC_S21_11_10 | 2.2 Price elasticity, income elasticity and cross elasticity of demand -> 2.2 Price elasticity, income elasticity and cross elasticity of demand | 1 question(s) | exact
+  [ADD] EC_S21_11_09 | 2.5 Consumer and producer surplus -> 2.5 Consumer and producer surplus | 1 question(s) | exact
+  [ADD] EC_S21_11_12 | 2.3 Price elasticity of supply -> 2.3 Price elasticity of supply | 1 question(s) | exact
+  [ADD] EC_S21_11_14 | 1.4 Resource allocation in different economic systems -> 1.4 Resource allocation in different economic systems | 1 question(s) | exact
+  [ADD] EC_S21_11_15 | 3.3 Addressing income and wealth inequality -> 3.3 Addressing income and wealth inequality | 1 question(s) | exact
+  [ADD] EC_S21_11_17 | 3.2 Methods and effects of government intervention in markets -> 3.2 Methods and effects of government intervention in markets | 1 question(s) | exact
+  [ADD] EC_S21_11_18 | 3.2 Methods and effects of government intervention in markets -> 3.2 Methods and effects of government intervention in markets | 1 question(s) | exact
+  [ADD] EC_S21_11_19 | 6.3 Current account of the balance of payments -> 6.3 Current account of the balance of payments | 1 question(s) | exact
+  [ADD] EC_S21_11_20 | 6.1 The reasons for international trade -> 6.1 The reasons for international trade | 1 question(s) | exact
+  [ADD] EC_S21_11_24 | 6.1 The reasons for international trade -> 6.1 The reasons for international trade | 1 question(s) | exact
+  [ADD] EC_S21_11_21 | 6.4 Exchange rates -> 6.4 Exchange rates | 1 question(s) | exact
+  [ADD] EC_S21_11_22 | 6.4 Exchange rates -> 6.4 Exchange rates | 1 question(s) | exact
+  [ADD] EC_S21_11_23 | 4.6 Price stability -> 4.6 Price stability | 1 question(s) | exact
+  [ADD] EC_S21_11_27 | 4.6 Price stability -> 4.6 Price stability | 1 question(s) | exact
+  [ADD] EC_S21_11_25 | 4.3 Aggregate Demand and Aggregate Supply analysis -> 4.3 Aggregate Demand and Aggregate Supply analysis | 1 question(s) | exact
+  [ADD] EC_S21_11_26 | 6.2 Protectionism -> 6.2 Protectionism | 1 question(s) | exact
+  [ADD] EC_S21_11_28 | 5.1 Government macroeconomic policy objectives -> 5.1 Government macroeconomic policy objectives | 1 question(s) | exact
+  [ADD] EC_S21_11_29 | 6.5 Policies to correct imbalances in the current account of the balance of payments -> 6.5 Policies to correct imbalances in the current account of the balance of payments | 1 question(s) | exact
+  [ADD] EC_S21_11_30 | 6.5 Policies to correct imbalances in the current account of the balance of payments -> 6.5 Policies to correct imbalances in the current account of the balance of payments | 1 question(s) | exact
+  [ADD] EC_S21_12_01 | 1.6 Classification of goods and services -> 1.6 Classification of goods and services | 1 question(s) | exact
+  [ADD] EC_S21_12_02 | 1.4 Resource allocation in different economic systems -> 1.4 Resource allocation in different economic systems | 1 question(s) | exact
+  [ADD] EC_S21_12_03 | 1.4 Resource allocation in different economic systems -> 1.4 Resource allocation in different economic systems | 1 question(s) | exact
+  [ADD] EC_S21_12_14 | 1.4 Resource allocation in different economic systems -> 1.4 Resource allocation in different economic systems | 1 question(s) | exact
+  [ADD] EC_S21_12_04 | 1.2 Economic methodology -> 1.2 Economic methodology | 1 question(s) | exact
+  [ADD] EC_S21_12_05 | 2.3 Price elasticity of supply -> 2.3 Price elasticity of supply | 1 question(s) | exact
+  [ADD] EC_S21_12_06 | 2.2 Price elasticity, income elasticity and cross elasticity of demand -> 2.2 Price elasticity, income elasticity and cross elasticity of demand | 1 question(s) | exact
+  [ADD] EC_S21_12_13 | 2.2 Price elasticity, income elasticity and cross elasticity of demand -> 2.2 Price elasticity, income elasticity and cross elasticity of demand | 1 question(s) | exact
+  [ADD] EC_S21_12_07 | 2.1 Demand and supply curves -> 2.1 Demand and supply curves | 1 question(s) | exact
+  [ADD] EC_S21_12_12 | 2.1 Demand and supply curves -> 2.1 Demand and supply curves | 1 question(s) | exact
+  [ADD] EC_S21_12_08 | 3.2 Methods and effects of government intervention in markets -> 3.2 Methods and effects of government intervention in markets | 1 question(s) | exact
+  [ADD] EC_S21_12_15 | 3.2 Methods and effects of government intervention in markets -> 3.2 Methods and effects of government intervention in markets | 1 question(s) | exact
+  [ADD] EC_S21_12_16 | 3.2 Methods and effects of government intervention in markets -> 3.2 Methods and effects of government intervention in markets | 1 question(s) | exact
+  [ADD] EC_S21_12_17 | 3.2 Methods and effects of government intervention in markets -> 3.2 Methods and effects of government intervention in markets | 1 question(s) | exact
+  [ADD] EC_S21_12_09 | 2.4 Interaction of demand and supply -> 2.4 Interaction of demand and supply | 1 question(s) | exact
+  [ADD] EC_S21_12_10 | 2.4 Interaction of demand and supply -> 2.4 Interaction of demand and supply | 1 question(s) | exact
+  [ADD] EC_S21_12_11 | 2.5 Consumer and producer surplus -> 2.5 Consumer and producer surplus | 1 question(s) | exact
+  [ADD] EC_S21_12_18 | 3.1 Reasons for government intervention in markets -> 3.1 Reasons for government intervention in markets | 1 question(s) | exact
+  [ADD] EC_S21_12_19 | 4.3 Aggregate Demand and Aggregate Supply analysis -> 4.3 Aggregate Demand and Aggregate Supply analysis | 1 question(s) | exact
+  [ADD] EC_S21_12_20 | 6.4 Exchange rates -> 6.4 Exchange rates | 1 question(s) | exact
+  [ADD] EC_S21_12_27 | 6.4 Exchange rates -> 6.4 Exchange rates | 1 question(s) | exact
+  [ADD] EC_S21_12_21 | 6.5 Policies to correct imbalances in the current account of the balance of payments -> 6.5 Policies to correct imbalances in the current account of the balance of payments | 1 question(s) | exact
+  [ADD] EC_S21_12_29 | 6.5 Policies to correct imbalances in the current account of the balance of payments -> 6.5 Policies to correct imbalances in the current account of the balance of payments | 1 question(s) | exact
+  [ADD] EC_S21_12_22 | 4.6 Price stability -> 4.6 Price stability | 1 question(s) | exact
+  [ADD] EC_S21_12_23 | 6.3 Current account of the balance of payments -> 6.3 Current account of the balance of payments | 1 question(s) | exact
+  [ADD] EC_S21_12_26 | 6.3 Current account of the balance of payments -> 6.3 Current account of the balance of payments | 1 question(s) | exact
+  [ADD] EC_S21_12_24 | 6.1 The reasons for international trade -> 6.1 The reasons for international trade | 1 question(s) | exact
+  [ADD] EC_S21_12_25 | 6.2 Protectionism -> 6.2 Protectionism | 1 question(s) | exact
+  [ADD] EC_S21_12_28 | 5.2 Fiscal policy -> 5.2 Fiscal policy | 1 question(s) | exact
+  [ADD] EC_S21_12_30 | 5.3 Monetary policy -> 5.3 Monetary policy | 1 question(s) | exact
+  [ADD] EC_S21_13_01 | 1.6 Classification of goods and services -> 1.6 Classification of goods and services | 1 question(s) | exact
+  [ADD] EC_S21_13_02 | 1.2 Economic methodology -> 1.2 Economic methodology | 1 question(s) | exact
+  [ADD] EC_S21_13_03 | 1.3 Factors of production -> 1.3 Factors of production | 1 question(s) | exact
+  [ADD] EC_S21_13_10 | 1.3 Factors of production -> 1.3 Factors of production | 1 question(s) | exact
+  [ADD] EC_S21_13_04 | 1.4 Resource allocation in different economic systems -> 1.4 Resource allocation in different economic systems | 1 question(s) | exact
+  [ADD] EC_S21_13_15 | 1.4 Resource allocation in different economic systems -> 1.4 Resource allocation in different economic systems | 1 question(s) | exact
+  [ADD] EC_S21_13_05 | 2.1 Demand and supply curves -> 2.1 Demand and supply curves | 1 question(s) | exact
+  [ADD] EC_S21_13_06 | 2.1 Demand and supply curves -> 2.1 Demand and supply curves | 1 question(s) | exact
+  [ADD] EC_S21_13_11 | 2.1 Demand and supply curves -> 2.1 Demand and supply curves | 1 question(s) | exact
+  [ADD] EC_S21_13_07 | 2.3 Price elasticity of supply -> 2.3 Price elasticity of supply | 1 question(s) | exact
+  [ADD] EC_S21_13_08 | 2.3 Price elasticity of supply -> 2.3 Price elasticity of supply | 1 question(s) | exact
+  [ADD] EC_S21_13_09 | 2.4 Interaction of demand and supply -> 2.4 Interaction of demand and supply | 1 question(s) | exact
+  [ADD] EC_S21_13_12 | 2.5 Consumer and producer surplus -> 2.5 Consumer and producer surplus | 1 question(s) | exact
+  [ADD] EC_S21_13_13 | 2.2 Price elasticity, income elasticity and cross elasticity of demand -> 2.2 Price elasticity, income elasticity and cross elasticity of demand | 1 question(s) | exact
+  [ADD] EC_S21_13_14 | 3.1 Reasons for government intervention in markets -> 3.1 Reasons for government intervention in markets | 1 question(s) | exact
+  [ADD] EC_S21_13_16 | 3.2 Methods and effects of government intervention in markets -> 3.2 Methods and effects of government intervention in markets | 1 question(s) | exact
+  [ADD] EC_S21_13_17 | 3.2 Methods and effects of government intervention in markets -> 3.2 Methods and effects of government intervention in markets | 1 question(s) | exact
+  [ADD] EC_S21_13_18 | 3.3 Addressing income and wealth inequality -> 3.3 Addressing income and wealth inequality | 1 question(s) | exact
+  [ADD] EC_S21_13_19 | 4.6 Price stability -> 4.6 Price stability | 1 question(s) | exact
+  [ADD] EC_S21_13_22 | 4.6 Price stability -> 4.6 Price stability | 1 question(s) | exact
+  [ADD] EC_S21_13_20 | 6.2 Protectionism -> 6.2 Protectionism | 1 question(s) | exact
+  [ADD] EC_S21_13_24 | 6.2 Protectionism -> 6.2 Protectionism | 1 question(s) | exact
+  [ADD] EC_S21_13_26 | 6.2 Protectionism -> 6.2 Protectionism | 1 question(s) | exact
+  [ADD] EC_S21_13_21 | 6.3 Current account of the balance of payments -> 6.3 Current account of the balance of payments | 1 question(s) | exact
+  [ADD] EC_S21_13_23 | 6.1 The reasons for international trade -> 6.1 The reasons for international trade | 1 question(s) | exact
+  [ADD] EC_S21_13_25 | 6.5 Policies to correct imbalances in the current account of the balance of payments -> 6.5 Policies to correct imbalances in the current account of the balance of payments | 1 question(s) | exact
+  [ADD] EC_S21_13_27 | 5.3 Monetary policy -> 5.3 Monetary policy | 1 question(s) | exact
+  [ADD] EC_S21_13_30 | 5.3 Monetary policy -> 5.3 Monetary policy | 1 question(s) | exact
+  [ADD] EC_S21_13_28 | 5.4 Supply-side policy -> 5.4 Supply-side policy | 1 question(s) | exact
+  [ADD] EC_S21_13_29 | 5.2 Fiscal policy -> 5.2 Fiscal policy | 1 question(s) | exact
+  [ADD] EC_W21_11_01 | 1.3 Factors of production -> 1.3 Factors of production | 1 question(s) | exact
+  [ADD] EC_W21_11_03 | 1.3 Factors of production -> 1.3 Factors of production | 1 question(s) | exact
+  [ADD] EC_W21_11_02 | 1.4 Resource allocation in different economic systems -> 1.4 Resource allocation in different economic systems | 1 question(s) | exact
+  [ADD] EC_W21_11_14 | 1.4 Resource allocation in different economic systems -> 1.4 Resource allocation in different economic systems | 1 question(s) | exact
+  [ADD] EC_W21_11_04 | 1.5 Production possibility curves -> 1.5 Production possibility curves | 1 question(s) | exact
+  [ADD] EC_W21_11_05 | 2.1 Demand and supply curves -> 2.1 Demand and supply curves | 1 question(s) | exact
+  [ADD] EC_W21_11_06 | 2.2 Price elasticity, income elasticity and cross elasticity of demand -> 2.2 Price elasticity, income elasticity and cross elasticity of demand | 1 question(s) | exact
+  [ADD] EC_W21_11_07 | 2.2 Price elasticity, income elasticity and cross elasticity of demand -> 2.2 Price elasticity, income elasticity and cross elasticity of demand | 1 question(s) | exact
+  [ADD] EC_W21_11_13 | 2.2 Price elasticity, income elasticity and cross elasticity of demand -> 2.2 Price elasticity, income elasticity and cross elasticity of demand | 1 question(s) | exact
+  [ADD] EC_W21_11_08 | 2.5 Consumer and producer surplus -> 2.5 Consumer and producer surplus | 1 question(s) | exact
+  [ADD] EC_W21_11_09 | 2.3 Price elasticity of supply -> 2.3 Price elasticity of supply | 1 question(s) | exact
+  [ADD] EC_W21_11_11 | 2.3 Price elasticity of supply -> 2.3 Price elasticity of supply | 1 question(s) | exact
+  [ADD] EC_W21_11_10 | 2.4 Interaction of demand and supply -> 2.4 Interaction of demand and supply | 1 question(s) | exact
+  [ADD] EC_W21_11_12 | 3.2 Methods and effects of government intervention in markets -> 3.2 Methods and effects of government intervention in markets | 1 question(s) | exact
+  [ADD] EC_W21_11_15 | 3.2 Methods and effects of government intervention in markets -> 3.2 Methods and effects of government intervention in markets | 1 question(s) | exact
+  [ADD] EC_W21_11_16 | 3.2 Methods and effects of government intervention in markets -> 3.2 Methods and effects of government intervention in markets | 1 question(s) | exact
+  [ADD] EC_W21_11_17 | 3.2 Methods and effects of government intervention in markets -> 3.2 Methods and effects of government intervention in markets | 1 question(s) | exact
+  [ADD] EC_W21_11_18 | 3.2 Methods and effects of government intervention in markets -> 3.2 Methods and effects of government intervention in markets | 1 question(s) | exact
+  [ADD] EC_W21_11_19 | 4.3 Aggregate Demand and Aggregate Supply analysis -> 4.3 Aggregate Demand and Aggregate Supply analysis | 1 question(s) | exact
+  [ADD] EC_W21_11_20 | 4.6 Price stability -> 4.6 Price stability | 1 question(s) | exact
+  [ADD] EC_W21_11_26 | 4.6 Price stability -> 4.6 Price stability | 1 question(s) | exact
+  [ADD] EC_W21_11_27 | 4.6 Price stability -> 4.6 Price stability | 1 question(s) | exact
+  [ADD] EC_W21_11_21 | 6.1 The reasons for international trade -> 6.1 The reasons for international trade | 1 question(s) | exact
+  [ADD] EC_W21_11_23 | 6.1 The reasons for international trade -> 6.1 The reasons for international trade | 1 question(s) | exact
+  [ADD] EC_W21_11_22 | 6.3 Current account of the balance of payments -> 6.3 Current account of the balance of payments | 1 question(s) | exact
+  [ADD] EC_W21_11_24 | 6.3 Current account of the balance of payments -> 6.3 Current account of the balance of payments | 1 question(s) | exact
+  [ADD] EC_W21_11_25 | 6.3 Current account of the balance of payments -> 6.3 Current account of the balance of payments | 1 question(s) | exact
+  [ADD] EC_W21_11_29 | 6.3 Current account of the balance of payments -> 6.3 Current account of the balance of payments | 1 question(s) | exact
+  [ADD] EC_W21_11_28 | 5.1 Government macroeconomic policy objectives -> 5.1 Government macroeconomic policy objectives | 1 question(s) | exact
+  [ADD] EC_W21_11_30 | 5.2 Fiscal policy -> 5.2 Fiscal policy | 1 question(s) | exact
+  [ADD] EC_W21_12_01 | 1.5 Production possibility curves -> 1.5 Production possibility curves | 1 question(s) | exact
+  [ADD] EC_W21_12_02 | 1.4 Resource allocation in different economic systems -> 1.4 Resource allocation in different economic systems | 1 question(s) | exact
+  [ADD] EC_W21_12_14 | 1.4 Resource allocation in different economic systems -> 1.4 Resource allocation in different economic systems | 1 question(s) | exact
+  [ADD] EC_W21_12_03 | 1.6 Classification of goods and services -> 1.6 Classification of goods and services | 1 question(s) | exact
+  [ADD] EC_W21_12_04 | 1.3 Factors of production -> 1.3 Factors of production | 1 question(s) | exact
+  [ADD] EC_W21_12_05 | 2.3 Price elasticity of supply -> 2.3 Price elasticity of supply | 1 question(s) | exact
+  [ADD] EC_W21_12_12 | 2.3 Price elasticity of supply -> 2.3 Price elasticity of supply | 1 question(s) | exact
+  [ADD] EC_W21_12_06 | 2.1 Demand and supply curves -> 2.1 Demand and supply curves | 1 question(s) | exact
+  [ADD] EC_W21_12_09 | 2.1 Demand and supply curves -> 2.1 Demand and supply curves | 1 question(s) | exact
+  [ADD] EC_W21_12_10 | 2.1 Demand and supply curves -> 2.1 Demand and supply curves | 1 question(s) | exact
+  [ADD] EC_W21_12_07 | 3.2 Methods and effects of government intervention in markets -> 3.2 Methods and effects of government intervention in markets | 1 question(s) | exact
+  [ADD] EC_W21_12_17 | 3.2 Methods and effects of government intervention in markets -> 3.2 Methods and effects of government intervention in markets | 1 question(s) | exact
+  [ADD] EC_W21_12_18 | 3.2 Methods and effects of government intervention in markets -> 3.2 Methods and effects of government intervention in markets | 1 question(s) | exact
+  [ADD] EC_W21_12_08 | 2.4 Interaction of demand and supply -> 2.4 Interaction of demand and supply | 1 question(s) | exact
+  [ADD] EC_W21_12_11 | 2.2 Price elasticity, income elasticity and cross elasticity of demand -> 2.2 Price elasticity, income elasticity and cross elasticity of demand | 1 question(s) | exact
+  [ADD] EC_W21_12_13 | 2.5 Consumer and producer surplus -> 2.5 Consumer and producer surplus | 1 question(s) | exact
+  [ADD] EC_W21_12_15 | 3.3 Addressing income and wealth inequality -> 3.3 Addressing income and wealth inequality | 1 question(s) | exact
+  [ADD] EC_W21_12_16 | 3.1 Reasons for government intervention in markets -> 3.1 Reasons for government intervention in markets | 1 question(s) | exact
+  [ADD] EC_W21_12_19 | 6.1 The reasons for international trade -> 6.1 The reasons for international trade | 1 question(s) | exact
+  [ADD] EC_W21_12_23 | 6.1 The reasons for international trade -> 6.1 The reasons for international trade | 1 question(s) | exact
+  [ADD] EC_W21_12_25 | 6.1 The reasons for international trade -> 6.1 The reasons for international trade | 1 question(s) | exact
+  [ADD] EC_W21_12_20 | 4.6 Price stability -> 4.6 Price stability | 1 question(s) | exact
+  [ADD] EC_W21_12_21 | 6.3 Current account of the balance of payments -> 6.3 Current account of the balance of payments | 1 question(s) | exact
+  [ADD] EC_W21_12_22 | 6.2 Protectionism -> 6.2 Protectionism | 1 question(s) | exact
+  [ADD] EC_W21_12_27 | 6.2 Protectionism -> 6.2 Protectionism | 1 question(s) | exact
+  [ADD] EC_W21_12_24 | 5.2 Fiscal policy -> 5.2 Fiscal policy | 1 question(s) | exact
+  [ADD] EC_W21_12_28 | 5.2 Fiscal policy -> 5.2 Fiscal policy | 1 question(s) | exact
+  [ADD] EC_W21_12_26 | 6.5 Policies to correct imbalances in the current account of the balance of payments -> 6.5 Policies to correct imbalances in the current account of the balance of payments | 1 question(s) | exact
+  [ADD] EC_W21_12_29 | 5.3 Monetary policy -> 5.3 Monetary policy | 1 question(s) | exact
+  [ADD] EC_W21_12_30 | 5.1 Government macroeconomic policy objectives -> 5.1 Government macroeconomic policy objectives | 1 question(s) | exact
+  [ADD] EC_W21_13_01 | 1.5 Production possibility curves -> 1.5 Production possibility curves | 1 question(s) | exact
+  [ADD] EC_W21_13_02 | 1.4 Resource allocation in different economic systems -> 1.4 Resource allocation in different economic systems | 1 question(s) | exact
+  [ADD] EC_W21_13_03 | 1.4 Resource allocation in different economic systems -> 1.4 Resource allocation in different economic systems | 1 question(s) | exact
+  [ADD] EC_W21_13_04 | 1.2 Economic methodology -> 1.2 Economic methodology | 1 question(s) | exact
+  [ADD] EC_W21_13_05 | 2.5 Consumer and producer surplus -> 2.5 Consumer and producer surplus | 1 question(s) | exact
+  [ADD] EC_W21_13_06 | 2.4 Interaction of demand and supply -> 2.4 Interaction of demand and supply | 1 question(s) | exact
+  [ADD] EC_W21_13_07 | 2.4 Interaction of demand and supply -> 2.4 Interaction of demand and supply | 1 question(s) | exact
+  [ADD] EC_W21_13_11 | 2.4 Interaction of demand and supply -> 2.4 Interaction of demand and supply | 1 question(s) | exact
+  [ADD] EC_W21_13_08 | 2.1 Demand and supply curves -> 2.1 Demand and supply curves | 1 question(s) | exact
+  [ADD] EC_W21_13_09 | 2.3 Price elasticity of supply -> 2.3 Price elasticity of supply | 1 question(s) | exact
+  [ADD] EC_W21_13_10 | 2.2 Price elasticity, income elasticity and cross elasticity of demand -> 2.2 Price elasticity, income elasticity and cross elasticity of demand | 1 question(s) | exact
+  [ADD] EC_W21_13_13 | 2.2 Price elasticity, income elasticity and cross elasticity of demand -> 2.2 Price elasticity, income elasticity and cross elasticity of demand | 1 question(s) | exact
+  [ADD] EC_W21_13_12 | 3.2 Methods and effects of government intervention in markets -> 3.2 Methods and effects of government intervention in markets | 1 question(s) | exact
+  [ADD] EC_W21_13_14 | 3.2 Methods and effects of government intervention in markets -> 3.2 Methods and effects of government intervention in markets | 1 question(s) | exact
+  [ADD] EC_W21_13_17 | 3.2 Methods and effects of government intervention in markets -> 3.2 Methods and effects of government intervention in markets | 1 question(s) | exact
+  [ADD] EC_W21_13_18 | 3.2 Methods and effects of government intervention in markets -> 3.2 Methods and effects of government intervention in markets | 1 question(s) | exact
+  [ADD] EC_W21_13_15 | 3.1 Reasons for government intervention in markets -> 3.1 Reasons for government intervention in markets | 1 question(s) | exact
+  [ADD] EC_W21_13_16 | 3.3 Addressing income and wealth inequality -> 3.3 Addressing income and wealth inequality | 1 question(s) | exact
+  [ADD] EC_W21_13_19 | 6.1 The reasons for international trade -> 6.1 The reasons for international trade | 1 question(s) | exact
+  [ADD] EC_W21_13_21 | 6.1 The reasons for international trade -> 6.1 The reasons for international trade | 1 question(s) | exact
+  [ADD] EC_W21_13_20 | 6.5 Policies to correct imbalances in the current account of the balance of payments -> 6.5 Policies to correct imbalances in the current account of the balance of payments | 1 question(s) | exact
+  [ADD] EC_W21_13_22 | 6.2 Protectionism -> 6.2 Protectionism | 1 question(s) | exact
+  [ADD] EC_W21_13_24 | 6.2 Protectionism -> 6.2 Protectionism | 1 question(s) | exact
+  [ADD] EC_W21_13_26 | 6.2 Protectionism -> 6.2 Protectionism | 1 question(s) | exact
+  [ADD] EC_W21_13_23 | 4.3 Aggregate Demand and Aggregate Supply analysis -> 4.3 Aggregate Demand and Aggregate Supply analysis | 1 question(s) | exact
+  [ADD] EC_W21_13_30 | 4.3 Aggregate Demand and Aggregate Supply analysis -> 4.3 Aggregate Demand and Aggregate Supply analysis | 1 question(s) | exact
+  [ADD] EC_W21_13_25 | 6.4 Exchange rates -> 6.4 Exchange rates | 1 question(s) | exact
+  [ADD] EC_W21_13_27 | 6.3 Current account of the balance of payments -> 6.3 Current account of the balance of payments | 1 question(s) | exact
+  [ADD] EC_W21_13_28 | 5.3 Monetary policy -> 5.3 Monetary policy | 1 question(s) | exact
+  [ADD] EC_W21_13_29 | 4.6 Price stability -> 4.6 Price stability | 1 question(s) | exact
+
+ISSUES
+  None

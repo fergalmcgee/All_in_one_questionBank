@@ -1,0 +1,51 @@
+Question Bank Importer v1.0
+Created: 2026-07-15T04:11:33
+Master: /Users/fergal.mcgee/Documents/Projects/QuestionBankTest/ECAS/ASQuestions.json
+Backup: /Users/fergal.mcgee/Documents/Projects/QuestionBankTest/ECAS/backups/ASQuestions_20260715_041133.json
+Master SHA-256 before: a7d967b64d386e9c2cfe0189c101cddb9287da85a9427b311dfa940bcdf8f362
+Master SHA-256 after:  44e5dce341deec6d8e57451ada3e10e4d6e16fd518ad902638b24468e489dd88
+
+SUMMARY
+  Groups before:            478
+  Questions before:         478
+  Groups added:             30
+  Questions added:          30
+  Identical groups skipped: 0
+  Blocked groups:           0
+  Errors:                   0
+  Warnings:                 0
+
+ACTIONS
+  [ADD] EC_M23_12_01 | 1.6 Classification of goods and services -> 1.6 Classification of goods and services | 1 question(s) | exact
+  [ADD] EC_M23_12_02 | 1.3 Factors of production -> 1.3 Factors of production | 1 question(s) | exact
+  [ADD] EC_M23_12_03 | 1.2 Economic methodology -> 1.2 Economic methodology | 1 question(s) | exact
+  [ADD] EC_M23_12_04 | 1.5 Production possibility curves -> 1.5 Production possibility curves | 1 question(s) | exact
+  [ADD] EC_M23_12_05 | 2.1 Demand and supply curves -> 2.1 Demand and supply curves | 1 question(s) | exact
+  [ADD] EC_M23_12_09 | 2.1 Demand and supply curves -> 2.1 Demand and supply curves | 1 question(s) | exact
+  [ADD] EC_M23_12_06 | 2.3 Price elasticity of supply -> 2.3 Price elasticity of supply | 1 question(s) | exact
+  [ADD] EC_M23_12_07 | 1.4 Resource allocation in different economic systems -> 1.4 Resource allocation in different economic systems | 1 question(s) | exact
+  [ADD] EC_M23_12_08 | 2.2 Price elasticity, income elasticity and cross elasticity of demand -> 2.2 Price elasticity, income elasticity and cross elasticity of demand | 1 question(s) | exact
+  [ADD] EC_M23_12_10 | 1.1 Scarcity, choice and opportunity cost -> 1.1 Scarcity, choice and opportunity cost | 1 question(s) | exact
+  [ADD] EC_M23_12_11 | 2.4 Interaction of demand and supply -> 2.4 Interaction of demand and supply | 1 question(s) | exact
+  [ADD] EC_M23_12_12 | 2.5 Consumer and producer surplus -> 2.5 Consumer and producer surplus | 1 question(s) | exact
+  [ADD] EC_M23_12_13 | 3.1 Reasons for government intervention in markets -> 3.1 Reasons for government intervention in markets | 1 question(s) | exact
+  [ADD] EC_M23_12_14 | 3.3 Addressing income and wealth inequality -> 3.3 Addressing income and wealth inequality | 1 question(s) | exact
+  [ADD] EC_M23_12_15 | 5.4 Supply-side policy -> 5.4 Supply-side policy | 1 question(s) | exact
+  [ADD] EC_M23_12_26 | 5.4 Supply-side policy -> 5.4 Supply-side policy | 1 question(s) | exact
+  [ADD] EC_M23_12_16 | 4.1 National income statistics -> 4.1 National income statistics | 1 question(s) | exact
+  [ADD] EC_M23_12_29 | 4.1 National income statistics -> 4.1 National income statistics | 1 question(s) | exact
+  [ADD] EC_M23_12_17 | 6.4 Exchange rates -> 6.4 Exchange rates | 1 question(s) | exact
+  [ADD] EC_M23_12_22 | 6.4 Exchange rates -> 6.4 Exchange rates | 1 question(s) | exact
+  [ADD] EC_M23_12_23 | 6.4 Exchange rates -> 6.4 Exchange rates | 1 question(s) | exact
+  [ADD] EC_M23_12_27 | 6.4 Exchange rates -> 6.4 Exchange rates | 1 question(s) | exact
+  [ADD] EC_M23_12_18 | 4.2 Introduction to the circular flow of income -> 4.2 Introduction to the circular flow of income | 1 question(s) | exact
+  [ADD] EC_M23_12_19 | 4.6 Price stability -> 4.6 Price stability | 1 question(s) | exact
+  [ADD] EC_M23_12_20 | 4.6 Price stability -> 4.6 Price stability | 1 question(s) | exact
+  [ADD] EC_M23_12_21 | 4.3 Aggregate Demand and Aggregate Supply analysis -> 4.3 Aggregate Demand and Aggregate Supply analysis | 1 question(s) | exact
+  [ADD] EC_M23_12_24 | 6.1 The reasons for international trade -> 6.1 The reasons for international trade | 1 question(s) | exact
+  [ADD] EC_M23_12_25 | 6.3 Current account of the balance of payments -> 6.3 Current account of the balance of payments | 1 question(s) | exact
+  [ADD] EC_M23_12_28 | 5.2 Fiscal policy -> 5.2 Fiscal policy | 1 question(s) | exact
+  [ADD] EC_M23_12_30 | 6.5 Policies to correct imbalances in the current account of the balance of payments -> 6.5 Policies to correct imbalances in the current account of the balance of payments | 1 question(s) | exact
+
+ISSUES
+  None

@@ -1,0 +1,2254 @@
+{
+  "report_version": 1,
+  "application": "Question Bank Importer",
+  "application_version": "1.3",
+  "created_at": "2026-07-18T21:55:34",
+  "master_path": "/Users/fergal.mcgee/Documents/Projects/QuestionBankTest/ECIG/IGCSEEconomics.json",
+  "import_paths": [
+    "/Users/fergal.mcgee/Downloads/IGCSEQuestions_M21_12.json",
+    "/Users/fergal.mcgee/Downloads/IGCSEQuestions_M22_12.json",
+    "/Users/fergal.mcgee/Downloads/IGCSEQuestions_M23_12.json",
+    "/Users/fergal.mcgee/Downloads/IGCSEQuestions_M24_12.json",
+    "/Users/fergal.mcgee/Downloads/IGCSEQuestions_M25_12.json",
+    "/Users/fergal.mcgee/Downloads/IGCSEQuestions_W25_11.json",
+    "/Users/fergal.mcgee/Downloads/IGCSEQuestions_W25_12.json",
+    "/Users/fergal.mcgee/Downloads/IGCSEQuestions_W25_13.json"
+  ],
+  "master_subject": "Economics",
+  "master_hash_before": "bc848667d66275f77176f0d4960e4f0016ac7481b2f601dff08754d1363f84cb",
+  "master_hash_after": "575c6b36cb2bbd51687c8a0317259ad5d9549632832b83768a3e5fc272ba2542",
+  "backup_path": "/Users/fergal.mcgee/Documents/Projects/QuestionBankTest/ECIG/backups/IGCSEEconomics_20260718_215534.json",
+  "options": {
+    "allow_new_topics": false,
+    "validate_image_files": false,
+    "project_root": "/Users/fergal.mcgee/Documents/Projects/QuestionBankTest/ECIG",
+    "require_all_question_fields": true,
+    "create_reports": true,
+    "sort_new_groups": false
+  },
+  "stats": {
+    "master_groups_before": 525,
+    "master_questions_before": 525,
+    "groups_after": 765,
+    "questions_after": 765,
+    "groups_added": 240,
+    "questions_added": 240,
+    "groups_skipped_identical": 0,
+    "groups_blocked": 0,
+    "errors": 0,
+    "warnings": 0
+  },
+  "topic_resolution": {
+    "1.1 The nature of the basic economic problem": "1.1 The nature of the basic economic problem",
+    "1.2 Factors of production": "1.2 Factors of production",
+    "1.3 Opportunity cost": "1.3 Opportunity cost",
+    "1.4 Production possibility curve (PPC) diagrams": "1.4 Production possibility curve (PPC) diagrams",
+    "2.1 The role of markets in allocating resources": "2.1 The role of markets in allocating resources",
+    "2.2 Demand": "2.2 Demand",
+    "2.3 Supply": "2.3 Supply",
+    "2.4 Price determination": "2.4 Price determination",
+    "2.5 Price changes": "2.5 Price changes",
+    "2.6 Price elasticity of demand (PED)": "2.6 Price elasticity of demand (PED)",
+    "2.7 Price elasticity of supply (PES)": "2.7 Price elasticity of supply (PES)",
+    "2.8 Market economic system": "2.8 Market economic system",
+    "2.9 Market failure": "2.9 Market failure",
+    "2.10 Mixed economic system": "2.10 Mixed economic system",
+    "3.1 Money and banking": "3.1 Money and banking",
+    "3.2 Households": "3.2 Households",
+    "3.3 Workers": "3.3 Workers",
+    "3.4 Firms": "3.4 Firms",
+    "3.5 Firms and production": "3.5 Firms and production",
+    "3.6 Firms’ costs, revenue and objectives": "3.6 Firms’ costs, revenue and objectives",
+    "3.7 Types of markets": "3.7 Types of markets",
+    "4.1 Government macroeconomic intervention": "4.1 Government macroeconomic intervention",
+    "4.2 Fiscal policy": "4.2 Fiscal policy",
+    "4.3 Monetary policy": "4.3 Monetary policy",
+    "4.4 Supply-side policy": "4.4 Supply-side policy",
+    "4.5 Economic growth": "4.5 Economic growth",
+    "4.6 Employment and unemployment": "4.6 Employment and unemployment",
+    "4.7 Inflation": "4.7 Inflation",
+    "5.1 Living standards": "5.1 Living standards",
+    "5.2 Poverty": "5.2 Poverty",
+    "5.3 Population": "5.3 Population",
+    "5.4 Differences in economic development between countries": "5.4 Differences in economic development between countries",
+    "6.1 Specialisation and free trade": "6.1 Specialisation and free trade",
+    "6.2 Globalisation and trade restrictions": "6.2 Globalisation and trade restrictions",
+    "6.3 Foreign exchange rates": "6.3 Foreign exchange rates",
+    "6.4 Current account of the balance of payments": "6.4 Current account of the balance of payments"
+  },
+  "unmatched_topics": [],
+  "source_hashes": {
+    "/Users/fergal.mcgee/Documents/Projects/QuestionBankTest/ECIG/IGCSEEconomics.json": "bc848667d66275f77176f0d4960e4f0016ac7481b2f601dff08754d1363f84cb",
+    "/Users/fergal.mcgee/Downloads/IGCSEQuestions_M21_12.json": "e00915151b783c60bf35522c9ab718fda8a537aa8939a8f2aca0f3250d976f3c",
+    "/Users/fergal.mcgee/Downloads/IGCSEQuestions_M22_12.json": "8a810b82b77a07e3786d1f99ddbf99c8713d07e0e95bcdfd054044b052390631",
+    "/Users/fergal.mcgee/Downloads/IGCSEQuestions_M23_12.json": "b7134b9d3eff6b606921d02c8cedf251d720acd674519bb6bf5792fb4e6eccac",
+    "/Users/fergal.mcgee/Downloads/IGCSEQuestions_M24_12.json": "9bc3a6dd4afa948f2d51f58533f8aa817d105461098acc13aa3492040112795f",
+    "/Users/fergal.mcgee/Downloads/IGCSEQuestions_M25_12.json": "7e9da5f6acbe4a78d9bac8c86ea46e6a0bab2a21f91794e462365191260b2c87",
+    "/Users/fergal.mcgee/Downloads/IGCSEQuestions_W25_11.json": "134170ba39246b4bc50fdfa802c953dc43f6931f93e46aae159f70e9b65f735a",
+    "/Users/fergal.mcgee/Downloads/IGCSEQuestions_W25_12.json": "5e2c6f13387ebd53e2ea894bedf6915c64745b0e8ca165de9ac3bf9d48e05f8a",
+    "/Users/fergal.mcgee/Downloads/IGCSEQuestions_W25_13.json": "d63988d6d628efed6a1a839dfdbd209749e6e117dbde94f1cec10de23ec2c693"
+  },
+  "actions": [
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "1.2 Factors of production",
+      "target_topic": "1.2 Factors of production",
+      "group_id": "EC_M21_12_01",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "1.3 Opportunity cost",
+      "target_topic": "1.3 Opportunity cost",
+      "group_id": "EC_M21_12_02",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "1.3 Opportunity cost",
+      "target_topic": "1.3 Opportunity cost",
+      "group_id": "EC_M21_12_03",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "2.1 The role of markets in allocating resources",
+      "target_topic": "2.1 The role of markets in allocating resources",
+      "group_id": "EC_M21_12_05",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "2.5 Price changes",
+      "target_topic": "2.5 Price changes",
+      "group_id": "EC_M21_12_07",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "2.7 Price elasticity of supply (PES)",
+      "target_topic": "2.7 Price elasticity of supply (PES)",
+      "group_id": "EC_M21_12_08",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "2.9 Market failure",
+      "target_topic": "2.9 Market failure",
+      "group_id": "EC_M21_12_06",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "2.10 Mixed economic system",
+      "target_topic": "2.10 Mixed economic system",
+      "group_id": "EC_M21_12_18",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "3.1 Money and banking",
+      "target_topic": "3.1 Money and banking",
+      "group_id": "EC_M21_12_09",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "3.3 Workers",
+      "target_topic": "3.3 Workers",
+      "group_id": "EC_M21_12_10",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "3.3 Workers",
+      "target_topic": "3.3 Workers",
+      "group_id": "EC_M21_12_11",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "3.4 Firms",
+      "target_topic": "3.4 Firms",
+      "group_id": "EC_M21_12_13",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "3.4 Firms",
+      "target_topic": "3.4 Firms",
+      "group_id": "EC_M21_12_15",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "3.6 Firms’ costs, revenue and objectives",
+      "target_topic": "3.6 Firms’ costs, revenue and objectives",
+      "group_id": "EC_M21_12_12",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "3.6 Firms’ costs, revenue and objectives",
+      "target_topic": "3.6 Firms’ costs, revenue and objectives",
+      "group_id": "EC_M21_12_14",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "4.1 Government macroeconomic intervention",
+      "target_topic": "4.1 Government macroeconomic intervention",
+      "group_id": "EC_M21_12_04",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "4.2 Fiscal policy",
+      "target_topic": "4.2 Fiscal policy",
+      "group_id": "EC_M21_12_16",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "4.2 Fiscal policy",
+      "target_topic": "4.2 Fiscal policy",
+      "group_id": "EC_M21_12_21",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "4.3 Monetary policy",
+      "target_topic": "4.3 Monetary policy",
+      "group_id": "EC_M21_12_17",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "4.7 Inflation",
+      "target_topic": "4.7 Inflation",
+      "group_id": "EC_M21_12_19",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "4.7 Inflation",
+      "target_topic": "4.7 Inflation",
+      "group_id": "EC_M21_12_20",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "4.7 Inflation",
+      "target_topic": "4.7 Inflation",
+      "group_id": "EC_M21_12_22",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "4.7 Inflation",
+      "target_topic": "4.7 Inflation",
+      "group_id": "EC_M21_12_23",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "5.1 Living standards",
+      "target_topic": "5.1 Living standards",
+      "group_id": "EC_M21_12_24",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "5.2 Poverty",
+      "target_topic": "5.2 Poverty",
+      "group_id": "EC_M21_12_25",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "5.3 Population",
+      "target_topic": "5.3 Population",
+      "group_id": "EC_M21_12_26",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "6.2 Globalisation and trade restrictions",
+      "target_topic": "6.2 Globalisation and trade restrictions",
+      "group_id": "EC_M21_12_27",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "6.2 Globalisation and trade restrictions",
+      "target_topic": "6.2 Globalisation and trade restrictions",
+      "group_id": "EC_M21_12_28",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "6.4 Current account of the balance of payments",
+      "target_topic": "6.4 Current account of the balance of payments",
+      "group_id": "EC_M21_12_29",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M21_12.json",
+      "source_topic": "6.4 Current account of the balance of payments",
+      "target_topic": "6.4 Current account of the balance of payments",
+      "group_id": "EC_M21_12_30",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "1.2 Factors of production",
+      "target_topic": "1.2 Factors of production",
+      "group_id": "EC_M22_12_01",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "1.3 Opportunity cost",
+      "target_topic": "1.3 Opportunity cost",
+      "group_id": "EC_M22_12_02",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "1.4 Production possibility curve (PPC) diagrams",
+      "target_topic": "1.4 Production possibility curve (PPC) diagrams",
+      "group_id": "EC_M22_12_03",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "2.5 Price changes",
+      "target_topic": "2.5 Price changes",
+      "group_id": "EC_M22_12_08",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "2.6 Price elasticity of demand (PED)",
+      "target_topic": "2.6 Price elasticity of demand (PED)",
+      "group_id": "EC_M22_12_05",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "2.6 Price elasticity of demand (PED)",
+      "target_topic": "2.6 Price elasticity of demand (PED)",
+      "group_id": "EC_M22_12_07",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "2.7 Price elasticity of supply (PES)",
+      "target_topic": "2.7 Price elasticity of supply (PES)",
+      "group_id": "EC_M22_12_06",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "2.9 Market failure",
+      "target_topic": "2.9 Market failure",
+      "group_id": "EC_M22_12_04",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "2.10 Mixed economic system",
+      "target_topic": "2.10 Mixed economic system",
+      "group_id": "EC_M22_12_14",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "3.2 Households",
+      "target_topic": "3.2 Households",
+      "group_id": "EC_M22_12_09",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "3.3 Workers",
+      "target_topic": "3.3 Workers",
+      "group_id": "EC_M22_12_10",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "3.4 Firms",
+      "target_topic": "3.4 Firms",
+      "group_id": "EC_M22_12_13",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "3.5 Firms and production",
+      "target_topic": "3.5 Firms and production",
+      "group_id": "EC_M22_12_11",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "3.5 Firms and production",
+      "target_topic": "3.5 Firms and production",
+      "group_id": "EC_M22_12_12",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "3.6 Firms’ costs, revenue and objectives",
+      "target_topic": "3.6 Firms’ costs, revenue and objectives",
+      "group_id": "EC_M22_12_15",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "4.1 Government macroeconomic intervention",
+      "target_topic": "4.1 Government macroeconomic intervention",
+      "group_id": "EC_M22_12_16",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "4.2 Fiscal policy",
+      "target_topic": "4.2 Fiscal policy",
+      "group_id": "EC_M22_12_17",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "4.2 Fiscal policy",
+      "target_topic": "4.2 Fiscal policy",
+      "group_id": "EC_M22_12_18",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "4.3 Monetary policy",
+      "target_topic": "4.3 Monetary policy",
+      "group_id": "EC_M22_12_20",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "4.5 Economic growth",
+      "target_topic": "4.5 Economic growth",
+      "group_id": "EC_M22_12_19",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "4.6 Employment and unemployment",
+      "target_topic": "4.6 Employment and unemployment",
+      "group_id": "EC_M22_12_21",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "4.6 Employment and unemployment",
+      "target_topic": "4.6 Employment and unemployment",
+      "group_id": "EC_M22_12_22",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "4.7 Inflation",
+      "target_topic": "4.7 Inflation",
+      "group_id": "EC_M22_12_23",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "5.1 Living standards",
+      "target_topic": "5.1 Living standards",
+      "group_id": "EC_M22_12_24",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "5.2 Poverty",
+      "target_topic": "5.2 Poverty",
+      "group_id": "EC_M22_12_25",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "5.4 Differences in economic development between countries",
+      "target_topic": "5.4 Differences in economic development between countries",
+      "group_id": "EC_M22_12_26",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "6.2 Globalisation and trade restrictions",
+      "target_topic": "6.2 Globalisation and trade restrictions",
+      "group_id": "EC_M22_12_27",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "6.2 Globalisation and trade restrictions",
+      "target_topic": "6.2 Globalisation and trade restrictions",
+      "group_id": "EC_M22_12_29",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "6.3 Foreign exchange rates",
+      "target_topic": "6.3 Foreign exchange rates",
+      "group_id": "EC_M22_12_30",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M22_12.json",
+      "source_topic": "6.4 Current account of the balance of payments",
+      "target_topic": "6.4 Current account of the balance of payments",
+      "group_id": "EC_M22_12_28",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "1.3 Opportunity cost",
+      "target_topic": "1.3 Opportunity cost",
+      "group_id": "EC_M23_12_02",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "1.3 Opportunity cost",
+      "target_topic": "1.3 Opportunity cost",
+      "group_id": "EC_M23_12_03",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "2.2 Demand",
+      "target_topic": "2.2 Demand",
+      "group_id": "EC_M23_12_05",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "2.5 Price changes",
+      "target_topic": "2.5 Price changes",
+      "group_id": "EC_M23_12_04",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "2.5 Price changes",
+      "target_topic": "2.5 Price changes",
+      "group_id": "EC_M23_12_06",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "2.6 Price elasticity of demand (PED)",
+      "target_topic": "2.6 Price elasticity of demand (PED)",
+      "group_id": "EC_M23_12_07",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "2.6 Price elasticity of demand (PED)",
+      "target_topic": "2.6 Price elasticity of demand (PED)",
+      "group_id": "EC_M23_12_08",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "2.10 Mixed economic system",
+      "target_topic": "2.10 Mixed economic system",
+      "group_id": "EC_M23_12_09",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "3.1 Money and banking",
+      "target_topic": "3.1 Money and banking",
+      "group_id": "EC_M23_12_10",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "3.2 Households",
+      "target_topic": "3.2 Households",
+      "group_id": "EC_M23_12_11",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "3.3 Workers",
+      "target_topic": "3.3 Workers",
+      "group_id": "EC_M23_12_12",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "3.3 Workers",
+      "target_topic": "3.3 Workers",
+      "group_id": "EC_M23_12_13",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "3.3 Workers",
+      "target_topic": "3.3 Workers",
+      "group_id": "EC_M23_12_14",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "3.4 Firms",
+      "target_topic": "3.4 Firms",
+      "group_id": "EC_M23_12_15",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "3.6 Firms’ costs, revenue and objectives",
+      "target_topic": "3.6 Firms’ costs, revenue and objectives",
+      "group_id": "EC_M23_12_16",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "3.7 Types of markets",
+      "target_topic": "3.7 Types of markets",
+      "group_id": "EC_M23_12_17",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "4.2 Fiscal policy",
+      "target_topic": "4.2 Fiscal policy",
+      "group_id": "EC_M23_12_20",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "4.2 Fiscal policy",
+      "target_topic": "4.2 Fiscal policy",
+      "group_id": "EC_M23_12_21",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "4.3 Monetary policy",
+      "target_topic": "4.3 Monetary policy",
+      "group_id": "EC_M23_12_19",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "4.5 Economic growth",
+      "target_topic": "4.5 Economic growth",
+      "group_id": "EC_M23_12_27",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "4.6 Employment and unemployment",
+      "target_topic": "4.6 Employment and unemployment",
+      "group_id": "EC_M23_12_23",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "4.7 Inflation",
+      "target_topic": "4.7 Inflation",
+      "group_id": "EC_M23_12_18",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "4.7 Inflation",
+      "target_topic": "4.7 Inflation",
+      "group_id": "EC_M23_12_24",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "5.3 Population",
+      "target_topic": "5.3 Population",
+      "group_id": "EC_M23_12_01",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "5.3 Population",
+      "target_topic": "5.3 Population",
+      "group_id": "EC_M23_12_25",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "5.4 Differences in economic development between countries",
+      "target_topic": "5.4 Differences in economic development between countries",
+      "group_id": "EC_M23_12_22",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "5.4 Differences in economic development between countries",
+      "target_topic": "5.4 Differences in economic development between countries",
+      "group_id": "EC_M23_12_26",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "6.2 Globalisation and trade restrictions",
+      "target_topic": "6.2 Globalisation and trade restrictions",
+      "group_id": "EC_M23_12_28",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "6.3 Foreign exchange rates",
+      "target_topic": "6.3 Foreign exchange rates",
+      "group_id": "EC_M23_12_29",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M23_12.json",
+      "source_topic": "6.4 Current account of the balance of payments",
+      "target_topic": "6.4 Current account of the balance of payments",
+      "group_id": "EC_M23_12_30",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "1.1 The nature of the basic economic problem",
+      "target_topic": "1.1 The nature of the basic economic problem",
+      "group_id": "EC_M24_12_01",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "1.3 Opportunity cost",
+      "target_topic": "1.3 Opportunity cost",
+      "group_id": "EC_M24_12_02",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "1.4 Production possibility curve (PPC) diagrams",
+      "target_topic": "1.4 Production possibility curve (PPC) diagrams",
+      "group_id": "EC_M24_12_03",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "2.1 The role of markets in allocating resources",
+      "target_topic": "2.1 The role of markets in allocating resources",
+      "group_id": "EC_M24_12_06",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "2.2 Demand",
+      "target_topic": "2.2 Demand",
+      "group_id": "EC_M24_12_04",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "2.3 Supply",
+      "target_topic": "2.3 Supply",
+      "group_id": "EC_M24_12_05",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "2.6 Price elasticity of demand (PED)",
+      "target_topic": "2.6 Price elasticity of demand (PED)",
+      "group_id": "EC_M24_12_09",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "2.8 Market economic system",
+      "target_topic": "2.8 Market economic system",
+      "group_id": "EC_M24_12_07",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "2.9 Market failure",
+      "target_topic": "2.9 Market failure",
+      "group_id": "EC_M24_12_08",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "2.9 Market failure",
+      "target_topic": "2.9 Market failure",
+      "group_id": "EC_M24_12_21",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "3.1 Money and banking",
+      "target_topic": "3.1 Money and banking",
+      "group_id": "EC_M24_12_10",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "3.3 Workers",
+      "target_topic": "3.3 Workers",
+      "group_id": "EC_M24_12_12",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "3.4 Firms",
+      "target_topic": "3.4 Firms",
+      "group_id": "EC_M24_12_11",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "3.4 Firms",
+      "target_topic": "3.4 Firms",
+      "group_id": "EC_M24_12_13",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "3.6 Firms’ costs, revenue and objectives",
+      "target_topic": "3.6 Firms’ costs, revenue and objectives",
+      "group_id": "EC_M24_12_14",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "3.6 Firms’ costs, revenue and objectives",
+      "target_topic": "3.6 Firms’ costs, revenue and objectives",
+      "group_id": "EC_M24_12_15",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "3.7 Types of markets",
+      "target_topic": "3.7 Types of markets",
+      "group_id": "EC_M24_12_16",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "4.2 Fiscal policy",
+      "target_topic": "4.2 Fiscal policy",
+      "group_id": "EC_M24_12_17",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "4.3 Monetary policy",
+      "target_topic": "4.3 Monetary policy",
+      "group_id": "EC_M24_12_19",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "4.4 Supply-side policy",
+      "target_topic": "4.4 Supply-side policy",
+      "group_id": "EC_M24_12_20",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "4.5 Economic growth",
+      "target_topic": "4.5 Economic growth",
+      "group_id": "EC_M24_12_18",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "4.6 Employment and unemployment",
+      "target_topic": "4.6 Employment and unemployment",
+      "group_id": "EC_M24_12_22",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "4.7 Inflation",
+      "target_topic": "4.7 Inflation",
+      "group_id": "EC_M24_12_23",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "5.2 Poverty",
+      "target_topic": "5.2 Poverty",
+      "group_id": "EC_M24_12_24",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "5.2 Poverty",
+      "target_topic": "5.2 Poverty",
+      "group_id": "EC_M24_12_26",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "5.3 Population",
+      "target_topic": "5.3 Population",
+      "group_id": "EC_M24_12_25",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "6.1 Specialisation and free trade",
+      "target_topic": "6.1 Specialisation and free trade",
+      "group_id": "EC_M24_12_27",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "6.2 Globalisation and trade restrictions",
+      "target_topic": "6.2 Globalisation and trade restrictions",
+      "group_id": "EC_M24_12_28",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "6.3 Foreign exchange rates",
+      "target_topic": "6.3 Foreign exchange rates",
+      "group_id": "EC_M24_12_29",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M24_12.json",
+      "source_topic": "6.4 Current account of the balance of payments",
+      "target_topic": "6.4 Current account of the balance of payments",
+      "group_id": "EC_M24_12_30",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "1.2 Factors of production",
+      "target_topic": "1.2 Factors of production",
+      "group_id": "EC_M25_12_01",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "1.3 Opportunity cost",
+      "target_topic": "1.3 Opportunity cost",
+      "group_id": "EC_M25_12_02",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "1.4 Production possibility curve (PPC) diagrams",
+      "target_topic": "1.4 Production possibility curve (PPC) diagrams",
+      "group_id": "EC_M25_12_03",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "2.1 The role of markets in allocating resources",
+      "target_topic": "2.1 The role of markets in allocating resources",
+      "group_id": "EC_M25_12_05",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "2.5 Price changes",
+      "target_topic": "2.5 Price changes",
+      "group_id": "EC_M25_12_06",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "2.6 Price elasticity of demand (PED)",
+      "target_topic": "2.6 Price elasticity of demand (PED)",
+      "group_id": "EC_M25_12_07",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "2.8 Market economic system",
+      "target_topic": "2.8 Market economic system",
+      "group_id": "EC_M25_12_08",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "2.9 Market failure",
+      "target_topic": "2.9 Market failure",
+      "group_id": "EC_M25_12_09",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "3.1 Money and banking",
+      "target_topic": "3.1 Money and banking",
+      "group_id": "EC_M25_12_10",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "3.3 Workers",
+      "target_topic": "3.3 Workers",
+      "group_id": "EC_M25_12_11",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "3.3 Workers",
+      "target_topic": "3.3 Workers",
+      "group_id": "EC_M25_12_12",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "3.3 Workers",
+      "target_topic": "3.3 Workers",
+      "group_id": "EC_M25_12_21",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "3.4 Firms",
+      "target_topic": "3.4 Firms",
+      "group_id": "EC_M25_12_13",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "3.5 Firms and production",
+      "target_topic": "3.5 Firms and production",
+      "group_id": "EC_M25_12_14",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "3.6 Firms’ costs, revenue and objectives",
+      "target_topic": "3.6 Firms’ costs, revenue and objectives",
+      "group_id": "EC_M25_12_15",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "3.6 Firms’ costs, revenue and objectives",
+      "target_topic": "3.6 Firms’ costs, revenue and objectives",
+      "group_id": "EC_M25_12_16",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "4.1 Government macroeconomic intervention",
+      "target_topic": "4.1 Government macroeconomic intervention",
+      "group_id": "EC_M25_12_04",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "4.2 Fiscal policy",
+      "target_topic": "4.2 Fiscal policy",
+      "group_id": "EC_M25_12_17",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "4.2 Fiscal policy",
+      "target_topic": "4.2 Fiscal policy",
+      "group_id": "EC_M25_12_18",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "4.3 Monetary policy",
+      "target_topic": "4.3 Monetary policy",
+      "group_id": "EC_M25_12_19",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "4.5 Economic growth",
+      "target_topic": "4.5 Economic growth",
+      "group_id": "EC_M25_12_22",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "4.6 Employment and unemployment",
+      "target_topic": "4.6 Employment and unemployment",
+      "group_id": "EC_M25_12_20",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "4.7 Inflation",
+      "target_topic": "4.7 Inflation",
+      "group_id": "EC_M25_12_23",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "5.1 Living standards",
+      "target_topic": "5.1 Living standards",
+      "group_id": "EC_M25_12_24",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "5.2 Poverty",
+      "target_topic": "5.2 Poverty",
+      "group_id": "EC_M25_12_25",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "5.3 Population",
+      "target_topic": "5.3 Population",
+      "group_id": "EC_M25_12_26",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "6.1 Specialisation and free trade",
+      "target_topic": "6.1 Specialisation and free trade",
+      "group_id": "EC_M25_12_27",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "6.2 Globalisation and trade restrictions",
+      "target_topic": "6.2 Globalisation and trade restrictions",
+      "group_id": "EC_M25_12_28",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "6.3 Foreign exchange rates",
+      "target_topic": "6.3 Foreign exchange rates",
+      "group_id": "EC_M25_12_29",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_M25_12.json",
+      "source_topic": "6.4 Current account of the balance of payments",
+      "target_topic": "6.4 Current account of the balance of payments",
+      "group_id": "EC_M25_12_30",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "1.1 The nature of the basic economic problem",
+      "target_topic": "1.1 The nature of the basic economic problem",
+      "group_id": "EC_W25_11_01",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "1.3 Opportunity cost",
+      "target_topic": "1.3 Opportunity cost",
+      "group_id": "EC_W25_11_02",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "1.4 Production possibility curve (PPC) diagrams",
+      "target_topic": "1.4 Production possibility curve (PPC) diagrams",
+      "group_id": "EC_W25_11_03",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "1.4 Production possibility curve (PPC) diagrams",
+      "target_topic": "1.4 Production possibility curve (PPC) diagrams",
+      "group_id": "EC_W25_11_21",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "2.2 Demand",
+      "target_topic": "2.2 Demand",
+      "group_id": "EC_W25_11_05",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "2.4 Price determination",
+      "target_topic": "2.4 Price determination",
+      "group_id": "EC_W25_11_06",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "2.5 Price changes",
+      "target_topic": "2.5 Price changes",
+      "group_id": "EC_W25_11_04",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "2.6 Price elasticity of demand (PED)",
+      "target_topic": "2.6 Price elasticity of demand (PED)",
+      "group_id": "EC_W25_11_07",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "2.8 Market economic system",
+      "target_topic": "2.8 Market economic system",
+      "group_id": "EC_W25_11_08",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "2.10 Mixed economic system",
+      "target_topic": "2.10 Mixed economic system",
+      "group_id": "EC_W25_11_09",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "3.1 Money and banking",
+      "target_topic": "3.1 Money and banking",
+      "group_id": "EC_W25_11_10",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "3.2 Households",
+      "target_topic": "3.2 Households",
+      "group_id": "EC_W25_11_11",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "3.3 Workers",
+      "target_topic": "3.3 Workers",
+      "group_id": "EC_W25_11_12",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "3.3 Workers",
+      "target_topic": "3.3 Workers",
+      "group_id": "EC_W25_11_13",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "3.4 Firms",
+      "target_topic": "3.4 Firms",
+      "group_id": "EC_W25_11_14",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "3.6 Firms’ costs, revenue and objectives",
+      "target_topic": "3.6 Firms’ costs, revenue and objectives",
+      "group_id": "EC_W25_11_15",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "3.6 Firms’ costs, revenue and objectives",
+      "target_topic": "3.6 Firms’ costs, revenue and objectives",
+      "group_id": "EC_W25_11_16",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "4.1 Government macroeconomic intervention",
+      "target_topic": "4.1 Government macroeconomic intervention",
+      "group_id": "EC_W25_11_17",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "4.2 Fiscal policy",
+      "target_topic": "4.2 Fiscal policy",
+      "group_id": "EC_W25_11_18",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "4.3 Monetary policy",
+      "target_topic": "4.3 Monetary policy",
+      "group_id": "EC_W25_11_19",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "4.4 Supply-side policy",
+      "target_topic": "4.4 Supply-side policy",
+      "group_id": "EC_W25_11_20",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "4.6 Employment and unemployment",
+      "target_topic": "4.6 Employment and unemployment",
+      "group_id": "EC_W25_11_23",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "4.7 Inflation",
+      "target_topic": "4.7 Inflation",
+      "group_id": "EC_W25_11_24",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "5.2 Poverty",
+      "target_topic": "5.2 Poverty",
+      "group_id": "EC_W25_11_25",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "5.3 Population",
+      "target_topic": "5.3 Population",
+      "group_id": "EC_W25_11_26",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "6.1 Specialisation and free trade",
+      "target_topic": "6.1 Specialisation and free trade",
+      "group_id": "EC_W25_11_22",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "6.1 Specialisation and free trade",
+      "target_topic": "6.1 Specialisation and free trade",
+      "group_id": "EC_W25_11_27",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "6.2 Globalisation and trade restrictions",
+      "target_topic": "6.2 Globalisation and trade restrictions",
+      "group_id": "EC_W25_11_28",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "6.3 Foreign exchange rates",
+      "target_topic": "6.3 Foreign exchange rates",
+      "group_id": "EC_W25_11_29",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_11.json",
+      "source_topic": "6.4 Current account of the balance of payments",
+      "target_topic": "6.4 Current account of the balance of payments",
+      "group_id": "EC_W25_11_30",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "1.1 The nature of the basic economic problem",
+      "target_topic": "1.1 The nature of the basic economic problem",
+      "group_id": "EC_W25_12_01",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "1.3 Opportunity cost",
+      "target_topic": "1.3 Opportunity cost",
+      "group_id": "EC_W25_12_02",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "1.4 Production possibility curve (PPC) diagrams",
+      "target_topic": "1.4 Production possibility curve (PPC) diagrams",
+      "group_id": "EC_W25_12_03",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "2.2 Demand",
+      "target_topic": "2.2 Demand",
+      "group_id": "EC_W25_12_06",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "2.5 Price changes",
+      "target_topic": "2.5 Price changes",
+      "group_id": "EC_W25_12_05",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "2.7 Price elasticity of supply (PES)",
+      "target_topic": "2.7 Price elasticity of supply (PES)",
+      "group_id": "EC_W25_12_07",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "2.8 Market economic system",
+      "target_topic": "2.8 Market economic system",
+      "group_id": "EC_W25_12_08",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "2.9 Market failure",
+      "target_topic": "2.9 Market failure",
+      "group_id": "EC_W25_12_09",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "3.1 Money and banking",
+      "target_topic": "3.1 Money and banking",
+      "group_id": "EC_W25_12_10",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "3.2 Households",
+      "target_topic": "3.2 Households",
+      "group_id": "EC_W25_12_11",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "3.3 Workers",
+      "target_topic": "3.3 Workers",
+      "group_id": "EC_W25_12_12",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "3.3 Workers",
+      "target_topic": "3.3 Workers",
+      "group_id": "EC_W25_12_13",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "3.4 Firms",
+      "target_topic": "3.4 Firms",
+      "group_id": "EC_W25_12_14",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "3.6 Firms’ costs, revenue and objectives",
+      "target_topic": "3.6 Firms’ costs, revenue and objectives",
+      "group_id": "EC_W25_12_15",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "3.7 Types of markets",
+      "target_topic": "3.7 Types of markets",
+      "group_id": "EC_W25_12_16",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "4.1 Government macroeconomic intervention",
+      "target_topic": "4.1 Government macroeconomic intervention",
+      "group_id": "EC_W25_12_04",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "4.2 Fiscal policy",
+      "target_topic": "4.2 Fiscal policy",
+      "group_id": "EC_W25_12_18",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "4.2 Fiscal policy",
+      "target_topic": "4.2 Fiscal policy",
+      "group_id": "EC_W25_12_19",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "4.3 Monetary policy",
+      "target_topic": "4.3 Monetary policy",
+      "group_id": "EC_W25_12_20",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "4.4 Supply-side policy",
+      "target_topic": "4.4 Supply-side policy",
+      "group_id": "EC_W25_12_21",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "4.6 Employment and unemployment",
+      "target_topic": "4.6 Employment and unemployment",
+      "group_id": "EC_W25_12_23",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "4.7 Inflation",
+      "target_topic": "4.7 Inflation",
+      "group_id": "EC_W25_12_24",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "5.1 Living standards",
+      "target_topic": "5.1 Living standards",
+      "group_id": "EC_W25_12_22",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "5.2 Poverty",
+      "target_topic": "5.2 Poverty",
+      "group_id": "EC_W25_12_25",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "5.3 Population",
+      "target_topic": "5.3 Population",
+      "group_id": "EC_W25_12_26",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "6.1 Specialisation and free trade",
+      "target_topic": "6.1 Specialisation and free trade",
+      "group_id": "EC_W25_12_27",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "6.2 Globalisation and trade restrictions",
+      "target_topic": "6.2 Globalisation and trade restrictions",
+      "group_id": "EC_W25_12_17",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "6.2 Globalisation and trade restrictions",
+      "target_topic": "6.2 Globalisation and trade restrictions",
+      "group_id": "EC_W25_12_28",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "6.3 Foreign exchange rates",
+      "target_topic": "6.3 Foreign exchange rates",
+      "group_id": "EC_W25_12_29",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_12.json",
+      "source_topic": "6.4 Current account of the balance of payments",
+      "target_topic": "6.4 Current account of the balance of payments",
+      "group_id": "EC_W25_12_30",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "1.3 Opportunity cost",
+      "target_topic": "1.3 Opportunity cost",
+      "group_id": "EC_W25_13_02",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "1.4 Production possibility curve (PPC) diagrams",
+      "target_topic": "1.4 Production possibility curve (PPC) diagrams",
+      "group_id": "EC_W25_13_03",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "2.1 The role of markets in allocating resources",
+      "target_topic": "2.1 The role of markets in allocating resources",
+      "group_id": "EC_W25_13_04",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "2.3 Supply",
+      "target_topic": "2.3 Supply",
+      "group_id": "EC_W25_13_05",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "2.4 Price determination",
+      "target_topic": "2.4 Price determination",
+      "group_id": "EC_W25_13_06",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "2.7 Price elasticity of supply (PES)",
+      "target_topic": "2.7 Price elasticity of supply (PES)",
+      "group_id": "EC_W25_13_07",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "2.10 Mixed economic system",
+      "target_topic": "2.10 Mixed economic system",
+      "group_id": "EC_W25_13_08",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "2.10 Mixed economic system",
+      "target_topic": "2.10 Mixed economic system",
+      "group_id": "EC_W25_13_09",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "2.10 Mixed economic system",
+      "target_topic": "2.10 Mixed economic system",
+      "group_id": "EC_W25_13_17",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "3.1 Money and banking",
+      "target_topic": "3.1 Money and banking",
+      "group_id": "EC_W25_13_10",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "3.3 Workers",
+      "target_topic": "3.3 Workers",
+      "group_id": "EC_W25_13_01",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "3.3 Workers",
+      "target_topic": "3.3 Workers",
+      "group_id": "EC_W25_13_11",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "3.3 Workers",
+      "target_topic": "3.3 Workers",
+      "group_id": "EC_W25_13_12",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "3.4 Firms",
+      "target_topic": "3.4 Firms",
+      "group_id": "EC_W25_13_13",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "3.5 Firms and production",
+      "target_topic": "3.5 Firms and production",
+      "group_id": "EC_W25_13_14",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "3.6 Firms’ costs, revenue and objectives",
+      "target_topic": "3.6 Firms’ costs, revenue and objectives",
+      "group_id": "EC_W25_13_15",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "3.7 Types of markets",
+      "target_topic": "3.7 Types of markets",
+      "group_id": "EC_W25_13_16",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "4.1 Government macroeconomic intervention",
+      "target_topic": "4.1 Government macroeconomic intervention",
+      "group_id": "EC_W25_13_18",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "4.2 Fiscal policy",
+      "target_topic": "4.2 Fiscal policy",
+      "group_id": "EC_W25_13_19",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "4.3 Monetary policy",
+      "target_topic": "4.3 Monetary policy",
+      "group_id": "EC_W25_13_20",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "4.4 Supply-side policy",
+      "target_topic": "4.4 Supply-side policy",
+      "group_id": "EC_W25_13_21",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "4.5 Economic growth",
+      "target_topic": "4.5 Economic growth",
+      "group_id": "EC_W25_13_22",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "4.6 Employment and unemployment",
+      "target_topic": "4.6 Employment and unemployment",
+      "group_id": "EC_W25_13_23",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "4.7 Inflation",
+      "target_topic": "4.7 Inflation",
+      "group_id": "EC_W25_13_24",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "5.3 Population",
+      "target_topic": "5.3 Population",
+      "group_id": "EC_W25_13_25",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "5.4 Differences in economic development between countries",
+      "target_topic": "5.4 Differences in economic development between countries",
+      "group_id": "EC_W25_13_26",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "6.1 Specialisation and free trade",
+      "target_topic": "6.1 Specialisation and free trade",
+      "group_id": "EC_W25_13_27",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "6.2 Globalisation and trade restrictions",
+      "target_topic": "6.2 Globalisation and trade restrictions",
+      "group_id": "EC_W25_13_28",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "6.3 Foreign exchange rates",
+      "target_topic": "6.3 Foreign exchange rates",
+      "group_id": "EC_W25_13_29",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "IGCSEQuestions_W25_13.json",
+      "source_topic": "6.4 Current account of the balance of payments",
+      "target_topic": "6.4 Current account of the balance of payments",
+      "group_id": "EC_W25_13_30",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    }
+  ],
+  "issues": []
+}

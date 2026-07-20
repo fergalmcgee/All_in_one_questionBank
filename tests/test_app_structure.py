@@ -24,10 +24,12 @@ from shared.bank_generation import (
     normalize_questions_for_pdf,
     select_questions_from_form,
 )
+from shared.bank_helpers import calculate_difficulty_breakdown, dominant_difficulty
 from shared.bank_media import draw_title_page
 from shared.bank_pdf import render_question_and_answer_pdfs
 from shared.bank_notifications import notify_feedback_submission
 from shared.bank_routes import build_base_additional
+from shared.bank_queries import format_topic_groups
 from shared.bank_site import render_robots_txt, render_sitemap_xml
 
 
@@ -39,9 +41,22 @@ class AppStructureTests(unittest.TestCase):
 
     def test_question_bank_core_routes(self) -> None:
         client = question_bank_app.test_client()
-        self.assertEqual(client.get("/").status_code, 200)
-        self.assertEqual(client.get("/bank/CSAS").status_code, 200)
+        landing_response = client.get("/")
+        self.assertEqual(landing_response.status_code, 200)
+        self.assertIn(
+            "mailto:fergalmcgee@gmail.com",
+            landing_response.get_data(as_text=True),
+        )
+        self.assertIn(
+            'class="contact-link__icon"',
+            landing_response.get_data(as_text=True),
+        )
+        csas_response = client.get("/bank/CSAS")
+        self.assertEqual(csas_response.status_code, 200)
+        self.assertIn("mailto:fergalmcgee@gmail.com", csas_response.get_data(as_text=True))
+        self.assertIn('class="contact-link__icon"', csas_response.get_data(as_text=True))
         self.assertEqual(client.get("/bank/ECAS").status_code, 200)
+        self.assertEqual(client.get("/bank/ECIG").status_code, 200)
         self.assertEqual(client.get("/robots.txt").status_code, 200)
         self.assertEqual(client.get("/sitemap.xml").status_code, 200)
 
@@ -57,6 +72,42 @@ class AppStructureTests(unittest.TestCase):
         self.assertIn('"aria-controls"', content)
         self.assertIn('querySelector("[data-topic-collapse]")', content)
         self.assertNotIn('querySelector(".collapse-button")', content)
+        self.assertEqual(content.count('class="paper-settings"'), 2)
+        self.assertIn("Cover page and PDF options", content)
+        self.assertIn("Target marks", content)
+        self.assertNotIn("Target points", content)
+        self.assertIn('id="selectedDifficultySummary"', content)
+        self.assertIn('id="previewDifficultySummary"', content)
+        self.assertIn("Difficulty mix", content)
+        self.assertIn("difficulty-badge--${dominantDifficulty}", content)
+
+    def test_generated_paper_response_includes_difficulty_mix(self) -> None:
+        topic = "1. Information and media"
+        with patch.object(
+            question_bank_module,
+            "generate_pdfs",
+            return_value=("/question.pdf", "/answer.pdf", ""),
+        ):
+            response = question_bank_app.test_client().post(
+                "/bank/CSAS/generate_pdf",
+                data=MultiDict(
+                    [
+                        ("topics", topic),
+                        ("points", "100"),
+                        ("custom_selection", "true"),
+                        ("selected_questions", f"{topic}|0"),
+                    ]
+                ),
+                headers={"X-Requested-With": "XMLHttpRequest"},
+            )
+
+        self.assertEqual(response.status_code, 200)
+        payload = response.get_json()
+        self.assertTrue(payload["success"])
+        self.assertEqual(
+            sum(payload["difficulty_breakdown"].values()),
+            payload["total_points"],
+        )
 
     def test_pdf_view_routes_disable_browser_cache(self) -> None:
         filename = "question_bank_cache_test.pdf"
@@ -116,6 +167,7 @@ class AppStructureTests(unittest.TestCase):
         self.assertEqual(client.get("/").status_code, 302)
         self.assertEqual(client.get("/practice/CSAS").status_code, 200)
         self.assertEqual(client.get("/practice/ECAS").status_code, 200)
+        self.assertEqual(client.get("/practice/ECIG").status_code, 200)
         self.assertEqual(client.get("/robots.txt").status_code, 200)
         self.assertEqual(client.get("/sitemap.xml").status_code, 200)
 
@@ -192,6 +244,68 @@ class AppStructureTests(unittest.TestCase):
                 student_practice_module.STUDENT_DATA_DIR = original_data_dir
                 student_practice_module.STUDENT_UPLOAD_DIR = original_upload_dir
 
+    def test_student_practice_records_exact_marks_for_mastery(self) -> None:
+        with tempfile.TemporaryDirectory() as tempdir:
+            original_data_dir = student_practice_module.STUDENT_DATA_DIR
+            original_upload_dir = student_practice_module.STUDENT_UPLOAD_DIR
+            student_practice_module.STUDENT_DATA_DIR = tempdir
+            student_practice_module.STUDENT_UPLOAD_DIR = str(Path(tempdir) / "uploads")
+            try:
+                client = student_practice_app.test_client()
+                response = client.post(
+                    "/practice/CSAS/response",
+                    data={
+                        "session_id": "marks-session",
+                        "student_id": "marks-student",
+                        "question_id": "Q-marks",
+                        "topic": "Data representation",
+                        "rating": "correct",
+                        "points": "4",
+                        "marks_awarded": "3",
+                        "marks_available": "4",
+                    },
+                )
+
+                self.assertEqual(response.status_code, 200)
+                self.assertEqual(response.get_json()["recorded"]["marks_awarded"], 3.0)
+                self.assertEqual(response.get_json()["recorded"]["rating"], "partial")
+
+                mastery = client.get(
+                    "/practice/CSAS/mastery",
+                    query_string={"student_id": "marks-student"},
+                ).get_json()
+                self.assertEqual(mastery["overall"]["mastery_percent"], 75)
+                self.assertEqual(mastery["overall"]["points_earned"], 3.0)
+                self.assertEqual(mastery["overall"]["points_available"], 4.0)
+
+                invalid = client.post(
+                    "/practice/CSAS/response",
+                    data={
+                        "student_id": "marks-student",
+                        "question_id": "Q-invalid",
+                        "topic": "Data representation",
+                        "rating": "correct",
+                        "marks_awarded": "5",
+                        "marks_available": "4",
+                    },
+                )
+                self.assertEqual(invalid.status_code, 400)
+            finally:
+                student_practice_module.STUDENT_DATA_DIR = original_data_dir
+                student_practice_module.STUDENT_UPLOAD_DIR = original_upload_dir
+
+    def test_student_practice_template_prioritises_active_question_and_marks(self) -> None:
+        response = student_practice_app.test_client().get("/practice/CSAS")
+        content = response.get_data(as_text=True)
+
+        self.assertEqual(response.status_code, 200)
+        self.assertIn('id="practiceApp"', content)
+        self.assertIn('id="awardedMarks"', content)
+        self.assertIn('id="saveMarksBtn"', content)
+        self.assertIn("Show progress &amp; search", content)
+        self.assertIn("Exam questions", content)
+        self.assertNotIn("Question groups", content)
+
     def test_realtime_core_routes(self) -> None:
         client = realtime_app.test_client()
         self.assertEqual(client.get("/").status_code, 302)
@@ -207,6 +321,52 @@ class AppStructureTests(unittest.TestCase):
 
 
 class SharedHelperTests(unittest.TestCase):
+    def test_difficulty_breakdown_is_mark_weighted(self) -> None:
+        questions = [
+            {"difficulty": "easy", "points": 2},
+            {"difficulty": "medium", "points": 5},
+            {"difficulty": "hard", "points": 1},
+        ]
+
+        breakdown = calculate_difficulty_breakdown(questions)
+
+        self.assertEqual(breakdown, {"easy": 2, "medium": 5, "hard": 1})
+        self.assertEqual(dominant_difficulty(breakdown), "medium")
+
+    def test_question_groups_separate_difficulty_from_regular_tags(self) -> None:
+        groups = format_topic_groups(
+            {
+                "Topic": [
+                    {
+                        "group_id": "G1",
+                        "tags": ["Networks", "Hard"],
+                        "questions": [
+                            {
+                                "question_id": "Q1",
+                                "points": 2,
+                                "difficulty": "easy",
+                            },
+                            {
+                                "question_id": "Q2",
+                                "points": 3,
+                                "difficulty": "hard",
+                            },
+                        ],
+                    }
+                ]
+            },
+            "Topic",
+            get_question_points=lambda question: question.get("points", 0),
+        )
+
+        self.assertEqual(groups[0]["tags"], ["Networks"])
+        self.assertEqual(
+            groups[0]["difficulty_breakdown"],
+            {"easy": 2, "medium": 0, "hard": 3},
+        )
+        self.assertEqual(groups[0]["dominant_difficulty"], "hard")
+        self.assertEqual(groups[0]["questions"][0]["difficulty"], "easy")
+
     def test_feedback_email_is_disabled_without_smtp_configuration(self) -> None:
         with patch("shared.bank_notifications.smtplib.SMTP") as smtp:
             sent = notify_feedback_submission(

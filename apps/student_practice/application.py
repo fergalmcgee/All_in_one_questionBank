@@ -109,9 +109,13 @@ SEO_COPY = {
         "title": "Cambridge AS Economics Practice Bank | Paper Cuts",
         "description": "Practise AS Economics multiple-choice question sets with image-based answer references.",
     },
+    "ECIG": {
+        "title": "Cambridge IGCSE Economics Practice Bank | Paper Cuts",
+        "description": "Practise IGCSE Economics questions with topic-based selection and image-based answer references.",
+    },
     "PHAS": {
         "title": "Cambridge AS Physics Question Practice | Paper Cuts",
-        "description": "Work through AS Physics question groups, log your score, and build confidence before exams.",
+        "description": "Work through AS Physics exam questions, log your marks, and build confidence before exams.",
     },
     "PHIG": {
         "title": "Cambridge IGCSE Physics Practice | Paper Cuts",
@@ -352,10 +356,17 @@ def _build_mastery_payload(student_id, responses):
 
         stats[f'{rating}_count'] += 1
 
-        points = _safe_float(entry.get('points'), default=1.0)
+        points = _safe_float(entry.get('marks_available'), default=0.0)
+        if points <= 0:
+            points = _safe_float(entry.get('points'), default=1.0)
         if points <= 0:
             points = 1.0
-        earned = points * RATING_SCORES[rating]
+
+        if entry.get('marks_awarded') not in (None, ''):
+            earned = _safe_float(entry.get('marks_awarded'), default=0.0)
+            earned = max(0.0, min(earned, points))
+        else:
+            earned = points * RATING_SCORES[rating]
 
         stats['points_available'] += points
         stats['points_earned'] += earned
@@ -537,11 +548,11 @@ def practice_group(bank_id):
 
     groups = questions_data.get(topic) or []
     if group_index < 0 or group_index >= len(groups):
-        return jsonify({'success': False, 'error': 'Question group not found.'}), 404
+        return jsonify({'success': False, 'error': 'Exam question not found.'}), 404
 
     practice_group_payload = _build_practice_group(topic, groups[group_index])
     if not practice_group_payload:
-        return jsonify({'success': False, 'error': 'Question group has no practice parts.'}), 404
+        return jsonify({'success': False, 'error': 'Exam question has no practice parts.'}), 404
 
     return jsonify({
         'success': True,
@@ -604,6 +615,34 @@ def log_practice_response(bank_id):
             record['points'] = float(points)
         except (TypeError, ValueError):
             record['points'] = points
+
+    marks_awarded = form.get('marks_awarded')
+    marks_available = form.get('marks_available')
+    if marks_awarded not in (None, '') or marks_available not in (None, ''):
+        try:
+            marks_awarded_value = float(marks_awarded)
+            marks_available_value = float(marks_available)
+        except (TypeError, ValueError):
+            return jsonify({'success': False, 'error': 'Marks must be numeric.'}), 400
+
+        if marks_available_value <= 0:
+            return jsonify({'success': False, 'error': 'Available marks must be greater than zero.'}), 400
+        if marks_awarded_value < 0 or marks_awarded_value > marks_available_value:
+            return jsonify({
+                'success': False,
+                'error': f'Marks earned must be between 0 and {marks_available_value:g}.',
+            }), 400
+
+        record['marks_awarded'] = marks_awarded_value
+        record['marks_available'] = marks_available_value
+        if rating != 'skip':
+            record['rating'] = (
+                'correct'
+                if marks_awarded_value >= marks_available_value
+                else 'partial'
+                if marks_awarded_value > 0
+                else 'wrong'
+            )
 
     stored = _store_student_response(bank_id, record, uploaded_file)
 

@@ -1,0 +1,81 @@
+Question Bank Importer v1.1
+Created: 2026-07-17T20:52:40
+Master: /Users/fergal.mcgee/Documents/Projects/QuestionBankTest/ECIG/IGCSEEconomics.json
+Backup: /Users/fergal.mcgee/Documents/Projects/QuestionBankTest/ECIG/backups/IGCSEEconomics_20260717_205240.json
+Master SHA-256 before: 76464b5ebf9ee6a0f6eb43f3e7652a9dcbc5190486623a92187a0b018d95ff62
+Master SHA-256 after:  1e1935c8dd8e44fe657bf64bdf3b4e24d774d94bf9a75d9e963d544ebb209cee
+
+SUMMARY
+  Groups before:            30
+  Questions before:         30
+  Groups added:             60
+  Questions added:          60
+  Identical groups skipped: 0
+  Blocked groups:           0
+  Errors:                   0
+  Warnings:                 0
+
+ACTIONS
+  [ADD] EC_W21_12_01 | 1.1 The nature of the basic economic problem -> 1.1 The nature of the basic economic problem | 1 question(s) | exact
+  [ADD] EC_W21_12_02 | 1.3 Opportunity cost -> 1.3 Opportunity cost | 1 question(s) | exact
+  [ADD] EC_W21_12_03 | 1.2 Factors of production -> 1.2 Factors of production | 1 question(s) | exact
+  [ADD] EC_W21_12_04 | 2.9 Market failure -> 2.9 Market failure | 1 question(s) | exact
+  [ADD] EC_W21_12_05 | 2.8 Market economic system -> 2.8 Market economic system | 1 question(s) | exact
+  [ADD] EC_W21_12_06 | 4.1 Government macroeconomic intervention -> 4.1 Government macroeconomic intervention | 1 question(s) | exact
+  [ADD] EC_W21_12_22 | 4.1 Government macroeconomic intervention -> 4.1 Government macroeconomic intervention | 1 question(s) | exact
+  [ADD] EC_W21_12_07 | 2.3 Supply -> 2.3 Supply | 1 question(s) | exact
+  [ADD] EC_W21_12_08 | 2.6 Price elasticity of demand (PED) -> 2.6 Price elasticity of demand (PED) | 1 question(s) | exact
+  [ADD] EC_W21_12_09 | 3.5 Firms and production -> 3.5 Firms and production | 1 question(s) | exact
+  [ADD] EC_W21_12_10 | 3.3 Workers -> 3.3 Workers | 1 question(s) | exact
+  [ADD] EC_W21_12_11 | 3.3 Workers -> 3.3 Workers | 1 question(s) | exact
+  [ADD] EC_W21_12_12 | 3.6 Firms’ costs, revenue and objectives -> 3.6 Firms’ costs, revenue and objectives | 1 question(s) | exact
+  [ADD] EC_W21_12_13 | 3.6 Firms’ costs, revenue and objectives -> 3.6 Firms’ costs, revenue and objectives | 1 question(s) | exact
+  [ADD] EC_W21_12_14 | 3.4 Firms -> 3.4 Firms | 1 question(s) | exact
+  [ADD] EC_W21_12_15 | 3.4 Firms -> 3.4 Firms | 1 question(s) | exact
+  [ADD] EC_W21_12_16 | 4.7 Inflation -> 4.7 Inflation | 1 question(s) | exact
+  [ADD] EC_W21_12_17 | 4.7 Inflation -> 4.7 Inflation | 1 question(s) | exact
+  [ADD] EC_W21_12_21 | 4.7 Inflation -> 4.7 Inflation | 1 question(s) | exact
+  [ADD] EC_W21_12_18 | 4.5 Economic growth -> 4.5 Economic growth | 1 question(s) | exact
+  [ADD] EC_W21_12_19 | 4.2 Fiscal policy -> 4.2 Fiscal policy | 1 question(s) | exact
+  [ADD] EC_W21_12_20 | 4.4 Supply-side policy -> 4.4 Supply-side policy | 1 question(s) | exact
+  [ADD] EC_W21_12_23 | 4.6 Employment and unemployment -> 4.6 Employment and unemployment | 1 question(s) | exact
+  [ADD] EC_W21_12_24 | 5.2 Poverty -> 5.2 Poverty | 1 question(s) | exact
+  [ADD] EC_W21_12_25 | 5.3 Population -> 5.3 Population | 1 question(s) | exact
+  [ADD] EC_W21_12_26 | 5.1 Living standards -> 5.1 Living standards | 1 question(s) | exact
+  [ADD] EC_W21_12_27 | 6.1 Specialisation and free trade -> 6.1 Specialisation and free trade | 1 question(s) | exact
+  [ADD] EC_W21_12_28 | 6.4 Current account of the balance of payments -> 6.4 Current account of the balance of payments | 1 question(s) | exact
+  [ADD] EC_W21_12_29 | 6.2 Globalisation and trade restrictions -> 6.2 Globalisation and trade restrictions | 1 question(s) | exact
+  [ADD] EC_W21_12_30 | 6.3 Foreign exchange rates -> 6.3 Foreign exchange rates | 1 question(s) | exact
+  [ADD] EC_W21_11_01 | 1.1 The nature of the basic economic problem -> 1.1 The nature of the basic economic problem | 1 question(s) | exact
+  [ADD] EC_W21_11_02 | 1.4 Production possibility curve (PPC) diagrams -> 1.4 Production possibility curve (PPC) diagrams | 1 question(s) | exact
+  [ADD] EC_W21_11_03 | 1.2 Factors of production -> 1.2 Factors of production | 1 question(s) | exact
+  [ADD] EC_W21_11_04 | 2.9 Market failure -> 2.9 Market failure | 1 question(s) | exact
+  [ADD] EC_W21_11_05 | 2.1 The role of markets in allocating resources -> 2.1 The role of markets in allocating resources | 1 question(s) | exact
+  [ADD] EC_W21_11_06 | 4.1 Government macroeconomic intervention -> 4.1 Government macroeconomic intervention | 1 question(s) | exact
+  [ADD] EC_W21_11_22 | 4.1 Government macroeconomic intervention -> 4.1 Government macroeconomic intervention | 1 question(s) | exact
+  [ADD] EC_W21_11_07 | 2.10 Mixed economic system -> 2.10 Mixed economic system | 1 question(s) | exact
+  [ADD] EC_W21_11_08 | 2.6 Price elasticity of demand (PED) -> 2.6 Price elasticity of demand (PED) | 1 question(s) | exact
+  [ADD] EC_W21_11_09 | 3.5 Firms and production -> 3.5 Firms and production | 1 question(s) | exact
+  [ADD] EC_W21_11_10 | 3.3 Workers -> 3.3 Workers | 1 question(s) | exact
+  [ADD] EC_W21_11_11 | 3.3 Workers -> 3.3 Workers | 1 question(s) | exact
+  [ADD] EC_W21_11_12 | 3.6 Firms’ costs, revenue and objectives -> 3.6 Firms’ costs, revenue and objectives | 1 question(s) | exact
+  [ADD] EC_W21_11_13 | 3.6 Firms’ costs, revenue and objectives -> 3.6 Firms’ costs, revenue and objectives | 1 question(s) | exact
+  [ADD] EC_W21_11_14 | 3.4 Firms -> 3.4 Firms | 1 question(s) | exact
+  [ADD] EC_W21_11_15 | 3.4 Firms -> 3.4 Firms | 1 question(s) | exact
+  [ADD] EC_W21_11_16 | 4.5 Economic growth -> 4.5 Economic growth | 1 question(s) | exact
+  [ADD] EC_W21_11_18 | 4.5 Economic growth -> 4.5 Economic growth | 1 question(s) | exact
+  [ADD] EC_W21_11_17 | 4.7 Inflation -> 4.7 Inflation | 1 question(s) | exact
+  [ADD] EC_W21_11_21 | 4.7 Inflation -> 4.7 Inflation | 1 question(s) | exact
+  [ADD] EC_W21_11_19 | 4.2 Fiscal policy -> 4.2 Fiscal policy | 1 question(s) | exact
+  [ADD] EC_W21_11_20 | 4.4 Supply-side policy -> 4.4 Supply-side policy | 1 question(s) | exact
+  [ADD] EC_W21_11_23 | 4.6 Employment and unemployment -> 4.6 Employment and unemployment | 1 question(s) | exact
+  [ADD] EC_W21_11_24 | 5.2 Poverty -> 5.2 Poverty | 1 question(s) | exact
+  [ADD] EC_W21_11_25 | 5.3 Population -> 5.3 Population | 1 question(s) | exact
+  [ADD] EC_W21_11_26 | 5.1 Living standards -> 5.1 Living standards | 1 question(s) | exact
+  [ADD] EC_W21_11_27 | 6.1 Specialisation and free trade -> 6.1 Specialisation and free trade | 1 question(s) | exact
+  [ADD] EC_W21_11_28 | 6.4 Current account of the balance of payments -> 6.4 Current account of the balance of payments | 1 question(s) | exact
+  [ADD] EC_W21_11_29 | 6.2 Globalisation and trade restrictions -> 6.2 Globalisation and trade restrictions | 1 question(s) | exact
+  [ADD] EC_W21_11_30 | 6.3 Foreign exchange rates -> 6.3 Foreign exchange rates | 1 question(s) | exact
+
+ISSUES
+  None

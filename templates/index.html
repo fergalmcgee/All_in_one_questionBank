@@ -301,7 +301,7 @@
           </div>
         </header>
 
-        <aside class="stats-card glass" aria-label="Available points by topic">
+        <aside class="stats-card glass" aria-label="Available marks by topic">
           <h2 class="stats-card__title">Key totals</h2>
           <p class="stats-card__hint">Six busiest topics at a glance.</p>
           <div class="stats-card__grid">
@@ -309,7 +309,7 @@
             <div class="stats-card__item">
               <span class="stats-card__topic">{{ topic }}</span>
               <span class="stats-card__points"
-                >{{ topic_points[topic] }} pts</span
+                >{{ topic_points[topic] }} marks</span
               >
             </div>
             {% endfor %}
@@ -335,9 +335,26 @@
           </a>
           {% endfor %}
         </div>
-        <a class="bank-switcher__landing" href="{{ url_for('index') }}"
-          >Back to bank overview</a
-        >
+        <div class="bank-switcher__links">
+          <a class="bank-switcher__landing" href="{{ url_for('index') }}"
+            >Back to bank overview</a
+          >
+          <a
+            class="bank-switcher__landing contact-link contact-link--compact"
+            href="mailto:fergalmcgee@gmail.com"
+          >
+            <svg
+              class="contact-link__icon"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <rect x="3.5" y="5.5" width="17" height="13" rx="2"></rect>
+              <path d="m5 7 7 5.25L19 7"></path>
+            </svg>
+            <span>Contact me</span>
+          </a>
+        </div>
       </nav>
 
       <main class="workspace">
@@ -388,12 +405,12 @@
               >
                 <div id="manualTotals" class="manual-totals">
                   <details>
-                    <summary>Complete point breakdown</summary>
+                    <summary>Complete mark breakdown</summary>
                     <ul class="manual-totals__list">
                       {% for topic in topics %}
                       <li>
                         <span>{{ topic }}</span>
-                        <span>{{ topic_points[topic] }} pts</span>
+                        <span>{{ topic_points[topic] }} marks</span>
                       </li>
                       {% endfor %}
                     </ul>
@@ -438,6 +455,15 @@
                   ></div>
                 </div>
 
+                <details class="paper-settings">
+                  <summary>
+                    <span>
+                      <strong>Paper settings</strong>
+                      <small>Cover page and PDF options</small>
+                    </span>
+                    <span class="paper-settings__action">Customise</span>
+                  </summary>
+                  <div class="paper-settings__body">
                 <section class="title-page">
                   <h3>Title page</h3>
                   <label class="checkbox">
@@ -509,6 +535,8 @@
                     PDF layout currently uses the default rendering settings.
                   </p>
                 </section>
+                  </div>
+                </details>
 
                 {% for topic in topics %}
                 <input type="hidden" name="topics" value="{{ topic }}" />
@@ -529,7 +557,7 @@
                       />
                       <label for="topic_{{ topic }}"
                         >{{ topic }}
-                        <span>({{ topic_points[topic] }} pts)</span></label
+                        <span>({{ topic_points[topic] }} marks)</span></label
                       >
                     </div>
                     {% endfor %}
@@ -542,12 +570,52 @@
                   aria-live="polite"
                 >
                   <div class="points-bar__left">
-                    <strong id="selectedPoints">Selected: 0 pts</strong>
+                    <strong id="selectedPoints">Selected: 0 marks</strong>
                     <span id="selectedGroups" class="points-meta"
-                      >— 0 groups</span
+                      >— 0 exam questions</span
                     >
                   </div>
-                  <div class="points-bar__right"></div>
+                  <div class="points-bar__right">
+                    <div
+                      id="selectedDifficultySummary"
+                      class="difficulty-summary is-empty"
+                    >
+                      <div class="difficulty-summary__heading">
+                        <strong>Difficulty mix</strong>
+                        <span>By marks</span>
+                      </div>
+                      <div
+                        class="difficulty-track"
+                        data-difficulty-track
+                        role="img"
+                        aria-label="No questions selected"
+                      >
+                        <span
+                          class="difficulty-track__segment difficulty-track__segment--easy"
+                          data-difficulty-segment="easy"
+                        ></span>
+                        <span
+                          class="difficulty-track__segment difficulty-track__segment--medium"
+                          data-difficulty-segment="medium"
+                        ></span>
+                        <span
+                          class="difficulty-track__segment difficulty-track__segment--hard"
+                          data-difficulty-segment="hard"
+                        ></span>
+                      </div>
+                      <div class="difficulty-legend" aria-hidden="true">
+                        <span class="difficulty-legend__item difficulty-legend__item--easy"
+                          >Easy <strong data-difficulty-value="easy">0</strong></span
+                        >
+                        <span class="difficulty-legend__item difficulty-legend__item--medium"
+                          >Medium <strong data-difficulty-value="medium">0</strong></span
+                        >
+                        <span class="difficulty-legend__item difficulty-legend__item--hard"
+                          >Hard <strong data-difficulty-value="hard">0</strong></span
+                        >
+                      </div>
+                    </div>
+                  </div>
                 </div>
 
                 <div
@@ -626,7 +694,7 @@
                 <div class="section-heading">
                   <h3>Choose up to 5 topics</h3>
                   <p class="section-heading__hint">
-                    We’ll rotate through them and hit your target points.
+                    We’ll rotate through them and aim for your target marks.
                   </p>
                 </div>
 
@@ -652,13 +720,13 @@
                     />
                     <span class="topic-chip__label">{{ topic }}</span>
                     <span class="topic-chip__meta"
-                      >{{ topic_points[topic] }} pts</span
+                      >{{ topic_points[topic] }} marks</span
                     >
                   </label>
                   {% endfor %}
                 </div>
 
-                <label for="points" class="label">Target points</label>
+                <label for="points" class="label">Target marks</label>
                 <input
                   type="number"
                   id="points"
@@ -676,6 +744,15 @@
                   <span>Exclude unrelated questions</span>
                 </label>
 
+                <details class="paper-settings">
+                  <summary>
+                    <span>
+                      <strong>Paper settings</strong>
+                      <small>Cover page and PDF options</small>
+                    </span>
+                    <span class="paper-settings__action">Customise</span>
+                  </summary>
+                  <div class="paper-settings__body">
                 <section class="title-page">
                   <h3>Title page</h3>
                   <label class="checkbox">
@@ -747,6 +824,8 @@
                     PDF layout currently uses the default rendering settings.
                   </p>
                 </section>
+                  </div>
+                </details>
 
                 <div class="form-actions">
                   <input
@@ -771,8 +850,47 @@
                 Review the paper and the answer key side by side.
               </h2>
               <p class="module__meta" id="previewMeta">
-                {% if total_points %}Total: {{ total_points }} pts{% endif %}
+                {% if total_points %}Total: {{ total_points }} marks{% endif %}
               </p>
+            </div>
+          </div>
+          <div
+            id="previewDifficultySummary"
+            class="difficulty-summary difficulty-summary--preview is-empty"
+          >
+            <div class="difficulty-summary__heading">
+              <strong>Difficulty mix</strong>
+              <span>Estimated from question tags · by marks</span>
+            </div>
+            <div
+              class="difficulty-track"
+              data-difficulty-track
+              role="img"
+              aria-label="Difficulty mix unavailable"
+            >
+              <span
+                class="difficulty-track__segment difficulty-track__segment--easy"
+                data-difficulty-segment="easy"
+              ></span>
+              <span
+                class="difficulty-track__segment difficulty-track__segment--medium"
+                data-difficulty-segment="medium"
+              ></span>
+              <span
+                class="difficulty-track__segment difficulty-track__segment--hard"
+                data-difficulty-segment="hard"
+              ></span>
+            </div>
+            <div class="difficulty-legend" aria-hidden="true">
+              <span class="difficulty-legend__item difficulty-legend__item--easy"
+                >Easy <strong data-difficulty-value="easy">0</strong></span
+              >
+              <span class="difficulty-legend__item difficulty-legend__item--medium"
+                >Medium <strong data-difficulty-value="medium">0</strong></span
+              >
+              <span class="difficulty-legend__item difficulty-legend__item--hard"
+                >Hard <strong data-difficulty-value="hard">0</strong></span
+              >
             </div>
           </div>
           <div class="pdf-container" aria-live="polite">
@@ -1106,7 +1224,7 @@
           }
           lines.push(`Q${index + 1}: ${topic} — ${label}`);
           if (points) {
-            lines.push(`  Points: ${points}`);
+            lines.push(`  Marks: ${points}`);
           }
           lines.push(
             `  Questions: ${questionIds.length ? questionIds.join(", ") : "n/a"}`
@@ -1216,7 +1334,7 @@
             const metaLine = document.createElement("div");
             metaLine.className = "selection-item__meta";
             const detailBits = [
-              `${data.points || 0} pts`,
+              `${data.points || 0} marks`,
               data.questions,
               data.tags,
             ].filter((text) => text && text.trim());
@@ -1464,7 +1582,7 @@
         clearSelectionButton.addEventListener("click", () => {
           if (
             window.confirm(
-              "Unselect all topics and question groups for this paper?"
+              "Unselect all topics and exam questions for this paper?"
             )
           ) {
             clearManualSelection();
@@ -1619,6 +1737,13 @@
             questionCheckbox.dataset.groupLabel =
               group.group_id || `Question ${groupIndex + 1}`;
             questionCheckbox.dataset.orderIndex = String(groupIndex + 1);
+            const difficultyBreakdown = {
+              easy: Number(group.difficulty_breakdown?.easy || 0),
+              medium: Number(group.difficulty_breakdown?.medium || 0),
+              hard: Number(group.difficulty_breakdown?.hard || 0),
+            };
+            questionCheckbox.dataset.difficultyBreakdown =
+              JSON.stringify(difficultyBreakdown);
             const summaryIds =
               questionIds.length > 3
                 ? `${questionIds.slice(0, 3).join(", ")}...`
@@ -1626,12 +1751,27 @@
             questionCheckbox.dataset.questionSummary = summaryIds;
             questionCheckbox.dataset.tagSummary = (group.tags || []).join(", ");
 
+            const dominantDifficulty = ["easy", "medium", "hard"].includes(
+              group.dominant_difficulty
+            )
+              ? group.dominant_difficulty
+              : null;
+            const difficultyLabel = dominantDifficulty
+              ? `${dominantDifficulty.charAt(0).toUpperCase()}${dominantDifficulty.slice(1)} difficulty`
+              : "Difficulty unavailable";
+            const difficultyTitle = `By marks: Easy ${difficultyBreakdown.easy}, Medium ${difficultyBreakdown.medium}, Hard ${difficultyBreakdown.hard}`;
+
             const label = document.createElement("label");
             label.htmlFor = `${topic}_group_${groupIndex}`;
             label.innerHTML = `
               <div class="question-header">
-                <span class="question-title">Question ${groupIndex + 1}</span>
-                <span class="question-points">(${group.total_points} pts)</span>
+                <span class="question-title">Exam question ${groupIndex + 1}</span>
+                <span class="question-points">(${group.total_points} marks)</span>
+                ${
+                  dominantDifficulty
+                    ? `<span class="difficulty-badge difficulty-badge--${dominantDifficulty}" title="${difficultyTitle}">${difficultyLabel}</span>`
+                    : ""
+                }
                 ${
                   group.tags && group.tags.length
                     ? group.tags
@@ -1644,7 +1784,7 @@
                 ${(group.questions || [])
                   .map(
                     (q) =>
-                      `<span class=\"question-part\">${q.question_id} (${q.points} pts)</span>`
+                      `<span class=\"question-part\">${q.question_id} (${q.points} marks)</span>`
                   )
                   .join("")}
               </div>
@@ -1706,7 +1846,7 @@
             pop.innerHTML = `
               <div class="gallery-header">
                 <div class="gallery-title">Preview: ${
-                  group.group_id || `Group ${groupIndex + 1}`
+                  group.group_id || `Exam question ${groupIndex + 1}`
                 }</div>
                 <button type="button" class="gallery-close" aria-label="Close">✕</button>
               </div>
@@ -2036,10 +2176,17 @@
 
           if (previewMeta) {
             if (data.total_points) {
-              previewMeta.textContent = `Total: ${data.total_points} pts`;
+              previewMeta.textContent = `Total: ${data.total_points} marks`;
             } else {
               previewMeta.textContent = "";
             }
+          }
+
+          if (typeof window.renderDifficultySummary === "function") {
+            window.renderDifficultySummary(
+              document.getElementById("previewDifficultySummary"),
+              data.difficulty_breakdown || {}
+            );
           }
 
           previewSection.classList.remove("is-hidden");

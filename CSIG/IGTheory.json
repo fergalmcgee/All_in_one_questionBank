@@ -3779,6 +3779,171 @@
             ]
           }
         ]
+      },
+      {
+        "group_id": "DR_M26_12_1",
+        "tags": [
+          "February/March 2026",
+          "Paper 12",
+          "Data Representation",
+          "Question 1"
+        ],
+        "questions": [
+          {
+            "question_id": "CS_M26_12_1a",
+            "question_text": "Tick (✓) one box to show which statement about data storage is correct.",
+            "images": [
+              "images/questions26/CS_M26_12_1a.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_1aA.png"
+            ],
+            "points": 1,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Data Representation",
+              "Q1",
+              "Part A",
+              "Data storage units"
+            ]
+          },
+          {
+            "question_id": "CS_M26_12_1b",
+            "question_text": "An image file has a resolution of 1024 pixels high × 1024 pixels wide. The colour depth is two bytes. Calculate the file size of the image. Give the answer in MiB. Show your working.",
+            "images": [
+              "images/questions26/CS_M26_12_1b.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_1bA.png"
+            ],
+            "points": 2,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Data Representation",
+              "Q1",
+              "Part B",
+              "Image file size",
+              "Colour depth",
+              "Resolution"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "DR_M26_12_6",
+        "tags": [
+          "February/March 2026",
+          "Paper 12",
+          "Data Representation",
+          "Question 6"
+        ],
+        "questions": [
+          {
+            "question_id": "CS_M26_12_6a",
+            "question_text": "Convert the denary number 150 into an 8-bit binary number.",
+            "images": [
+              "images/questions26/CS_M26_12_6a.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_6aA.png"
+            ],
+            "points": 1,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Data Representation",
+              "Q6",
+              "Part A",
+              "Denary to binary"
+            ]
+          },
+          {
+            "question_id": "CS_M26_12_6b",
+            "question_text": "Convert the hexadecimal number F08 into a 12-bit binary number.",
+            "images": [
+              "images/questions26/CS_M26_12_6b.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_6bA.png"
+            ],
+            "points": 1,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Data Representation",
+              "Q6",
+              "Part B",
+              "Hexadecimal to binary"
+            ]
+          },
+          {
+            "question_id": "CS_M26_12_6c",
+            "question_text": "Give the 8-bit binary value after a logical binary shift left of two places is performed on the binary number 00110101.",
+            "images": [
+              "images/questions26/CS_M26_12_6c.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_6cA.png"
+            ],
+            "points": 1,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Data Representation",
+              "Q6",
+              "Part C",
+              "Logical shift"
+            ]
+          },
+          {
+            "question_id": "CS_M26_12_6d",
+            "question_text": "Convert the two’s complement binary integer 01110101 into denary.",
+            "images": [
+              "images/questions26/CS_M26_12_6d.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_6dA.png"
+            ],
+            "points": 1,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Data Representation",
+              "Q6",
+              "Part D",
+              "Two's complement",
+              "Binary to denary"
+            ]
+          },
+          {
+            "question_id": "CS_M26_12_6e",
+            "question_text": "Add the two binary integers 00011010 and 01101110 using binary addition and give your answer in binary. Show all your working.",
+            "images": [
+              "images/questions26/CS_M26_12_6e.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_6eA.png"
+            ],
+            "points": 3,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Data Representation",
+              "Q6",
+              "Part E",
+              "Binary addition"
+            ]
+          }
+        ]
       }
     ],
     "Data Transmission": [
@@ -5288,6 +5453,221 @@
             "paper": "Winter 2023",
             "component": 13,
             "difficulty": "medium"
+          }
+        ]
+      },
+      {
+        "group_id": "DT_M26_12_3",
+        "tags": [
+          "February/March 2026",
+          "Paper 12",
+          "Data Transmission",
+          "Question 3"
+        ],
+        "questions": [
+          {
+            "question_id": "CS_M26_12_3ci",
+            "question_text": "The drone has a digital camera that records a video while the drone is flying. The drone can be connected to a computer using a universal serial bus (USB) interface to transfer the recorded video. State what is meant by a USB interface.",
+            "images": [
+              "images/questions26/CS_M26_12_3ci.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_3ciA.png"
+            ],
+            "points": 1,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Data Transmission",
+              "Q3",
+              "Part C(i)",
+              "USB interface"
+            ]
+          },
+          {
+            "question_id": "CS_M26_12_3cii",
+            "question_text": "Explain how a USB interface is used to transmit data.",
+            "images": [
+              "images/questions26/CS_M26_12_3cii.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_3ciiA.png"
+            ],
+            "points": 2,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Data Transmission",
+              "Q3",
+              "Part C(ii)",
+              "USB interface",
+              "Serial transmission",
+              "Full-duplex"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "DT_M26_12_4",
+        "tags": [
+          "February/March 2026",
+          "Paper 12",
+          "Data Transmission",
+          "Question 4"
+        ],
+        "questions": [
+          {
+            "question_id": "CS_M26_12_4",
+            "question_text": "Draw and annotate a diagram or diagrams to show the contents and structure of a data packet and how a data packet is transmitted across a network.",
+            "images": [
+              "images/questions26/CS_M26_12_4.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_4A.png"
+            ],
+            "points": 4,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "hard",
+            "tags": [
+              "Data Transmission",
+              "Q4",
+              "Question 4",
+              "Data packets",
+              "Packet switching",
+              "Routers"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "DT_M26_12_7",
+        "tags": [
+          "February/March 2026",
+          "Paper 12",
+          "Data Transmission",
+          "Question 7"
+        ],
+        "questions": [
+          {
+            "question_id": "CS_M26_12_7a",
+            "question_text": "Data is transmitted between a computer and a printer using a wired connection. State whether the method of transmission should be serial or parallel. Justify your choice.",
+            "images": [
+              "images/questions26/CS_M26_12_7a.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_7aA.png"
+            ],
+            "points": 2,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Data Transmission",
+              "Q7",
+              "Part A",
+              "Serial transmission",
+              "Parallel transmission"
+            ]
+          },
+          {
+            "question_id": "CS_M26_12_7b",
+            "question_text": "State whether the method of transmission should be simplex, half-duplex or full-duplex. Justify your answer.",
+            "images": [
+              "images/questions26/CS_M26_12_7b.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_7bA.png"
+            ],
+            "points": 2,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Data Transmission",
+              "Q7",
+              "Part B",
+              "Simplex",
+              "Half-duplex",
+              "Full-duplex"
+            ]
+          },
+          {
+            "question_id": "CS_M26_12_7ci",
+            "question_text": "The transmitted data may contain an error. Give one way in which an error can occur during data transmission.",
+            "images": [
+              "images/questions26/CS_M26_12_7ci.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_7ciA.png"
+            ],
+            "points": 1,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Data Transmission",
+              "Q7",
+              "Part C(i)",
+              "Transmission errors"
+            ]
+          },
+          {
+            "question_id": "CS_M26_12_7cii",
+            "question_text": "The computer and printer agree to use automatic repeat query (ARQ). Explain how ARQ using negative acknowledgement is used to establish that data is received without error.",
+            "images": [
+              "images/questions26/CS_M26_12_7cii.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_7ciiA.png"
+            ],
+            "points": 3,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Data Transmission",
+              "Q7",
+              "Part C(ii)",
+              "ARQ",
+              "Negative acknowledgement",
+              "Error detection"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "DT_M26_12_9",
+        "tags": [
+          "February/March 2026",
+          "Paper 12",
+          "Data Transmission",
+          "Question 9"
+        ],
+        "questions": [
+          {
+            "question_id": "CS_M26_12_9a",
+            "question_text": "A program will take data from bar codes as input. A bar code includes a check digit. Explain how the check digit is used to check for errors in data entry.",
+            "images": [
+              "images/questions26/CS_M26_12_9a.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_9aA.png"
+            ],
+            "points": 3,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Data Transmission",
+              "Q9",
+              "Part A",
+              "Check digit",
+              "Error detection",
+              "Bar code"
+            ]
           }
         ]
       }
@@ -7784,6 +8164,122 @@
             "difficulty": "medium"
           }
         ]
+      },
+      {
+        "group_id": "HW_M26_12_5",
+        "tags": [
+          "February/March 2026",
+          "Paper 12",
+          "Hardware",
+          "Question 5"
+        ],
+        "questions": [
+          {
+            "question_id": "CS_M26_12_5a",
+            "question_text": "A student stores their schoolwork on secondary storage devices, on their home computer and on cloud storage. Give two characteristics of secondary storage.",
+            "images": [
+              "images/questions26/CS_M26_12_5a.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_5aA.png"
+            ],
+            "points": 2,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Hardware",
+              "Q5",
+              "Part A",
+              "Secondary storage"
+            ]
+          },
+          {
+            "question_id": "CS_M26_12_5b",
+            "question_text": "The home computer has a magnetic storage device, and the cloud storage uses solid-state (flash memory) storage. Complete the description of how magnetic hard disk drives and solid-state drives (SSD) read data. Use terms from the list; not all terms need to be used and each term may be used only once. Terms: control, electromagnetic field, flow, loss, NOR gates, opened, pits and lands, platters, ports, remove, sectors, XOR gates. A hard disk has several platters. Each platter is split into tracks and ________. To read data, the read/write head moves over the platters to the position where data starts. The ________ indicates if the data is a 1 or a 0. A solid-state drive uses NAND gates or ________. It is made of transistors that work as floating gates and ________ gates. The gates control the ________ of electrons to memory cells.",
+            "images": [
+              "images/questions26/CS_M26_12_5b.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_5bA.png"
+            ],
+            "points": 5,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "hard",
+            "tags": [
+              "Hardware",
+              "Q5",
+              "Part B",
+              "Magnetic storage",
+              "Solid-state storage",
+              "HDD",
+              "SSD"
+            ]
+          },
+          {
+            "question_id": "CS_M26_12_5ci",
+            "question_text": "State what is meant by cloud storage.",
+            "images": [
+              "images/questions26/CS_M26_12_5ci.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_5ciA.png"
+            ],
+            "points": 1,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Hardware",
+              "Q5",
+              "Part C(i)",
+              "Cloud storage"
+            ]
+          },
+          {
+            "question_id": "CS_M26_12_5cii",
+            "question_text": "Explain the advantages to the student of storing their data on cloud storage instead of storing the data locally on their home computer.",
+            "images": [
+              "images/questions26/CS_M26_12_5cii.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_5ciiA.png"
+            ],
+            "points": 2,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Hardware",
+              "Q5",
+              "Part C(ii)",
+              "Cloud storage",
+              "Local storage"
+            ]
+          },
+          {
+            "question_id": "CS_M26_12_5ciii",
+            "question_text": "Explain the advantages to the student of storing their data locally on their home computer instead of using cloud storage.",
+            "images": [
+              "images/questions26/CS_M26_12_5ciii.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_5ciiiA.png"
+            ],
+            "points": 2,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Hardware",
+              "Q5",
+              "Part C(iii)",
+              "Local storage",
+              "Cloud storage"
+            ]
+          }
+        ]
       }
     ],
     "Software": [
@@ -9182,6 +9678,134 @@
             "paper": "Winter 2023",
             "component": 11,
             "difficulty": "medium"
+          }
+        ]
+      },
+      {
+        "group_id": "SW_M26_12_8",
+        "tags": [
+          "February/March 2026",
+          "Paper 12",
+          "Software",
+          "Question 8"
+        ],
+        "questions": [
+          {
+            "question_id": "CS_M26_12_8a",
+            "question_text": "A computer has system software and application software. Explain how system software is different to application software.",
+            "images": [
+              "images/questions26/CS_M26_12_8a.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_8aA.png"
+            ],
+            "points": 2,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Software",
+              "Q8",
+              "Part A",
+              "System software",
+              "Application software"
+            ]
+          },
+          {
+            "question_id": "CS_M26_12_8b",
+            "question_text": "One type of system software is an operating system. One function of an operating system is to manage peripherals. Describe the operating system function of managing peripherals.",
+            "images": [
+              "images/questions26/CS_M26_12_8b.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_8bA.png"
+            ],
+            "points": 2,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Software",
+              "Q8",
+              "Part B",
+              "Operating system",
+              "Peripheral management",
+              "Device drivers"
+            ]
+          },
+          {
+            "question_id": "CS_M26_12_8d",
+            "question_text": "Define the terms firmware and operating system.",
+            "images": [
+              "images/questions26/CS_M26_12_8d.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_8dA.png"
+            ],
+            "points": 2,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Software",
+              "Q8",
+              "Part D",
+              "Firmware",
+              "Operating system"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "SW_M26_12_9",
+        "tags": [
+          "February/March 2026",
+          "Paper 12",
+          "Software",
+          "Question 9"
+        ],
+        "questions": [
+          {
+            "question_id": "CS_M26_12_9bi",
+            "question_text": "A programmer is using a high-level language to write a program. Describe what is meant by a high-level language.",
+            "images": [
+              "images/questions26/CS_M26_12_9bi.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_9biA.png"
+            ],
+            "points": 2,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Software",
+              "Q9",
+              "Part B(i)",
+              "High-level language"
+            ]
+          },
+          {
+            "question_id": "CS_M26_12_9bii",
+            "question_text": "The programmer uses a compiler during the development of the program. Describe the benefits of using a compiler when developing the program.",
+            "images": [
+              "images/questions26/CS_M26_12_9bii.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_9biiA.png"
+            ],
+            "points": 3,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Software",
+              "Q9",
+              "Part B(ii)",
+              "Compiler",
+              "Translator",
+              "Program development"
+            ]
           }
         ]
       }
@@ -10918,6 +11542,121 @@
             "difficulty": "medium"
           }
         ]
+      },
+      {
+        "group_id": "IU_M26_12_2",
+        "tags": [
+          "February/March 2026",
+          "Paper 12",
+          "The Internet",
+          "Question 2"
+        ],
+        "questions": [
+          {
+            "question_id": "CS_M26_12_2a",
+            "question_text": "A user accesses a website using a web browser. Two functions of a web browser are to provide an address bar and to store cookies. Give three other functions of a web browser.",
+            "images": [
+              "images/questions26/CS_M26_12_2a.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_2aA.png"
+            ],
+            "points": 3,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "The Internet",
+              "Q2",
+              "Part A",
+              "Web browser"
+            ]
+          },
+          {
+            "question_id": "CS_M26_12_2bi",
+            "question_text": "The user enters a uniform resource locator (URL) into the address bar of the web browser. The URL is converted into an internet protocol (IP) address. Describe the purpose of an IP address.",
+            "images": [
+              "images/questions26/CS_M26_12_2bi.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_2biA.png"
+            ],
+            "points": 1,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "The Internet",
+              "Q2",
+              "Part B(i)",
+              "IP address",
+              "URL"
+            ]
+          },
+          {
+            "question_id": "CS_M26_12_2bii",
+            "question_text": "Explain how a URL is converted to an IP address.",
+            "images": [
+              "images/questions26/CS_M26_12_2bii.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_2biiA.png"
+            ],
+            "points": 3,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "The Internet",
+              "Q2",
+              "Part B(ii)",
+              "DNS",
+              "URL",
+              "IP address"
+            ]
+          },
+          {
+            "question_id": "CS_M26_12_2ci",
+            "question_text": "The website stores cookies on the user’s computer. State what is meant by a cookie.",
+            "images": [
+              "images/questions26/CS_M26_12_2ci.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_2ciA.png"
+            ],
+            "points": 1,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "The Internet",
+              "Q2",
+              "Part C(i)",
+              "Cookies"
+            ]
+          },
+          {
+            "question_id": "CS_M26_12_2cii",
+            "question_text": "Give one example of how a website can use a session cookie and one example of how a website can use a persistent cookie. Each example must be different.",
+            "images": [
+              "images/questions26/CS_M26_12_2cii.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_2ciiA.png"
+            ],
+            "points": 2,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "The Internet",
+              "Q2",
+              "Part C(ii)",
+              "Session cookie",
+              "Persistent cookie"
+            ]
+          }
+        ]
       }
     ],
     "Cyber Security": [
@@ -11638,6 +12377,40 @@
             "difficulty": "medium"
           }
         ]
+      },
+      {
+        "group_id": "CS_M26_12_8",
+        "tags": [
+          "February/March 2026",
+          "Paper 12",
+          "Cyber Security",
+          "Question 8"
+        ],
+        "questions": [
+          {
+            "question_id": "CS_M26_12_8c",
+            "question_text": "Complete the table by giving two examples of software security solutions and explain how each protects a computer against threats.",
+            "images": [
+              "images/questions26/CS_M26_12_8c.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_8cA.png"
+            ],
+            "points": 6,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "hard",
+            "tags": [
+              "Cyber Security",
+              "Q8",
+              "Part C",
+              "Security software",
+              "Malware protection",
+              "Firewall",
+              "Access control"
+            ]
+          }
+        ]
       }
     ],
     "Robotics": [
@@ -11848,6 +12621,38 @@
             "paper": "Summer 2023",
             "component": 11,
             "difficulty": "easy"
+          }
+        ]
+      },
+      {
+        "group_id": "ROB_M26_12_3",
+        "tags": [
+          "February/March 2026",
+          "Paper 12",
+          "Robotics",
+          "Question 3"
+        ],
+        "questions": [
+          {
+            "question_id": "CS_M26_12_3a",
+            "question_text": "A drone is used to search for lost animals. The drone is a flying device that can be autonomous or operated using a remote control. The drone is a robot. Give two characteristics of the drone that identify it as a robot.",
+            "images": [
+              "images/questions26/CS_M26_12_3a.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_3aA.png"
+            ],
+            "points": 2,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Robotics",
+              "Q3",
+              "Part A",
+              "Robot characteristics",
+              "Drone"
+            ]
           }
         ]
       }
@@ -12952,6 +13757,81 @@
             "difficulty": "medium"
           }
         ]
+      },
+      {
+        "group_id": "AET_M26_12_3",
+        "tags": [
+          "February/March 2026",
+          "Paper 12",
+          "Automation",
+          "Question 3"
+        ],
+        "questions": [
+          {
+            "question_id": "CS_M26_12_3bi",
+            "question_text": "The drone has a built-in system to stop it from crashing into objects. The system uses sensors and a microprocessor. Identify one sensor that could be built into the drone to detect if it is near an object.",
+            "images": [
+              "images/questions26/CS_M26_12_3bi.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_3biA.png"
+            ],
+            "points": 1,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Automation",
+              "Q3",
+              "Part B(i)",
+              "Sensors",
+              "Drone"
+            ]
+          },
+          {
+            "question_id": "CS_M26_12_3bii",
+            "question_text": "State what is meant by a microprocessor.",
+            "images": [
+              "images/questions26/CS_M26_12_3bii.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_3biiA.png"
+            ],
+            "points": 1,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Automation",
+              "Q3",
+              "Part B(ii)",
+              "Microprocessor"
+            ]
+          },
+          {
+            "question_id": "CS_M26_12_3biii",
+            "question_text": "Explain how the sensor and microprocessor work together to stop the drone crashing into an object.",
+            "images": [
+              "images/questions26/CS_M26_12_3biii.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_12_3biiiA.png"
+            ],
+            "points": 4,
+            "paper": "February/March 2026",
+            "component": 12,
+            "difficulty": "hard",
+            "tags": [
+              "Automation",
+              "Q3",
+              "Part B(iii)",
+              "Sensors",
+              "Microprocessor",
+              "Actuator",
+              "Feedback loop"
+            ]
+          }
+        ]
       }
     ],
     "Lifecycle": [
@@ -13492,6 +14372,39 @@
             "paper": "Summer 2023",
             "component": 22,
             "difficulty": "easy"
+          }
+        ]
+      },
+      {
+        "group_id": "LC_M26_22_3",
+        "tags": [
+          "February/March 2026",
+          "Paper 22",
+          "Lifecycle",
+          "Question 3"
+        ],
+        "questions": [
+          {
+            "question_id": "CS_M26_22_3",
+            "question_text": "The program development life cycle is split into a number of stages. Describe what happens during the analysis and design stages of the program development life cycle.",
+            "images": [
+              "images/questions26/CS_M26_22_3.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_22_3A.png"
+            ],
+            "points": 6,
+            "paper": "February/March 2026",
+            "component": 22,
+            "difficulty": "hard",
+            "tags": [
+              "Lifecycle",
+              "Q3",
+              "Question 3",
+              "Program development life cycle",
+              "Analysis",
+              "Design"
+            ]
           }
         ]
       }
@@ -14738,6 +15651,135 @@
             "difficulty": "medium"
           }
         ]
+      },
+      {
+        "group_id": "VV_M26_22_1",
+        "tags": [
+          "February/March 2026",
+          "Paper 22",
+          "Valid & Verification",
+          "Question 1"
+        ],
+        "questions": [
+          {
+            "question_id": "CS_M26_22_1",
+            "question_text": "Tick (✓) one box to identify the reason for applying a verification check to input data.",
+            "images": [
+              "images/questions26/CS_M26_22_1.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_22_1A.png"
+            ],
+            "points": 1,
+            "paper": "February/March 2026",
+            "component": 22,
+            "difficulty": "easy",
+            "tags": [
+              "Valid & Verification",
+              "Q1",
+              "Question 1",
+              "Verification",
+              "Data input"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "VV_M26_22_2",
+        "tags": [
+          "February/March 2026",
+          "Paper 22",
+          "Valid & Verification",
+          "Question 2"
+        ],
+        "questions": [
+          {
+            "question_id": "CS_M26_22_2ai",
+            "question_text": "Identify the type of validation check used to make sure that data input follows a set pattern, such as two letters followed by three numbers.",
+            "images": [
+              "images/questions26/CS_M26_22_2ai.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_22_2aiA.png"
+            ],
+            "points": 1,
+            "paper": "February/March 2026",
+            "component": 22,
+            "difficulty": "easy",
+            "tags": [
+              "Valid & Verification",
+              "Q2",
+              "Part A(i)",
+              "Validation",
+              "Format check"
+            ]
+          },
+          {
+            "question_id": "CS_M26_22_2aii",
+            "question_text": "Identify the type of validation check used to make sure that only whole numbers can be input. Each check in part (a) must be different.",
+            "images": [
+              "images/questions26/CS_M26_22_2aii.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_22_2aiiA.png"
+            ],
+            "points": 1,
+            "paper": "February/March 2026",
+            "component": 22,
+            "difficulty": "easy",
+            "tags": [
+              "Valid & Verification",
+              "Q2",
+              "Part A(ii)",
+              "Validation",
+              "Type check"
+            ]
+          },
+          {
+            "question_id": "CS_M26_22_2b",
+            "question_text": "Explain the reasons why validation checks are necessary when data is input.",
+            "images": [
+              "images/questions26/CS_M26_22_2b.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_22_2bA.png"
+            ],
+            "points": 3,
+            "paper": "February/March 2026",
+            "component": 22,
+            "difficulty": "medium",
+            "tags": [
+              "Valid & Verification",
+              "Q2",
+              "Part B",
+              "Validation",
+              "Data input"
+            ]
+          },
+          {
+            "question_id": "CS_M26_22_2c",
+            "question_text": "Write the pseudocode for an algorithm to perform a validation check on each number as it is input. Input 20 numbers, one at a time. If a number is negative, store it in the current element of array NegNumbers[]. If a number is not negative, ask for it to be input again until a negative number is input. When all 20 negative numbers have been stored, output a message to state the check has been completed. Use appropriate input prompts and output messages to make the requirements clear to the user. Do not declare any arrays or variables for this algorithm.",
+            "images": [
+              "images/questions26/CS_M26_22_2c.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_22_2cA.png"
+            ],
+            "points": 6,
+            "paper": "February/March 2026",
+            "component": 22,
+            "difficulty": "hard",
+            "tags": [
+              "Valid & Verification",
+              "Q2",
+              "Part C",
+              "Validation",
+              "Pseudocode",
+              "Arrays",
+              "Condition-controlled loop"
+            ]
+          }
+        ]
       }
     ],
     "Trace Tables": [
@@ -15622,6 +16664,86 @@
             "paper": "Summer 2023",
             "component": 23,
             "difficulty": "easy"
+          }
+        ]
+      },
+      {
+        "group_id": "TT_M26_22_6",
+        "tags": [
+          "February/March 2026",
+          "Paper 22",
+          "Trace Tables",
+          "Question 6"
+        ],
+        "questions": [
+          {
+            "question_id": "CS_M26_22_6a",
+            "question_text": "Complete the trace table for the algorithm shown in the flowchart, using the sentence \"Computing is fun\". The start position of the sentence is index 1.",
+            "images": [
+              "images/questions26/CS_M26_22_6a.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_22_6aA.png"
+            ],
+            "points": 5,
+            "paper": "February/March 2026",
+            "component": 22,
+            "difficulty": "hard",
+            "tags": [
+              "Trace Tables",
+              "Q6",
+              "Part A",
+              "Flowchart",
+              "Trace table",
+              "String functions",
+              "SUBSTRING",
+              "LENGTH"
+            ]
+          },
+          {
+            "question_id": "CS_M26_22_6b",
+            "question_text": "Explain the purpose of the algorithm shown by the flowchart.",
+            "images": [
+              "images/questions26/CS_M26_22_6b.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_22_6bA.png"
+            ],
+            "points": 3,
+            "paper": "February/March 2026",
+            "component": 22,
+            "difficulty": "medium",
+            "tags": [
+              "Trace Tables",
+              "Q6",
+              "Part B",
+              "Flowchart",
+              "Algorithm purpose",
+              "String processing"
+            ]
+          },
+          {
+            "question_id": "CS_M26_22_6c",
+            "question_text": "As currently written, the algorithm may be difficult to understand if it was used as a program. Identify three improvements that could be made to the algorithm to make it more user friendly.",
+            "images": [
+              "images/questions26/CS_M26_22_6c.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_22_6cA.png"
+            ],
+            "points": 3,
+            "paper": "February/March 2026",
+            "component": 22,
+            "difficulty": "medium",
+            "tags": [
+              "Trace Tables",
+              "Q6",
+              "Part C",
+              "User-friendly programs",
+              "Input prompts",
+              "Output messages",
+              "Iteration"
+            ]
           }
         ]
       }
@@ -17360,6 +18482,84 @@
             "difficulty": "medium"
           }
         ]
+      },
+      {
+        "group_id": "AE_M26_22_5",
+        "tags": [
+          "February/March 2026",
+          "Paper 22",
+          "Algorithms & Errors",
+          "Question 5"
+        ],
+        "questions": [
+          {
+            "question_id": "CS_M26_22_5a",
+            "question_text": "This pseudocode algorithm is intended to sort 200 names in ascending order using a bubble sort. The last names and first names are stored in separate columns of a two-dimensional (2D) array. The last names are stored in column 1 of the array.\n\n01 // The array Names[] has already been declared as\n02 // ARRAY[1:200, 1:2] OF STRING and it is already populated\n03 DECLARE Row : STRING\n04 DECLARE Temp1 : STRING\n05 DECLARE Temp2 : STRING\n06 DECLARE Swap : BOOLEAN\n07 Swap ← FALSE\n08 WHILE NOT Swap DO\n09     Swap ← FALSE\n10     FOR Row ← 2 TO 199\n11         IF Names[Row, 1] > Names[Row + 1, 1]\n12           THEN\n13             Temp1 ← Names[Row, 1]\n14             Temp2 ← Names[Row, 2]\n15             Names[Row, 1] ← Names[Row + 1, 1]\n16             Names[Row, 1] ← Names[Row + 1, 2]\n17             Names[Row + 1, 1] ← Temp1\n18             Names[Row + 1, 2] ← Temp2\n19             Swap ← FALSE\n20         ENDIF\n21     NEXT Column\n22 ENDWHILE\n\nIdentify the line numbers of five errors in the pseudocode and suggest a correction for each error.",
+            "images": [
+              "images/questions26/CS_M26_22_5a.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_22_5aA.png"
+            ],
+            "points": 5,
+            "paper": "February/March 2026",
+            "component": 22,
+            "difficulty": "hard",
+            "tags": [
+              "Algorithms & Errors",
+              "Q5",
+              "Part A",
+              "Bubble sort",
+              "2D arrays",
+              "Debugging",
+              "Pseudocode errors"
+            ]
+          },
+          {
+            "question_id": "CS_M26_22_5b",
+            "question_text": "Write the pseudocode for an algorithm, using nested iteration, to output the contents of Names[].",
+            "images": [
+              "images/questions26/CS_M26_22_5b.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_22_5bA.png"
+            ],
+            "points": 4,
+            "paper": "February/March 2026",
+            "component": 22,
+            "difficulty": "medium",
+            "tags": [
+              "Algorithms & Errors",
+              "Q5",
+              "Part B",
+              "2D arrays",
+              "Nested iteration",
+              "Pseudocode"
+            ]
+          },
+          {
+            "question_id": "CS_M26_22_5c",
+            "question_text": "Describe a possible problem with the algorithm that could mean the names are not sorted accurately.",
+            "images": [
+              "images/questions26/CS_M26_22_5c.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_22_5cA.png"
+            ],
+            "points": 2,
+            "paper": "February/March 2026",
+            "component": 22,
+            "difficulty": "medium",
+            "tags": [
+              "Algorithms & Errors",
+              "Q5",
+              "Part C",
+              "Bubble sort",
+              "Sorting",
+              "Algorithm limitations"
+            ]
+          }
+        ]
       }
     ],
     "Programming Concepts": [
@@ -18534,6 +19734,37 @@
             "paper": "Summer 2023",
             "component": 23,
             "difficulty": "medium"
+          }
+        ]
+      },
+      {
+        "group_id": "PC_M26_22_4",
+        "tags": [
+          "February/March 2026",
+          "Paper 22",
+          "Programming Concepts",
+          "Question 4"
+        ],
+        "questions": [
+          {
+            "question_id": "CS_M26_22_4",
+            "question_text": "Tick (✓) one box to identify which statement does not help to create a maintainable program.",
+            "images": [
+              "images/questions26/CS_M26_22_4.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_22_4A.png"
+            ],
+            "points": 1,
+            "paper": "February/March 2026",
+            "component": 22,
+            "difficulty": "easy",
+            "tags": [
+              "Programming Concepts",
+              "Q4",
+              "Question 4",
+              "Maintainable programs"
+            ]
           }
         ]
       }
@@ -20507,6 +21738,107 @@
             "difficulty": "medium"
           }
         ]
+      },
+      {
+        "group_id": "DB_M26_22_8",
+        "tags": [
+          "February/March 2026",
+          "Paper 22",
+          "Databases",
+          "Question 8"
+        ],
+        "questions": [
+          {
+            "question_id": "CS_M26_22_8a",
+            "question_text": "A database table named NATIONAL_TREES stores details of the national trees of some countries from around the world. State the number of fields and records in the database table.",
+            "images": [
+              "images/questions26/CS_M26_22_8a.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_22_8aA.png"
+            ],
+            "points": 2,
+            "paper": "February/March 2026",
+            "component": 22,
+            "difficulty": "easy",
+            "tags": [
+              "Databases",
+              "Q8",
+              "Part A",
+              "Database table",
+              "Fields",
+              "Records"
+            ]
+          },
+          {
+            "question_id": "CS_M26_22_8b",
+            "question_text": "The data in both the IDCode and Country fields are unique in the database table. State one reason why IDCode would make a better primary key than Country.",
+            "images": [
+              "images/questions26/CS_M26_22_8b.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_22_8bA.png"
+            ],
+            "points": 1,
+            "paper": "February/March 2026",
+            "component": 22,
+            "difficulty": "easy",
+            "tags": [
+              "Databases",
+              "Q8",
+              "Part B",
+              "Primary key",
+              "IDCode"
+            ]
+          },
+          {
+            "question_id": "CS_M26_22_8c",
+            "question_text": "Give the output that would be produced by the SQL statement:\nSELECT IDCode, Country, CommonName\nFROM NATIONAL_TREES\nWHERE Continent = \"Europe\";",
+            "images": [
+              "images/questions26/CS_M26_22_8c.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_22_8cA.png"
+            ],
+            "points": 3,
+            "paper": "February/March 2026",
+            "component": 22,
+            "difficulty": "medium",
+            "tags": [
+              "Databases",
+              "Q8",
+              "Part C",
+              "SQL",
+              "SELECT",
+              "FROM",
+              "WHERE"
+            ]
+          },
+          {
+            "question_id": "CS_M26_22_8d",
+            "question_text": "Complete the SQL statement to list only the country, common name and scientific name of the national trees listed for North America, in alphabetical order of their common names.",
+            "images": [
+              "images/questions26/CS_M26_22_8d.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_22_8dA.png"
+            ],
+            "points": 5,
+            "paper": "February/March 2026",
+            "component": 22,
+            "difficulty": "hard",
+            "tags": [
+              "Databases",
+              "Q8",
+              "Part D",
+              "SQL",
+              "SELECT",
+              "FROM",
+              "WHERE",
+              "ORDER BY"
+            ]
+          }
+        ]
       }
     ],
     "Boolean Logic": [
@@ -21481,6 +22813,65 @@
             "difficulty": "easy"
           }
         ]
+      },
+      {
+        "group_id": "BL_M26_22_7",
+        "tags": [
+          "February/March 2026",
+          "Paper 22",
+          "Boolean Logic",
+          "Question 7"
+        ],
+        "questions": [
+          {
+            "question_id": "CS_M26_22_7a",
+            "question_text": "Consider the logic expression X = (A NAND NOT B) XOR (A NOR C). Draw a logic circuit for this expression. Each logic gate must have a maximum of two inputs. Do not simplify the logic expression.",
+            "images": [
+              "images/questions26/CS_M26_22_7a.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_22_7aA.png"
+            ],
+            "points": 4,
+            "paper": "February/March 2026",
+            "component": 22,
+            "difficulty": "hard",
+            "tags": [
+              "Boolean Logic",
+              "Q7",
+              "Part A",
+              "Logic circuit",
+              "NAND",
+              "NOT",
+              "NOR",
+              "XOR"
+            ]
+          },
+          {
+            "question_id": "CS_M26_22_7b",
+            "question_text": "Complete the truth table for the logic expression X = (A NAND NOT B) XOR (A NOR C).",
+            "images": [
+              "images/questions26/CS_M26_22_7b.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_22_7bA.png"
+            ],
+            "points": 4,
+            "paper": "February/March 2026",
+            "component": 22,
+            "difficulty": "hard",
+            "tags": [
+              "Boolean Logic",
+              "Q7",
+              "Part B",
+              "Truth table",
+              "NAND",
+              "NOT",
+              "NOR",
+              "XOR"
+            ]
+          }
+        ]
       }
     ],
     "Big Programming Question": [
@@ -22109,6 +23500,47 @@
             "paper": "Winter 2023",
             "component": 21,
             "difficulty": "hard"
+          }
+        ]
+      },
+      {
+        "group_id": "BPQ_M26_22_9",
+        "tags": [
+          "February/March 2026",
+          "Paper 22",
+          "Big Programming Question",
+          "Question 9"
+        ],
+        "questions": [
+          {
+            "question_id": "CS_M26_22_9",
+            "question_text": "A program is required to enable voting in class surveys, for example to find the most popular smartphone.\n\nThe one-dimensional (1D) array Options[] is used to store between 2 and 12 options on which users can vote.\nThe one-dimensional (1D) array Votes[] is used to store the votes of between 2 and 1000 users.\nThe one-dimensional (1D) array VoteCount[] is used to store the number of votes for each of the options. The array index represents the option number.\n\nWrite a program for the following requirements:\n• Initialise all the arrays before they are used.\n• Input and validate the number of options and the number of voters.\n• Input each of the required options and store them in the array Options[].\n• Display the list of options for each voter and allow each voter to input their preferred option. Validate this input and store it in the array Votes[].\n• Once all the votes have been input, count the number of voters who chose each option and find the most and least popular options.\n• Output the most and least popular options as well as the number of voters who selected each of these options.\n\nThe program does not need to identify if two or more options are the equal most or least popular.\nYou must use pseudocode or program code, and add comments to explain how your code works.\nDo not declare arrays, variables or constants for this algorithm; assume this has been done. Initialisation must be carried out as appropriate.\nAll inputs and outputs must contain suitable messages.",
+            "images": [
+              "images/questions26/CS_M26_22_9.png",
+              "images/questions26/CS_M26_22_9ii.png",
+              "images/questions26/CS_M26_22_9iii.png"
+            ],
+            "answer_images": [
+              "images/answers26/CS_M26_22_9A.png",
+              "images/answers26/CS_M26_22_9A_ii.png",
+              "images/answers26/CS_M26_22_9A_iii.png"
+            ],
+            "points": 15,
+            "paper": "February/March 2026",
+            "component": 22,
+            "difficulty": "hard",
+            "tags": [
+              "Big Programming Question",
+              "Q9",
+              "Question 9",
+              "Programming",
+              "1D arrays",
+              "Validation",
+              "Counting",
+              "Maximum",
+              "Minimum",
+              "Comments"
+            ]
           }
         ]
       }

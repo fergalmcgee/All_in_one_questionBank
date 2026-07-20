@@ -1,0 +1,21 @@
+Question Bank Importer v1.3 — Duplicate cleanup
+Master: /Users/fergal.mcgee/Documents/Projects/QuestionBankTest/ECIG/IGCSEEconomics.json
+Backup: /Users/fergal.mcgee/Documents/Projects/QuestionBankTest/ECIG/backups/IGCSEEconomics_20260718_171835_before_duplicate_cleanup.json
+Questions removed: 15
+Empty groups removed: 15
+
+REMOVED EC_W21_12_28 | 6.4 Current account of the balance of payments | EC_W21_12_28 | The diagram shows China’s trade with Brazil for two years. What happened to China’s trade balance with Brazil between year 1 and year 2?
+REMOVED EC_W21_13_28 | 6.4 Current account of the balance of payments | EC_W21_13_28 | The diagram shows China’s trade with Brazil for two years. What happened to China’s trade balance with Brazil between year 1 and year 2?
+REMOVED EC_W21_12_30 | 6.3 Foreign exchange rates | EC_W21_12_30 | What is an immediate effect for a country of a fall in its foreign exchange rate?
+REMOVED EC_W21_13_30 | 6.3 Foreign exchange rates | EC_W21_13_30 | What is an immediate effect for a country of a fall in its foreign exchange rate?
+REMOVED EC_W21_12_26 | 5.1 Living standards | EC_W21_12_26 | The table shows statistics for four countries. Which country has the lowest standard of living?
+REMOVED EC_W21_13_26 | 5.1 Living standards | EC_W21_13_26 | The table shows statistics for four countries. Which country has the lowest standard of living?
+REMOVED EC_W21_12_23 | 4.6 Employment and unemployment | EC_W21_12_23 | Which combination of policy measures is most likely to increase the level of employment?
+REMOVED EC_W21_13_23 | 4.6 Employment and unemployment | EC_W21_13_23 | Which combination of policy measures is most likely to increase the level of employment?
+REMOVED EC_W21_12_19 | 4.2 Fiscal policy | EC_W21_12_19 | The table shows a government’s receipts from taxation. What is the total amount of revenue raised by indirect taxes?
+REMOVED EC_W21_13_19 | 4.2 Fiscal policy | EC_W21_13_19 | The table shows a government’s receipts from taxation. What is the total amount of revenue raised by indirect taxes?
+REMOVED EC_W21_12_22 | 4.1 Government macroeconomic intervention | EC_W21_12_22 | Question 22 was removed from the question paper due to an issue.
+REMOVED EC_W21_13_22 | 4.1 Government macroeconomic intervention | EC_W21_13_22 | Question 22 was removed from the question paper due to an issue.
+REMOVED EC_W21_13_03 | 1.2 Factors of production | EC_W21_13_03 | Helium is a gas that is limited in supply because it takes thousands of years to form. The US government holds 35% of the world’s supply of helium and has been selling its stocks. 
+REMOVED EC_W21_12_01 | 1.1 The nature of the basic economic problem | EC_W21_12_01 | To help reduce the price of oil, new supplies are needed. However, objectors oppose exploration of new sites because of the environmental damage it may cause. Why is this statement
+REMOVED EC_W21_13_01 | 1.1 The nature of the basic economic problem | EC_W21_13_01 | To help reduce the price of oil, new supplies are needed. However, objectors oppose exploration of new sites because of the environmental damage it may cause. Why is this statement

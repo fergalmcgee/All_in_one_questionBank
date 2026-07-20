@@ -32,6 +32,12 @@ QUESTION_BANKS: Dict[str, Dict[str, Any]] = {
         "search_placeholder": "Search AS Economics MCQs — e.g. opportunity cost, demand, inflation",
         "search_examples": ["opportunity cost", "demand", "inflation", "market failure"],
     },
+    "ECIG": {
+        "label": "Economics IGCSE",
+        "json": "IGCSEEconomics.json",
+        "search_placeholder": "Search IGCSE Economics — e.g. opportunity cost, demand, inflation",
+        "search_examples": ["opportunity cost", "demand", "inflation", "market failure"],
+    },
     "PHAS": {
         "label": "Physics AS",
         "json": "ASPhysicsQB.json",

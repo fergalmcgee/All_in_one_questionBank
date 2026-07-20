@@ -1,0 +1,51 @@
+Question Bank Importer v1.1
+Created: 2026-07-17T19:34:29
+Master: /Users/fergal.mcgee/Documents/Projects/QuestionBankTest/ECIG/IGCSEEconomics.json
+Backup: /Users/fergal.mcgee/Documents/Projects/QuestionBankTest/ECIG/backups/IGCSEEconomics_20260717_193429.json
+Master SHA-256 before: fefe0662dce37c4c28bd025136615ab7afaffa9e7571abb8cec7376812a9b643
+Master SHA-256 after:  76464b5ebf9ee6a0f6eb43f3e7652a9dcbc5190486623a92187a0b018d95ff62
+
+SUMMARY
+  Groups before:            0
+  Questions before:         0
+  Groups added:             30
+  Questions added:          30
+  Identical groups skipped: 0
+  Blocked groups:           0
+  Errors:                   0
+  Warnings:                 0
+
+ACTIONS
+  [ADD] EC_W21_13_01 | 1.1 The nature of the basic economic problem -> 1.1 The nature of the basic economic problem | 1 question(s) | exact
+  [ADD] EC_W21_13_02 | 1.4 Production possibility curve (PPC) diagrams -> 1.4 Production possibility curve (PPC) diagrams | 1 question(s) | exact
+  [ADD] EC_W21_13_03 | 1.2 Factors of production -> 1.2 Factors of production | 1 question(s) | exact
+  [ADD] EC_W21_13_04 | 2.9 Market failure -> 2.9 Market failure | 1 question(s) | exact
+  [ADD] EC_W21_13_05 | 2.10 Mixed economic system -> 2.10 Mixed economic system | 1 question(s) | exact
+  [ADD] EC_W21_13_06 | 3.4 Firms -> 3.4 Firms | 1 question(s) | exact
+  [ADD] EC_W21_13_14 | 3.4 Firms -> 3.4 Firms | 1 question(s) | exact
+  [ADD] EC_W21_13_15 | 3.4 Firms -> 3.4 Firms | 1 question(s) | exact
+  [ADD] EC_W21_13_07 | 2.3 Supply -> 2.3 Supply | 1 question(s) | exact
+  [ADD] EC_W21_13_08 | 2.6 Price elasticity of demand (PED) -> 2.6 Price elasticity of demand (PED) | 1 question(s) | exact
+  [ADD] EC_W21_13_09 | 3.5 Firms and production -> 3.5 Firms and production | 1 question(s) | exact
+  [ADD] EC_W21_13_10 | 3.5 Firms and production -> 3.5 Firms and production | 1 question(s) | exact
+  [ADD] EC_W21_13_11 | 3.3 Workers -> 3.3 Workers | 1 question(s) | exact
+  [ADD] EC_W21_13_12 | 3.6 Firms’ costs, revenue and objectives -> 3.6 Firms’ costs, revenue and objectives | 1 question(s) | exact
+  [ADD] EC_W21_13_13 | 3.6 Firms’ costs, revenue and objectives -> 3.6 Firms’ costs, revenue and objectives | 1 question(s) | exact
+  [ADD] EC_W21_13_16 | 4.5 Economic growth -> 4.5 Economic growth | 1 question(s) | exact
+  [ADD] EC_W21_13_18 | 4.5 Economic growth -> 4.5 Economic growth | 1 question(s) | exact
+  [ADD] EC_W21_13_17 | 4.1 Government macroeconomic intervention -> 4.1 Government macroeconomic intervention | 1 question(s) | exact
+  [ADD] EC_W21_13_22 | 4.1 Government macroeconomic intervention -> 4.1 Government macroeconomic intervention | 1 question(s) | exact
+  [ADD] EC_W21_13_19 | 4.2 Fiscal policy -> 4.2 Fiscal policy | 1 question(s) | exact
+  [ADD] EC_W21_13_20 | 4.4 Supply-side policy -> 4.4 Supply-side policy | 1 question(s) | exact
+  [ADD] EC_W21_13_21 | 4.7 Inflation -> 4.7 Inflation | 1 question(s) | exact
+  [ADD] EC_W21_13_23 | 4.6 Employment and unemployment -> 4.6 Employment and unemployment | 1 question(s) | exact
+  [ADD] EC_W21_13_24 | 5.2 Poverty -> 5.2 Poverty | 1 question(s) | exact
+  [ADD] EC_W21_13_25 | 5.3 Population -> 5.3 Population | 1 question(s) | exact
+  [ADD] EC_W21_13_26 | 5.1 Living standards -> 5.1 Living standards | 1 question(s) | exact
+  [ADD] EC_W21_13_27 | 6.1 Specialisation and free trade -> 6.1 Specialisation and free trade | 1 question(s) | exact
+  [ADD] EC_W21_13_28 | 6.4 Current account of the balance of payments -> 6.4 Current account of the balance of payments | 1 question(s) | exact
+  [ADD] EC_W21_13_29 | 6.2 Globalisation and trade restrictions -> 6.2 Globalisation and trade restrictions | 1 question(s) | exact
+  [ADD] EC_W21_13_30 | 6.3 Foreign exchange rates -> 6.3 Foreign exchange rates | 1 question(s) | exact
+
+ISSUES
+  None

@@ -42,7 +42,7 @@ function submitNote() {
     });
 }
 
-// --- Running points total ---
+// --- Running marks total ---
 function computeSelectedPoints() {
   let pts = 0,
     count = 0;
@@ -54,13 +54,82 @@ function computeSelectedPoints() {
   return { pts, count };
 }
 
+const DIFFICULTY_LEVELS = ["easy", "medium", "hard"];
+
+function normalizeDifficultyBreakdown(value) {
+  const normalized = { easy: 0, medium: 0, hard: 0 };
+  DIFFICULTY_LEVELS.forEach((level) => {
+    const marks = Number(value?.[level] || 0);
+    normalized[level] = Number.isFinite(marks) && marks > 0 ? marks : 0;
+  });
+  return normalized;
+}
+
+function computeSelectedDifficulty() {
+  const total = { easy: 0, medium: 0, hard: 0 };
+  document.querySelectorAll(".question-checkbox:checked").forEach((checkbox) => {
+    let breakdown = {};
+    try {
+      breakdown = JSON.parse(checkbox.dataset.difficultyBreakdown || "{}");
+    } catch (error) {
+      breakdown = {};
+    }
+    const normalized = normalizeDifficultyBreakdown(breakdown);
+    DIFFICULTY_LEVELS.forEach((level) => {
+      total[level] += normalized[level];
+    });
+  });
+  return total;
+}
+
+function renderDifficultySummary(summary, value) {
+  if (!summary) return;
+
+  const breakdown = normalizeDifficultyBreakdown(value);
+  const totalMarks = DIFFICULTY_LEVELS.reduce(
+    (total, level) => total + breakdown[level],
+    0
+  );
+  summary.classList.toggle("is-empty", totalMarks === 0);
+
+  DIFFICULTY_LEVELS.forEach((level) => {
+    const segment = summary.querySelector(
+      `[data-difficulty-segment="${level}"]`
+    );
+    const valueEl = summary.querySelector(`[data-difficulty-value="${level}"]`);
+    if (segment) {
+      const percentage = totalMarks ? (breakdown[level] / totalMarks) * 100 : 0;
+      segment.style.width = `${percentage}%`;
+    }
+    if (valueEl) {
+      valueEl.textContent = String(breakdown[level]);
+    }
+  });
+
+  const track = summary.querySelector("[data-difficulty-track]");
+  if (track) {
+    track.setAttribute(
+      "aria-label",
+      totalMarks
+        ? `Difficulty mix by marks: Easy ${breakdown.easy}, Medium ${breakdown.medium}, Hard ${breakdown.hard}`
+        : "No questions selected"
+    );
+  }
+}
+
+window.renderDifficultySummary = renderDifficultySummary;
+
 function updateSelectedPoints() {
   const { pts, count } = computeSelectedPoints();
   const ptsEl = document.getElementById("selectedPoints");
   const cntEl = document.getElementById("selectedGroups");
-  if (ptsEl) ptsEl.textContent = `Selected: ${pts} pts`;
+  if (ptsEl) ptsEl.textContent = `Selected: ${pts} marks`;
   if (cntEl)
-    cntEl.textContent = `— ${count} ${count === 1 ? "group" : "groups"}`;
+    cntEl.textContent = `— ${count} exam question${count === 1 ? "" : "s"}`;
+  renderDifficultySummary(
+    document.getElementById("selectedDifficultySummary"),
+    computeSelectedDifficulty()
+  );
   if (typeof window.updateManualGenerate === "function") {
     window.updateManualGenerate();
   }
@@ -130,7 +199,7 @@ document.addEventListener("change", (e) => {
 
     if (!paths || !paths.length) {
       const empty = document.createElement("div");
-      empty.textContent = emptyMessage || "No images found for this group.";
+      empty.textContent = emptyMessage || "No images found for this exam question.";
       empty.style.padding = ".6rem";
       empty.style.color = "#666";
       container.appendChild(empty);
@@ -274,8 +343,8 @@ document.addEventListener("change", (e) => {
       const prefix = tab === "answers" ? "Answer image" : "Question image";
       const emptyMessage =
         tab === "answers"
-          ? "No answer images for this group."
-          : "No images found for this group.";
+          ? "No answer images for this exam question."
+          : "No images found for this exam question.";
       buildGrid(grid, paths, prefix, emptyMessage);
     }
 

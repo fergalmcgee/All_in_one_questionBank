@@ -17,7 +17,7 @@ def select_questions_from_form(
     try:
         target_points = int(form.get("points", 0))
     except (TypeError, ValueError) as exc:
-        raise ValueError("Please enter a valid number of points.") from exc
+        raise ValueError("Please enter a valid number of marks.") from exc
 
     is_custom = form.get("custom_selection") == "true"
 
@@ -38,7 +38,7 @@ def select_questions_from_form(
 
             groups = questions_data[topic]
             if group_index < 0 or group_index >= len(groups):
-                raise ValueError("A selected question group could not be found.")
+                raise ValueError("A selected exam question could not be found.")
 
             group = groups[group_index]
             for question in group["questions"]:

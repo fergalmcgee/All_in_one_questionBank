@@ -1,0 +1,5857 @@
+{
+  "subject": "Economics",
+  "topics": {
+    "1.1 The nature of the basic economic problem": [
+      {
+        "group_id": "EC_W21_11_01",
+        "tags": [
+          "Multiple Choice",
+          "1. The basic economic problem",
+          "Scarcity and finite resources",
+          "November 2021",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_01",
+            "question_text": "To help reduce the price of oil, new supplies are needed. However, objectors oppose exploration of new sites because of the environmental damage it may cause. Why is this statement an example of the basic economic problem?",
+            "images": [
+              "images/questions21/EC_W21_11_01.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_01A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "1. The basic economic problem",
+              "1.1 The nature of the basic economic problem",
+              "Scarcity and finite resources",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      }
+    ],
+    "1.2 Factors of production": [
+      {
+        "group_id": "EC_W21_12_03",
+        "tags": [
+          "Multiple Choice",
+          "1. The basic economic problem",
+          "Natural resources and the public sector",
+          "November 2021",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_12_03",
+            "question_text": "Helium is a gas that is limited in supply because it takes thousands of years to form. The US government holds 35% of the world’s supply of helium and has been selling its stocks. Helium is essential in medical scanners. It is also used for party balloons, which is a wasteful alternative use of a valuable good. Which two economic concepts apply to this statement?",
+            "images": [
+              "images/questions21/EC_W21_12_03.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_12_03A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "1. The basic economic problem",
+              "1.2 Factors of production",
+              "Natural resources and the public sector",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_11_03",
+        "tags": [
+          "Multiple Choice",
+          "1. The basic economic problem",
+          "Natural resources and the public sector",
+          "November 2021",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_03",
+            "question_text": "Helium is a gas that is limited in supply because it takes thousands of years to form. The US government holds 35% of the world’s supply of helium and has been selling its stocks. Helium is essential in medical scanners. It is also used for party balloons, which is a wasteful alternative use of a valuable good. Which two concepts apply to this statement?",
+            "images": [
+              "images/questions21/EC_W21_11_03.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_03A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "1. The basic economic problem",
+              "1.2 Factors of production",
+              "Natural resources and the public sector",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_13_01",
+        "tags": [
+          "Multiple Choice",
+          "1. The basic economic problem",
+          "Identifying factors of production",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_01",
+            "question_text": "What is not a factor of production?",
+            "images": [
+              "images/questions25/EC_S25_13_01.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_01A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "1. The basic economic problem",
+              "1.2 Factors of production",
+              "Identifying factors of production",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_12_01",
+        "tags": [
+          "Multiple Choice",
+          "1. The basic economic problem",
+          "Scarcity of factors of production",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_01",
+            "question_text": "A university rejects 2000 qualified applicants who wish to study there. Which factor of production could have caused the university to make this decision?",
+            "images": [
+              "images/questions25/EC_S25_12_01.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_01A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "1. The basic economic problem",
+              "1.2 Factors of production",
+              "Scarcity of factors of production",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_11_02",
+        "tags": [
+          "Multiple Choice",
+          "1. The basic economic problem",
+          "Identifying factors of production",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_02",
+            "question_text": "Sonia owns a takeaway food delivery service. She decides to expand the firm, buying more vans and hiring additional drivers. Which factors of production were changed?",
+            "images": [
+              "images/questions25/EC_S25_11_02.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_02A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "1. The basic economic problem",
+              "1.2 Factors of production",
+              "Identifying factors of production",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      }
+    ],
+    "1.3 Opportunity cost": [
+      {
+        "group_id": "EC_W21_12_02",
+        "tags": [
+          "Multiple Choice",
+          "1. The basic economic problem",
+          "Opportunity cost for consumers",
+          "November 2021",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_12_02",
+            "question_text": "What is an opportunity cost for a consumer spending money on a holiday?",
+            "images": [
+              "images/questions21/EC_W21_12_02.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_12_02A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "1. The basic economic problem",
+              "1.3 Opportunity cost",
+              "Opportunity cost for consumers",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_13_02",
+        "tags": [
+          "Multiple Choice",
+          "1. The basic economic problem",
+          "Calculating opportunity cost",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_02",
+            "question_text": "A person works at home making small cakes. She can make 30 cakes an hour and works for four hours a day. The total cost of the ingredients is $50 and she sells the cakes for $2 each. What is the opportunity cost if she takes a working day for a holiday?",
+            "images": [
+              "images/questions25/EC_S25_13_02.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_02A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "1. The basic economic problem",
+              "1.3 Opportunity cost",
+              "Calculating opportunity cost",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      }
+    ],
+    "1.4 Production possibility curve (PPC) diagrams": [
+      {
+        "group_id": "EC_W21_13_02",
+        "tags": [
+          "Multiple Choice",
+          "1. The basic economic problem",
+          "Opportunity cost and movements along a PPC",
+          "November 2021",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_13_02",
+            "question_text": "Which diagram shows an opportunity cost by movement from point X to point Y?",
+            "images": [
+              "images/questions21/EC_W21_13_02.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_13_02A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 13,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "1. The basic economic problem",
+              "1.4 Production possibility curve (PPC) diagrams",
+              "Opportunity cost and movements along a PPC",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_11_02",
+        "tags": [
+          "Multiple Choice",
+          "1. The basic economic problem",
+          "Opportunity cost and movements along a PPC",
+          "November 2021",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_02",
+            "question_text": "The production possibility curve shows the hours per day a student has for either entertainment or revision. The student revises for 3 hours a day. As exams approach, the student decides to revise for 9 hours a day. What is the opportunity cost of this decision?",
+            "images": [
+              "images/questions21/EC_W21_11_02.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_02A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "1. The basic economic problem",
+              "1.4 Production possibility curve (PPC) diagrams",
+              "Opportunity cost and movements along a PPC",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_13_03",
+        "tags": [
+          "Multiple Choice",
+          "1. The basic economic problem",
+          "Interpreting points on a PPC",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_03",
+            "question_text": "An economy produces different types of goods using its limited resources. This can be illustrated by a production possibility curve (PPC). What does point X on the PPC show?",
+            "images": [
+              "images/questions25/EC_S25_13_03.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_03A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "1. The basic economic problem",
+              "1.4 Production possibility curve (PPC) diagrams",
+              "Interpreting points on a PPC",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_12_03",
+        "tags": [
+          "Multiple Choice",
+          "1. The basic economic problem",
+          "Outward shift of a PPC",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_03",
+            "question_text": "The diagram shows the production possibility curve (PPC) for an economy that is at point X. Which change in the economy’s labour market will allow it to reach point Y?",
+            "images": [
+              "images/questions25/EC_S25_12_03.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_03A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "1. The basic economic problem",
+              "1.4 Production possibility curve (PPC) diagrams",
+              "Outward shift of a PPC",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_11_03",
+        "tags": [
+          "Multiple Choice",
+          "1. The basic economic problem",
+          "Movement along a PPC",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_03",
+            "question_text": "The diagram shows a production possibility curve (PPC). The economy is using all of its available resources. A government decides to encourage more production of manufactured goods instead of agricultural goods. Which movement shows this policy change?",
+            "images": [
+              "images/questions25/EC_S25_11_03.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_03A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "1. The basic economic problem",
+              "1.4 Production possibility curve (PPC) diagrams",
+              "Movement along a PPC",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      }
+    ],
+    "2.1 The role of markets in allocating resources": [
+      {
+        "group_id": "EC_W21_11_05",
+        "tags": [
+          "Multiple Choice",
+          "2. The allocation of resources",
+          "The role of the price mechanism",
+          "November 2021",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_05",
+            "question_text": "What is the role of the price mechanism in a market economy?",
+            "images": [
+              "images/questions21/EC_W21_11_05.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_05A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "2. The allocation of resources",
+              "2.1 The role of markets in allocating resources",
+              "The role of the price mechanism",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_13_04",
+        "tags": [
+          "Multiple Choice",
+          "2. The allocation of resources",
+          "Functions of the price mechanism",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_04",
+            "question_text": "What is the function of the price mechanism in a market economy?",
+            "images": [
+              "images/questions25/EC_S25_13_04.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_04A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "2. The allocation of resources",
+              "2.1 The role of markets in allocating resources",
+              "Functions of the price mechanism",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      }
+    ],
+    "2.2 Demand": [
+      {
+        "group_id": "EC_S25_13_06",
+        "tags": [
+          "Multiple Choice",
+          "2. The allocation of resources",
+          "Causes of changes in demand",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_06",
+            "question_text": "The diagram shows the market for cherries in Chile. What would cause a change in the market equilibrium from E1 to E2?",
+            "images": [
+              "images/questions25/EC_S25_13_06.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_06A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "2. The allocation of resources",
+              "2.2 Demand",
+              "Causes of changes in demand",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_12_06",
+        "tags": [
+          "Multiple Choice",
+          "2. The allocation of resources",
+          "Market demand curve",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_06",
+            "question_text": "The diagrams show the demand curves for the only two buyers in a market. What will be the shape of the market demand curve for the good?",
+            "images": [
+              "images/questions25/EC_S25_12_06.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_06A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "2. The allocation of resources",
+              "2.2 Demand",
+              "Market demand curve",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      }
+    ],
+    "2.3 Supply": [
+      {
+        "group_id": "EC_W21_13_07",
+        "tags": [
+          "Multiple Choice",
+          "2. The allocation of resources",
+          "Causes of shifts in supply",
+          "November 2021",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_13_07",
+            "question_text": "The diagram shows a shift in the supply curve for New Zealand’s airlines from S1 to S2. What is the cause of this shift?",
+            "images": [
+              "images/questions21/EC_W21_13_07.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_13_07A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 13,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "2. The allocation of resources",
+              "2.3 Supply",
+              "Causes of shifts in supply",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_12_07",
+        "tags": [
+          "Multiple Choice",
+          "2. The allocation of resources",
+          "Natural resources and shifts in supply",
+          "November 2021",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_12_07",
+            "question_text": "An economy relies on potash to make fertiliser. A new deposit of potash is discovered. Which diagram shows this change in the market for potash?",
+            "images": [
+              "images/questions21/EC_W21_12_07.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_12_07A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "2. The allocation of resources",
+              "2.3 Supply",
+              "Natural resources and shifts in supply",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      }
+    ],
+    "2.4 Price determination": [
+      {
+        "group_id": "EC_S25_13_05",
+        "tags": [
+          "Multiple Choice",
+          "2. The allocation of resources",
+          "Market shortage and surplus",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_05",
+            "question_text": "The table shows the demand and supply schedules for rice. The current price is $2.00 per kilo. What will happen if the price is reduced to $1.00 per kilo?",
+            "images": [
+              "images/questions25/EC_S25_13_05.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_05A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "2. The allocation of resources",
+              "2.4 Price determination",
+              "Market shortage and surplus",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_12_05",
+        "tags": [
+          "Multiple Choice",
+          "2. The allocation of resources",
+          "Calculating equilibrium expenditure",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_05",
+            "question_text": "The table shows the quantity of coffee demanded per day and the quantity supplied per day. At the equilibrium price, what will be the total expenditure on coffee?",
+            "images": [
+              "images/questions25/EC_S25_12_05.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_05A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "2. The allocation of resources",
+              "2.4 Price determination",
+              "Calculating equilibrium expenditure",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_12_07",
+        "tags": [
+          "Multiple Choice",
+          "2. The allocation of resources",
+          "Shortage at a fixed price",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_07",
+            "question_text": "The diagram shows the market for ice cream and the effects of very hot weather. If prices had remained at P1 even during the hot weather, what was likely to have happened in the market for ice cream?",
+            "images": [
+              "images/questions25/EC_S25_12_07.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_07A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "2. The allocation of resources",
+              "2.4 Price determination",
+              "Shortage at a fixed price",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      }
+    ],
+    "2.5 Price changes": [
+      {
+        "group_id": "EC_S25_11_05",
+        "tags": [
+          "Multiple Choice",
+          "2. The allocation of resources",
+          "Simultaneous changes in demand and supply",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_05",
+            "question_text": "Good weather results in an increase in the demand for and supply of peaches. How will this affect the price and quantity traded in the market for peaches?",
+            "images": [
+              "images/questions25/EC_S25_11_05.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_05A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "2. The allocation of resources",
+              "2.5 Price changes",
+              "Simultaneous changes in demand and supply",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      }
+    ],
+    "2.6 Price elasticity of demand (PED)": [
+      {
+        "group_id": "EC_W21_13_08",
+        "tags": [
+          "Multiple Choice",
+          "2. The allocation of resources",
+          "Calculating price elasticity of demand",
+          "November 2021",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_13_08",
+            "question_text": "The diagram shows the demand curve for rice. What is the price elasticity of demand for rice as price increases from $1.00 to $1.50 per kilo?",
+            "images": [
+              "images/questions21/EC_W21_13_08.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_13_08A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 13,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "2. The allocation of resources",
+              "2.6 Price elasticity of demand (PED)",
+              "Calculating price elasticity of demand",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_12_08",
+        "tags": [
+          "Multiple Choice",
+          "2. The allocation of resources",
+          "Calculating price elasticity of demand",
+          "November 2021",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_12_08",
+            "question_text": "The table shows the quantity demanded at different prices. For which fall in price is demand price-inelastic?",
+            "images": [
+              "images/questions21/EC_W21_12_08.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_12_08A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "2. The allocation of resources",
+              "2.6 Price elasticity of demand (PED)",
+              "Calculating price elasticity of demand",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_11_08",
+        "tags": [
+          "Multiple Choice",
+          "2. The allocation of resources",
+          "Using price elasticity of demand",
+          "November 2021",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_08",
+            "question_text": "The price elasticity of demand for bottled water is -0.9. What will happen to the quantity demanded for bottled water if its price increases by 10%?",
+            "images": [
+              "images/questions21/EC_W21_11_08.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_08A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "2. The allocation of resources",
+              "2.6 Price elasticity of demand (PED)",
+              "Using price elasticity of demand",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_13_07",
+        "tags": [
+          "Multiple Choice",
+          "2. The allocation of resources",
+          "Interpreting PED values",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_07",
+            "question_text": "A German car producer estimates the price elasticity of demand (PED) for its cars is −2.0. What can be concluded from this information?",
+            "images": [
+              "images/questions25/EC_S25_13_07.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_07A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "2. The allocation of resources",
+              "2.6 Price elasticity of demand (PED)",
+              "Interpreting PED values",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_11_07",
+        "tags": [
+          "Multiple Choice",
+          "2. The allocation of resources",
+          "Calculating price elasticity of demand",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_07",
+            "question_text": "The table shows the quantity demanded at different prices. For which fall in price is the demand price-inelastic?",
+            "images": [
+              "images/questions25/EC_S25_11_07.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_07A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "hard",
+            "tags": [
+              "Multiple Choice",
+              "2. The allocation of resources",
+              "2.6 Price elasticity of demand (PED)",
+              "Calculating price elasticity of demand",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      }
+    ],
+    "2.7 Price elasticity of supply (PES)": [
+      {
+        "group_id": "EC_S25_13_08",
+        "tags": [
+          "Multiple Choice",
+          "2. The allocation of resources",
+          "Interpreting PES diagrams",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_08",
+            "question_text": "The diagrams show the supply curves of four firms. Which firm has a price elasticity of supply of greater than zero but less than one?",
+            "images": [
+              "images/questions25/EC_S25_13_08.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_08A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "2. The allocation of resources",
+              "2.7 Price elasticity of supply (PES)",
+              "Interpreting PES diagrams",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_12_08",
+        "tags": [
+          "Multiple Choice",
+          "2. The allocation of resources",
+          "Determinants of price elasticity of supply",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_08",
+            "question_text": "The supply of which good is likely to be most price elastic?",
+            "images": [
+              "images/questions25/EC_S25_12_08.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_08A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "2. The allocation of resources",
+              "2.7 Price elasticity of supply (PES)",
+              "Determinants of price elasticity of supply",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_11_08",
+        "tags": [
+          "Multiple Choice",
+          "2. The allocation of resources",
+          "Time and price elasticity of supply",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_08",
+            "question_text": "The price elasticity of supply (PES) of coffee is calculated as +0.2 for the current year and +2.0 in the long run. Why is the PES of coffee higher in the long run?",
+            "images": [
+              "images/questions25/EC_S25_11_08.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_08A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "2. The allocation of resources",
+              "2.7 Price elasticity of supply (PES)",
+              "Time and price elasticity of supply",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      }
+    ],
+    "2.8 Market economic system": [
+      {
+        "group_id": "EC_W21_12_05",
+        "tags": [
+          "Multiple Choice",
+          "2. The allocation of resources",
+          "Advantages of a market economy",
+          "November 2021",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_12_05",
+            "question_text": "What is an advantage of a market economy?",
+            "images": [
+              "images/questions21/EC_W21_12_05.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_12_05A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "2. The allocation of resources",
+              "2.8 Market economic system",
+              "Advantages of a market economy",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_13_09",
+        "tags": [
+          "Multiple Choice",
+          "2. The allocation of resources",
+          "Features of a market economy",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_09",
+            "question_text": "Which combination correctly describes features of a market economic system?",
+            "images": [
+              "images/questions25/EC_S25_13_09.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_09A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "2. The allocation of resources",
+              "2.8 Market economic system",
+              "Features of a market economy",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_11_09",
+        "tags": [
+          "Multiple Choice",
+          "2. The allocation of resources",
+          "Features of a market economic system",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_09",
+            "question_text": "What would a person believe who wished to encourage the use of the market system?",
+            "images": [
+              "images/questions25/EC_S25_11_09.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_09A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "2. The allocation of resources",
+              "2.8 Market economic system",
+              "Features of a market economic system",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      }
+    ],
+    "2.9 Market failure": [
+      {
+        "group_id": "EC_W21_13_04",
+        "tags": [
+          "Multiple Choice",
+          "2. The allocation of resources",
+          "Public goods",
+          "November 2021",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_13_04",
+            "question_text": "What is an example of a public good?",
+            "images": [
+              "images/questions21/EC_W21_13_04.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_13_04A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 13,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "2. The allocation of resources",
+              "2.9 Market failure",
+              "Public goods",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_12_04",
+        "tags": [
+          "Multiple Choice",
+          "2. The allocation of resources",
+          "Characteristics of public goods",
+          "November 2021",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_12_04",
+            "question_text": "Which combination of characteristics describes a public good?",
+            "images": [
+              "images/questions21/EC_W21_12_04.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_12_04A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "2. The allocation of resources",
+              "2.9 Market failure",
+              "Characteristics of public goods",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_11_04",
+        "tags": [
+          "Multiple Choice",
+          "2. The allocation of resources",
+          "External costs and social welfare",
+          "November 2021",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_04",
+            "question_text": "When is production certain to harm society?",
+            "images": [
+              "images/questions21/EC_W21_11_04.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_04A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "2. The allocation of resources",
+              "2.9 Market failure",
+              "External costs and social welfare",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_12_09",
+        "tags": [
+          "Multiple Choice",
+          "2. The allocation of resources",
+          "Demerit goods",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_09",
+            "question_text": "What is a characteristic of a demerit good?",
+            "images": [
+              "images/questions25/EC_S25_12_09.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_09A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "2. The allocation of resources",
+              "2.9 Market failure",
+              "Demerit goods",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      }
+    ],
+    "2.10 Mixed economic system": [
+      {
+        "group_id": "EC_W21_13_05",
+        "tags": [
+          "Multiple Choice",
+          "2. The allocation of resources",
+          "Government provision of public goods",
+          "November 2021",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_13_05",
+            "question_text": "Why does a government provide certain goods and services in a mixed economic system?",
+            "images": [
+              "images/questions21/EC_W21_13_05.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_13_05A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 13,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "2. The allocation of resources",
+              "2.10 Mixed economic system",
+              "Government provision of public goods",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_11_07",
+        "tags": [
+          "Multiple Choice",
+          "2. The allocation of resources",
+          "Producer subsidies",
+          "November 2021",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_07",
+            "question_text": "The diagrams show changes in the demand and supply curves for a good. Which diagram shows the effect of a government providing a subsidy for the good?",
+            "images": [
+              "images/questions21/EC_W21_11_07.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_07A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "2. The allocation of resources",
+              "2.10 Mixed economic system",
+              "Producer subsidies",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_13_20",
+        "tags": [
+          "Multiple Choice",
+          "2. The allocation of resources",
+          "Taxation to conserve resources",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_20",
+            "question_text": "What is most likely to be a reason for taxing oil?",
+            "images": [
+              "images/questions25/EC_S25_13_20.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_20A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "2. The allocation of resources",
+              "2.10 Mixed economic system",
+              "Taxation to conserve resources",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_11_06",
+        "tags": [
+          "Multiple Choice",
+          "2. The allocation of resources",
+          "Effect of a subsidy on supply",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_06",
+            "question_text": "The diagram shows demand and supply curves for a product at its equilibrium price P. How would the introduction of a subsidy be shown?",
+            "images": [
+              "images/questions25/EC_S25_11_06.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_06A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "2. The allocation of resources",
+              "2.10 Mixed economic system",
+              "Effect of a subsidy on supply",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      }
+    ],
+    "3.1 Money and banking": [
+      {
+        "group_id": "EC_S25_11_10",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Functions and forms of money",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE",
+          "Removed",
+          "No official answer"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_10",
+            "question_text": "What is not a form of money?",
+            "images": [
+              "images/questions25/EC_S25_11_10.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_10A.png"
+            ],
+            "points": 0,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.1 Money and banking",
+              "Functions and forms of money",
+              "IGCSE",
+              "Removed",
+              "No official answer"
+            ]
+          }
+        ]
+      }
+    ],
+    "3.2 Households": [
+      {
+        "group_id": "EC_S25_13_10",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Interest rates, saving and borrowing",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_10",
+            "question_text": "A country’s central bank raised the rate of interest from 1% to 4% per year. How would this change have affected the amount saved and the cost of borrowing by individuals?",
+            "images": [
+              "images/questions25/EC_S25_13_10.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_10A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.2 Households",
+              "Interest rates, saving and borrowing",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_11_11",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Interest rates, saving and borrowing",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_11",
+            "question_text": "If interest rates fall, what will be the most likely effect on saving and borrowing?",
+            "images": [
+              "images/questions25/EC_S25_11_11.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_11A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.2 Households",
+              "Interest rates, saving and borrowing",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      }
+    ],
+    "3.3 Workers": [
+      {
+        "group_id": "EC_W21_13_11",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "National minimum wages",
+          "November 2021",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_13_11",
+            "question_text": "The market equilibrium wage rate is $10 per hour. What explains why the wage rate actually paid is $12 per hour?",
+            "images": [
+              "images/questions21/EC_W21_13_11.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_13_11A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 13,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.3 Workers",
+              "National minimum wages",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_12_10",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "National minimum wages",
+          "November 2021",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_12_10",
+            "question_text": "The diagrams show the wage rates of cleaners and nurses. What is the result if a national minimum wage of OM is introduced?",
+            "images": [
+              "images/questions21/EC_W21_12_10.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_12_10A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.3 Workers",
+              "National minimum wages",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_12_11",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Division of labour and specialisation",
+          "November 2021",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_12_11",
+            "question_text": "Which result of increased specialisation in a firm is an advantage for the firm, but a disadvantage for some of the workers in the firm?",
+            "images": [
+              "images/questions21/EC_W21_12_11.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_12_11A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.3 Workers",
+              "Division of labour and specialisation",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_11_10",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Minimum wages and progressive taxation",
+          "November 2021",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_10",
+            "question_text": "Which government policies will both reduce the difference in income between low-paid and high-paid workers?",
+            "images": [
+              "images/questions21/EC_W21_11_10.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_10A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.3 Workers",
+              "Minimum wages and progressive taxation",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_11_11",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Factors affecting occupational choice",
+          "November 2021",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_11",
+            "question_text": "Wages for nurses decrease, while working hours for pilots decrease. Assuming other factors do not change, what is the likely effect on the number of individuals choosing to become nurses or pilots?",
+            "images": [
+              "images/questions21/EC_W21_11_11.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_11A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.3 Workers",
+              "Factors affecting occupational choice",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_13_11",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Non-wage factors affecting occupation",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_11",
+            "question_text": "What is a non-wage factor influencing an individual’s choice of occupation?",
+            "images": [
+              "images/questions25/EC_S25_13_11.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_11A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.3 Workers",
+              "Non-wage factors affecting occupation",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_13_12",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Causes of wage differences",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_12",
+            "question_text": "Workers in the secondary sector of an economy earn more on average than workers in the tertiary sector. Which combination will most likely increase differences in wages between workers in the secondary and tertiary sector of an economy?",
+            "images": [
+              "images/questions25/EC_S25_13_12.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_12A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "hard",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.3 Workers",
+              "Causes of wage differences",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_12_02",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Occupational immobility of labour",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_02",
+            "question_text": "Sanjay, a coal miner, became unemployed when the only local mine closed. He lives in a village near family and friends and would like to stay in the same village. What is the cause of Sanjay’s occupational immobility?",
+            "images": [
+              "images/questions25/EC_S25_12_02.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_02A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.3 Workers",
+              "Occupational immobility of labour",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_12_10",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Wage discrimination",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_10",
+            "question_text": "The table shows the average wage in four countries, A, B, C and D. In which country is there the greatest relative wage discrimination against female employees?",
+            "images": [
+              "images/questions25/EC_S25_12_10.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_10A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.3 Workers",
+              "Wage discrimination",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_11_01",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Occupational mobility of labour",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_01",
+            "question_text": "What is likely to increase the occupational mobility of labour?",
+            "images": [
+              "images/questions25/EC_S25_11_01.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_01A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.3 Workers",
+              "Occupational mobility of labour",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_11_12",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Backward-bending labour supply curve",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_12",
+            "question_text": "A bus driver initially works longer hours if the wage rate increases. As his earnings increase, there reaches a point when he prefers more leisure than extra work. Which supply curve, S, represents this situation?",
+            "images": [
+              "images/questions25/EC_S25_11_12.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_12A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.3 Workers",
+              "Backward-bending labour supply curve",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_11_13",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Functions of trade unions",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_13",
+            "question_text": "What is a function of a trade union?",
+            "images": [
+              "images/questions25/EC_S25_11_13.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_13A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.3 Workers",
+              "Functions of trade unions",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      }
+    ],
+    "3.4 Firms": [
+      {
+        "group_id": "EC_W21_13_06",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Microeconomic decisions by firms",
+          "November 2021",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_13_06",
+            "question_text": "What is a microeconomic decision?",
+            "images": [
+              "images/questions21/EC_W21_13_06.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_13_06A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 13,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.4 Firms",
+              "Microeconomic decisions by firms",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_13_14",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Diseconomies of scale",
+          "November 2021",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_13_14",
+            "question_text": "The table shows output and total cost of a firm with four production methods. Which method causes diseconomies of scale as the firm expands production from 1000 to 3000 units?",
+            "images": [
+              "images/questions21/EC_W21_13_14.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_13_14A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 13,
+            "difficulty": "hard",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.4 Firms",
+              "Diseconomies of scale",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_13_15",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Vertical mergers",
+          "November 2021",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_13_15",
+            "question_text": "A clothing manufacturer expands by taking over a clothing retailer. Which type of merger is this?",
+            "images": [
+              "images/questions21/EC_W21_13_15.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_13_15A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 13,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.4 Firms",
+              "Vertical mergers",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_12_14",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Diseconomies of scale",
+          "November 2021",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_12_14",
+            "question_text": "The table shows the average total cost of a firm over a range of output. What happens after four units are produced?",
+            "images": [
+              "images/questions21/EC_W21_12_14.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_12_14A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.4 Firms",
+              "Diseconomies of scale",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_12_15",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Disadvantages of mergers",
+          "November 2021",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_12_15",
+            "question_text": "Two car manufacturers agree to merge. Which outcome would be a disadvantage for customers?",
+            "images": [
+              "images/questions21/EC_W21_12_15.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_12_15A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.4 Firms",
+              "Disadvantages of mergers",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_11_14",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Economies of scale",
+          "November 2021",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_14",
+            "question_text": "The size of the domestic car industry in Japan has enabled Japanese car producers to be more price competitive than rival car producers. What is an explanation for this?",
+            "images": [
+              "images/questions21/EC_W21_11_14.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_14A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.4 Firms",
+              "Economies of scale",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_11_15",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Horizontal mergers",
+          "November 2021",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_15",
+            "question_text": "What is a major advantage of a horizontal merger compared with a conglomerate merger?",
+            "images": [
+              "images/questions21/EC_W21_11_15.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_15A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.4 Firms",
+              "Horizontal mergers",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_13_13",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Diseconomies of scale",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_13",
+            "question_text": "A manufacturing firm increases the scale of its production. Its average total cost (ATC) curve in the long run is shown below. At which point on the ATC curve is the firm experiencing diseconomies of scale?",
+            "images": [
+              "images/questions25/EC_S25_13_13.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_13A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.4 Firms",
+              "Diseconomies of scale",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_12_11",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Diseconomies of scale after a merger",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_11",
+            "question_text": "The diagram shows the average total cost curve (ATC) for a firm after a merger. Why is the movement from X to Y likely to result from this merger?",
+            "images": [
+              "images/questions25/EC_S25_12_11.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_11A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.4 Firms",
+              "Diseconomies of scale after a merger",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_11_14",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "External economies of scale",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_14",
+            "question_text": "There has been an improvement in the transport infrastructure in India that reduces the costs of farming. What is this an example of?",
+            "images": [
+              "images/questions25/EC_S25_11_14.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_14A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.4 Firms",
+              "External economies of scale",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      }
+    ],
+    "3.5 Firms and production": [
+      {
+        "group_id": "EC_W21_13_09",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Labour productivity",
+          "November 2021",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_13_09",
+            "question_text": "The table shows the output of cakes from four bakeries. Which bakery has the highest labour productivity?",
+            "images": [
+              "images/questions21/EC_W21_13_09.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_13_09A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 13,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.5 Firms and production",
+              "Labour productivity",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_13_10",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Labour-intensive and capital-intensive production",
+          "November 2021",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_13_10",
+            "question_text": "What is an advantage of labour-intensive production and what is an advantage of capital-intensive production?",
+            "images": [
+              "images/questions21/EC_W21_13_10.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_13_10A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 13,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.5 Firms and production",
+              "Labour-intensive and capital-intensive production",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_12_09",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Policies to increase productivity",
+          "November 2021",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_12_09",
+            "question_text": "Which government policy will increase productivity?",
+            "images": [
+              "images/questions21/EC_W21_12_09.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_12_09A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.5 Firms and production",
+              "Policies to increase productivity",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_11_09",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Demand for labour",
+          "November 2021",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_09",
+            "question_text": "What will increase the demand for labour in an industry?",
+            "images": [
+              "images/questions21/EC_W21_11_09.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_09A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.5 Firms and production",
+              "Demand for labour",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_13_14",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Demand for labour",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_14",
+            "question_text": "What is most likely to increase the demand for labour in an industry?",
+            "images": [
+              "images/questions25/EC_S25_13_14.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_14A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.5 Firms and production",
+              "Demand for labour",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_12_12",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Increasing labour productivity",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_12",
+            "question_text": "A restaurant employs two chefs who make all of the meals that are served to customers. What is most likely to increase the productivity of the chefs?",
+            "images": [
+              "images/questions25/EC_S25_12_12.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_12A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.5 Firms and production",
+              "Increasing labour productivity",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_11_15",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Capital-intensive production",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_15",
+            "question_text": "A firm chooses to become more capital-intensive. What is least likely to have increased?",
+            "images": [
+              "images/questions25/EC_S25_11_15.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_15A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.5 Firms and production",
+              "Capital-intensive production",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      }
+    ],
+    "3.6 Firms’ costs, revenue and objectives": [
+      {
+        "group_id": "EC_W21_13_12",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Average revenue",
+          "November 2021",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_13_12",
+            "question_text": "A firm imports 20 high-quality bicycles into the US at a cost of $3000 each. It sells them all, making a profit of $1000 per bicycle. What is the firm’s average revenue?",
+            "images": [
+              "images/questions21/EC_W21_13_12.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_13_12A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 13,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.6 Firms’ costs, revenue and objectives",
+              "Average revenue",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_13_13",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Total, fixed and variable costs",
+          "November 2021",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_13_13",
+            "question_text": "The diagram shows total cost, total fixed cost and total variable cost. Which costs are shown by W, X and Y?",
+            "images": [
+              "images/questions21/EC_W21_13_13.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_13_13A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 13,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.6 Firms’ costs, revenue and objectives",
+              "Total, fixed and variable costs",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_12_12",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Total revenue including a subsidy",
+          "November 2021",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_12_12",
+            "question_text": "The diagram shows the imposition of a subsidy on a product supplied by a firm. Which area represents the total revenue of the firm including the subsidy?",
+            "images": [
+              "images/questions21/EC_W21_12_12.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_12_12A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 12,
+            "difficulty": "hard",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.6 Firms’ costs, revenue and objectives",
+              "Total revenue including a subsidy",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_12_13",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Total cost, fixed cost and variable cost",
+          "November 2021",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_12_13",
+            "question_text": "The diagram shows the total cost curve for a firm. What can be concluded about the firm?",
+            "images": [
+              "images/questions21/EC_W21_12_13.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_12_13A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.6 Firms’ costs, revenue and objectives",
+              "Total cost, fixed cost and variable cost",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_11_12",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Total and average revenue",
+          "November 2021",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_12",
+            "question_text": "The table shows the average revenue of a firm at various levels of output. What happens to total revenue as output rises?",
+            "images": [
+              "images/questions21/EC_W21_11_12.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_12A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.6 Firms’ costs, revenue and objectives",
+              "Total and average revenue",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_11_13",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Variable costs",
+          "November 2021",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_13",
+            "question_text": "For some months the price of petrol decreased significantly. How would this affect a delivery firm that delivers goods for other firms using petrol-powered vehicles?",
+            "images": [
+              "images/questions21/EC_W21_11_13.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_13A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.6 Firms’ costs, revenue and objectives",
+              "Variable costs",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_13_15",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Calculating average total cost",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_15",
+            "question_text": "A firm has fixed costs of $100 for its daily output. The table shows its daily total variable costs. What can be concluded about the firm’s average total cost?",
+            "images": [
+              "images/questions25/EC_S25_13_15.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_15A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "hard",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.6 Firms’ costs, revenue and objectives",
+              "Calculating average total cost",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_12_13",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Fixed costs",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_13",
+            "question_text": "What are fixed costs?",
+            "images": [
+              "images/questions25/EC_S25_12_13.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_13A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.6 Firms’ costs, revenue and objectives",
+              "Fixed costs",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_12_14",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Calculating average cost",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_14",
+            "question_text": "The table shows the daily output and costs of four firms making chairs. Which firm has the highest average cost of production?",
+            "images": [
+              "images/questions25/EC_S25_12_14.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_14A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "hard",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.6 Firms’ costs, revenue and objectives",
+              "Calculating average cost",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_12_15",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Average revenue and total revenue",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_15",
+            "question_text": "The only information known about a firm is the price it charges for its product and the quantity it sells. What else can be concluded from this?",
+            "images": [
+              "images/questions25/EC_S25_12_15.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_15A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.6 Firms’ costs, revenue and objectives",
+              "Average revenue and total revenue",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_11_16",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Average fixed and variable costs",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_16",
+            "question_text": "The diagram shows the average total costs (ATC) and average fixed costs (AFC) for a firm. Which statement is correct?",
+            "images": [
+              "images/questions25/EC_S25_11_16.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_16A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "hard",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.6 Firms’ costs, revenue and objectives",
+              "Average fixed and variable costs",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      }
+    ],
+    "3.7 Types of markets": [
+      {
+        "group_id": "EC_S25_13_16",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Competitive and monopoly markets",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_16",
+            "question_text": "A market changes from being very competitive to being a monopoly. What is likely to happen to output and price in this market?",
+            "images": [
+              "images/questions25/EC_S25_13_16.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_16A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.7 Types of markets",
+              "Competitive and monopoly markets",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_12_16",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "Competitive markets and monopoly",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_16",
+            "question_text": "If a very competitive market becomes a monopoly, what will be likely to increase and what will be likely to decrease?",
+            "images": [
+              "images/questions25/EC_S25_12_16.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_16A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "3. Microeconomic decision-makers",
+              "3.7 Types of markets",
+              "Competitive markets and monopoly",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      }
+    ],
+    "4.1 Government macroeconomic intervention": [
+      {
+        "group_id": "EC_W21_13_17",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Conflict between employment and inflation",
+          "November 2021",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_13_17",
+            "question_text": "Why might measures to reduce unemployment also make inflation rise?",
+            "images": [
+              "images/questions21/EC_W21_13_17.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_13_17A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 13,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.1 Government macroeconomic intervention",
+              "Conflict between employment and inflation",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_12_06",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Government macroeconomic aims",
+          "November 2021",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_12_06",
+            "question_text": "What is a macroeconomic aim of a government?",
+            "images": [
+              "images/questions21/EC_W21_12_06.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_12_06A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.1 Government macroeconomic intervention",
+              "Government macroeconomic aims",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_11_06",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Macroeconomic concepts",
+          "November 2021",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_06",
+            "question_text": "What is a macroeconomic concept?",
+            "images": [
+              "images/questions21/EC_W21_11_06.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_06A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.1 Government macroeconomic intervention",
+              "Macroeconomic concepts",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_11_22",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Removed question",
+          "November 2021",
+          "Paper 11",
+          "IGCSE",
+          "Removed",
+          "No official answer"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_22",
+            "question_text": "Question 22 was removed from the question paper due to an issue.",
+            "images": [
+              "images/questions21/EC_W21_11_22.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_22A.png"
+            ],
+            "points": 0,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.1 Government macroeconomic intervention",
+              "Removed question",
+              "IGCSE",
+              "Removed",
+              "No official answer"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_13_17",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Government aim of price stability",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_17",
+            "question_text": "What is the most likely reason for a government to aim for price stability?",
+            "images": [
+              "images/questions25/EC_S25_13_17.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_17A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.1 Government macroeconomic intervention",
+              "Government aim of price stability",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_12_04",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Macroeconomic decision-making",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_04",
+            "question_text": "What are both macroeconomic decisions?",
+            "images": [
+              "images/questions25/EC_S25_12_04.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_04A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.1 Government macroeconomic intervention",
+              "Macroeconomic decision-making",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_11_17",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Macroeconomic aims",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_17",
+            "question_text": "What is a macroeconomic aim of a government?",
+            "images": [
+              "images/questions25/EC_S25_11_17.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_17A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.1 Government macroeconomic intervention",
+              "Macroeconomic aims",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      }
+    ],
+    "4.2 Fiscal policy": [
+      {
+        "group_id": "EC_W21_11_19",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Direct and indirect taxation",
+          "November 2021",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_19",
+            "question_text": "The table shows a government’s receipts from taxation. What is the total amount of revenue raised by indirect taxes?",
+            "images": [
+              "images/questions21/EC_W21_11_19.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_19A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.2 Fiscal policy",
+              "Direct and indirect taxation",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_13_19",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Disadvantages of income taxation",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_19",
+            "question_text": "In a country, some highly-paid workers reduce their working hours because of very high income tax rates at higher levels of income. What is a disadvantage of this income taxation?",
+            "images": [
+              "images/questions25/EC_S25_13_19.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_19A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.2 Fiscal policy",
+              "Disadvantages of income taxation",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_12_18",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Regressive taxation",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_18",
+            "question_text": "The diagram shows the percentage of income taken by a tax at different levels of income. Which term is used to describe the tax?",
+            "images": [
+              "images/questions25/EC_S25_12_18.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_18A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.2 Fiscal policy",
+              "Regressive taxation",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_12_19",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Consequences of a budget deficit",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_19",
+            "question_text": "What is not a likely consequence of a rise in the budget deficit in a year?",
+            "images": [
+              "images/questions25/EC_S25_12_19.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_19A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.2 Fiscal policy",
+              "Consequences of a budget deficit",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_11_18",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Principles of taxation",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_18",
+            "question_text": "What is a principle of taxation?",
+            "images": [
+              "images/questions25/EC_S25_11_18.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_18A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.2 Fiscal policy",
+              "Principles of taxation",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      }
+    ],
+    "4.3 Monetary policy": [
+      {
+        "group_id": "EC_S25_12_17",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Interest rates and economic growth",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_17",
+            "question_text": "Many central banks around the world decreased interest rates during a recession caused by a pandemic. What was the most likely macroeconomic aim of this policy?",
+            "images": [
+              "images/questions25/EC_S25_12_17.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_17A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.3 Monetary policy",
+              "Interest rates and economic growth",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_11_19",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Monetary policy instruments",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_19",
+            "question_text": "Monetary policy often involves a change in which variables?",
+            "images": [
+              "images/questions25/EC_S25_11_19.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_19A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.3 Monetary policy",
+              "Monetary policy instruments",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      }
+    ],
+    "4.4 Supply-side policy": [
+      {
+        "group_id": "EC_W21_13_20",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Aims of supply-side policy",
+          "November 2021",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_13_20",
+            "question_text": "Which statement relating to supply-side policies is correct?",
+            "images": [
+              "images/questions21/EC_W21_13_20.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_13_20A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 13,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.4 Supply-side policy",
+              "Aims of supply-side policy",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_12_20",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Retraining and labour-market skills",
+          "November 2021",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_12_20",
+            "question_text": "Which supply-side policy measure would help to match the skills of workers to job vacancies?",
+            "images": [
+              "images/questions21/EC_W21_12_20.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_12_20A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.4 Supply-side policy",
+              "Retraining and labour-market skills",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_11_20",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Aims of supply-side policy",
+          "November 2021",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_20",
+            "question_text": "Which statement about supply-side policy is correct?",
+            "images": [
+              "images/questions21/EC_W21_11_20.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_20A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.4 Supply-side policy",
+              "Aims of supply-side policy",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_12_20",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Examples of supply-side policy",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_20",
+            "question_text": "When a government aims to encourage economic growth, it may adopt supply-side policies. Which policy is a supply-side policy?",
+            "images": [
+              "images/questions25/EC_S25_12_20.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_20A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.4 Supply-side policy",
+              "Examples of supply-side policy",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_11_20",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Supply-side policy and employment",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_20",
+            "question_text": "Which supply-side policy measure is most likely to enable a government to achieve its aim of full employment?",
+            "images": [
+              "images/questions25/EC_S25_11_20.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_20A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.4 Supply-side policy",
+              "Supply-side policy and employment",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      }
+    ],
+    "4.5 Economic growth": [
+      {
+        "group_id": "EC_W21_13_16",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Recession",
+          "November 2021",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_13_16",
+            "question_text": "Which economic situation exists when there are two consecutive quarters, or six months, of negative economic growth?",
+            "images": [
+              "images/questions21/EC_W21_13_16.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_13_16A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 13,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.5 Economic growth",
+              "Recession",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_13_18",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Labour supply and economic growth",
+          "November 2021",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_13_18",
+            "question_text": "Which change affecting an economy’s labour market promotes economic growth?",
+            "images": [
+              "images/questions21/EC_W21_13_18.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_13_18A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 13,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.5 Economic growth",
+              "Labour supply and economic growth",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_12_18",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Consequences of economic growth",
+          "November 2021",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_12_18",
+            "question_text": "What is a consequence of economic growth for individuals and for the economy?",
+            "images": [
+              "images/questions21/EC_W21_12_18.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_12_18A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.5 Economic growth",
+              "Consequences of economic growth",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_11_16",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Recession",
+          "November 2021",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_16",
+            "question_text": "Recession is when there are two consecutive quarters, or six months, of what?",
+            "images": [
+              "images/questions21/EC_W21_11_16.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_16A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.5 Economic growth",
+              "Recession",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_11_18",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Causes of economic growth",
+          "November 2021",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_18",
+            "question_text": "What causes economic growth?",
+            "images": [
+              "images/questions21/EC_W21_11_18.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_18A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.5 Economic growth",
+              "Causes of economic growth",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_13_21",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Causes of falling real GDP",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_21",
+            "question_text": "Brazil’s real GDP fell by 3.8% in a year. What might have caused this?",
+            "images": [
+              "images/questions25/EC_S25_13_21.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_21A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.5 Economic growth",
+              "Causes of falling real GDP",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_11_04",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Impact on gross domestic product",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_04",
+            "question_text": "In 2020, to prevent the spread of a pandemic, many governments temporarily closed restaurants and cafés. What would be a macroeconomic impact of such a policy?",
+            "images": [
+              "images/questions25/EC_S25_11_04.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_04A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.5 Economic growth",
+              "Impact on gross domestic product",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_11_21",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Policies to promote economic growth",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_21",
+            "question_text": "Which policy decision is most likely to cause economic growth?",
+            "images": [
+              "images/questions25/EC_S25_11_21.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_21A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.5 Economic growth",
+              "Policies to promote economic growth",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      }
+    ],
+    "4.6 Employment and unemployment": [
+      {
+        "group_id": "EC_W21_11_23",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Policies to increase employment",
+          "November 2021",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_23",
+            "question_text": "Which combination of policy measures is most likely to increase the level of employment?",
+            "images": [
+              "images/questions21/EC_W21_11_23.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_23A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.6 Employment and unemployment",
+              "Policies to increase employment",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_13_18",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Consequences of unemployment",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_18",
+            "question_text": "A country’s unemployment rate increased from 3.6% to 4.2% in one year. What might be the consequences for tax revenues and welfare payments?",
+            "images": [
+              "images/questions25/EC_S25_13_18.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_18A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.6 Employment and unemployment",
+              "Consequences of unemployment",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_13_22",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Structural unemployment",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_22",
+            "question_text": "Factory owners invest in technologically-advanced industrial production by building new large-scale, energy-efficient factories. What is a negative consequence of this for local people?",
+            "images": [
+              "images/questions25/EC_S25_13_22.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_22A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.6 Employment and unemployment",
+              "Structural unemployment",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_13_23",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Measuring unemployment",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_23",
+            "question_text": "Country X measures unemployment by counting the number of people claiming unemployment benefit. Why might this method underestimate the level of unemployment?",
+            "images": [
+              "images/questions25/EC_S25_13_23.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_23A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.6 Employment and unemployment",
+              "Measuring unemployment",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_12_22",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Calculating the labour force",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_22",
+            "question_text": "A government conducted a labour force survey. It only included people of working age in the survey. The results are shown in the table. Which percentage of working-age people are in the labour force?",
+            "images": [
+              "images/questions25/EC_S25_12_22.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_22A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.6 Employment and unemployment",
+              "Calculating the labour force",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_12_23",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Frictional unemployment",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_23",
+            "question_text": "A school leaver is unable to find a job immediately after completing their education. Which type of unemployment is this?",
+            "images": [
+              "images/questions25/EC_S25_12_23.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_23A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.6 Employment and unemployment",
+              "Frictional unemployment",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_11_22",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Labour force survey method",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_22",
+            "question_text": "A government uses the labour force survey method to calculate unemployment. What is required under this method for a person to be classified as unemployed?",
+            "images": [
+              "images/questions25/EC_S25_11_22.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_22A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.6 Employment and unemployment",
+              "Labour force survey method",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_11_23",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Consequences of falling employment",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_23",
+            "question_text": "What is most likely to rise when the level of employment falls in a high-income economy?",
+            "images": [
+              "images/questions25/EC_S25_11_23.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_23A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.6 Employment and unemployment",
+              "Consequences of falling employment",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      }
+    ],
+    "4.7 Inflation": [
+      {
+        "group_id": "EC_W21_13_21",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Consumer Prices Index",
+          "November 2021",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_13_21",
+            "question_text": "What is always indicated by an increase in the Consumer Prices Index?",
+            "images": [
+              "images/questions21/EC_W21_13_21.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_13_21A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 13,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.7 Inflation",
+              "Consumer Prices Index",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_12_16",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Deflation",
+          "November 2021",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_12_16",
+            "question_text": "An economy recorded a second month of deflation. What does this mean?",
+            "images": [
+              "images/questions21/EC_W21_12_16.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_12_16A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.7 Inflation",
+              "Deflation",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_12_17",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Demand-pull inflation",
+          "November 2021",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_12_17",
+            "question_text": "What is a cause of demand-pull inflation?",
+            "images": [
+              "images/questions21/EC_W21_12_17.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_12_17A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.7 Inflation",
+              "Demand-pull inflation",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_12_21",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Measurement of inflation",
+          "November 2021",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_12_21",
+            "question_text": "How is the rate of inflation measured?",
+            "images": [
+              "images/questions21/EC_W21_12_21.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_12_21A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.7 Inflation",
+              "Measurement of inflation",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_11_17",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Demand-pull inflation",
+          "November 2021",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_17",
+            "question_text": "An economy is operating with all resources fully employed. Which would be an outcome of a significant increase in government expenditure?",
+            "images": [
+              "images/questions21/EC_W21_11_17.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_17A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.7 Inflation",
+              "Demand-pull inflation",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_11_21",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Weighting in the Consumer Prices Index",
+          "November 2021",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_21",
+            "question_text": "Why is weighting used in the Consumer Prices Index?",
+            "images": [
+              "images/questions21/EC_W21_11_21.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_21A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.7 Inflation",
+              "Weighting in the Consumer Prices Index",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_13_24",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Causes of deflation",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_24",
+            "question_text": "What is likely to cause deflation?",
+            "images": [
+              "images/questions25/EC_S25_13_24.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_24A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.7 Inflation",
+              "Causes of deflation",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_12_21",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Demand-pull inflation",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_21",
+            "question_text": "An economy that is fully employed is forecast to have an increase in total demand. What is most likely to increase?",
+            "images": [
+              "images/questions25/EC_S25_12_21.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_21A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.7 Inflation",
+              "Demand-pull inflation",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_12_24",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Demand-pull and cost-push inflation",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_24",
+            "question_text": "Which changes are likely to lead to the biggest increase in inflation in country X?",
+            "images": [
+              "images/questions25/EC_S25_12_24.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_24A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.7 Inflation",
+              "Demand-pull and cost-push inflation",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_11_24",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "Calculating a consumer prices index",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_24",
+            "question_text": "A Consumer Prices Index (CPI) consists of four items. The table shows the percentage price change for each item over a period of a year and the weight of each item. Which price change will affect the level of the CPI most?",
+            "images": [
+              "images/questions25/EC_S25_11_24.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_24A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "hard",
+            "tags": [
+              "Multiple Choice",
+              "4. Government and the macroeconomy",
+              "4.7 Inflation",
+              "Calculating a consumer prices index",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      }
+    ],
+    "5.1 Living standards": [
+      {
+        "group_id": "EC_W21_11_26",
+        "tags": [
+          "Multiple Choice",
+          "5. Economic development",
+          "Indicators of living standards",
+          "November 2021",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_26",
+            "question_text": "The table shows statistics for four countries. Which country has the lowest standard of living?",
+            "images": [
+              "images/questions21/EC_W21_11_26.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_26A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "5. Economic development",
+              "5.1 Living standards",
+              "Indicators of living standards",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_12_25",
+        "tags": [
+          "Multiple Choice",
+          "5. Economic development",
+          "Limitations of GDP as a measure of living standards",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_25",
+            "question_text": "In rural areas in developing countries, farmers grow food for their own consumption. Why might this mean that the GDP is a weak measure of the standard of living in those countries?",
+            "images": [
+              "images/questions25/EC_S25_12_25.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_25A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "5. Economic development",
+              "5.1 Living standards",
+              "Limitations of GDP as a measure of living standards",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_11_25",
+        "tags": [
+          "Multiple Choice",
+          "5. Economic development",
+          "Components of the Human Development Index",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_25",
+            "question_text": "The table shows the Human Development Index (HDI) value for a country in two years. What would not explain the change in the HDI value?",
+            "images": [
+              "images/questions25/EC_S25_11_25.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_25A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "5. Economic development",
+              "5.1 Living standards",
+              "Components of the Human Development Index",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      }
+    ],
+    "5.2 Poverty": [
+      {
+        "group_id": "EC_W21_13_24",
+        "tags": [
+          "Multiple Choice",
+          "5. Economic development",
+          "Policies to reduce poverty",
+          "November 2021",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_13_24",
+            "question_text": "What could reduce poverty?",
+            "images": [
+              "images/questions21/EC_W21_13_24.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_13_24A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 13,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "5. Economic development",
+              "5.2 Poverty",
+              "Policies to reduce poverty",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_12_24",
+        "tags": [
+          "Multiple Choice",
+          "5. Economic development",
+          "Relative poverty",
+          "November 2021",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_12_24",
+            "question_text": "Poverty in households may be defined in relative terms. What indicates relative poverty?",
+            "images": [
+              "images/questions21/EC_W21_12_24.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_12_24A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "5. Economic development",
+              "5.2 Poverty",
+              "Relative poverty",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_11_24",
+        "tags": [
+          "Multiple Choice",
+          "5. Economic development",
+          "Absolute poverty",
+          "November 2021",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_24",
+            "question_text": "What is a certain cause of absolute poverty?",
+            "images": [
+              "images/questions21/EC_W21_11_24.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_24A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "5. Economic development",
+              "5.2 Poverty",
+              "Absolute poverty",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_13_25",
+        "tags": [
+          "Multiple Choice",
+          "5. Economic development",
+          "Education and poverty reduction",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_25",
+            "question_text": "What is the most likely reason that an improved standard of education will alleviate poverty?",
+            "images": [
+              "images/questions25/EC_S25_13_25.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_25A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "5. Economic development",
+              "5.2 Poverty",
+              "Education and poverty reduction",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      }
+    ],
+    "5.3 Population": [
+      {
+        "group_id": "EC_W21_13_25",
+        "tags": [
+          "Multiple Choice",
+          "5. Economic development",
+          "Causes of population decline",
+          "November 2021",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_13_25",
+            "question_text": "The table shows information about four countries. Which country is most likely to have a falling population?",
+            "images": [
+              "images/questions21/EC_W21_13_25.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_13_25A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 13,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "5. Economic development",
+              "5.3 Population",
+              "Causes of population decline",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_12_25",
+        "tags": [
+          "Multiple Choice",
+          "5. Economic development",
+          "Effects of net emigration",
+          "November 2021",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_12_25",
+            "question_text": "What is the effect on an economy of net emigration of people aged 20–40?",
+            "images": [
+              "images/questions21/EC_W21_12_25.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_12_25A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "5. Economic development",
+              "5.3 Population",
+              "Effects of net emigration",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_11_25",
+        "tags": [
+          "Multiple Choice",
+          "5. Economic development",
+          "Population growth and net migration",
+          "November 2021",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_25",
+            "question_text": "The birth rate in a country is higher than the death rate. What might prevent the country’s population from rising?",
+            "images": [
+              "images/questions21/EC_W21_11_25.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_25A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "5. Economic development",
+              "5.3 Population",
+              "Population growth and net migration",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_13_26",
+        "tags": [
+          "Multiple Choice",
+          "5. Economic development",
+          "Causes of population change",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_26",
+            "question_text": "What will increase a country’s population, all other things being equal?",
+            "images": [
+              "images/questions25/EC_S25_13_26.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_26A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "5. Economic development",
+              "5.3 Population",
+              "Causes of population change",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_12_26",
+        "tags": [
+          "Multiple Choice",
+          "5. Economic development",
+          "Economic effects of an ageing population",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_26",
+            "question_text": "Japan’s population has an increasing proportion of elderly people. What is the likely impact of this on the Japanese economy?",
+            "images": [
+              "images/questions25/EC_S25_12_26.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_26A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "5. Economic development",
+              "5.3 Population",
+              "Economic effects of an ageing population",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_11_26",
+        "tags": [
+          "Multiple Choice",
+          "5. Economic development",
+          "Natural population growth",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_26",
+            "question_text": "Which combination of statistics is used to calculate the natural population growth of a country?",
+            "images": [
+              "images/questions25/EC_S25_11_26.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_26A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "5. Economic development",
+              "5.3 Population",
+              "Natural population growth",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      }
+    ],
+    "5.4 Differences in economic development between countries": [],
+    "6.1 Specialisation and free trade": [
+      {
+        "group_id": "EC_W21_13_27",
+        "tags": [
+          "Multiple Choice",
+          "6. International trade and globalisation",
+          "Disadvantages of specialisation",
+          "November 2021",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_13_27",
+            "question_text": "Malaysia and Indonesia specialise in the production of palm oil. What is a disadvantage of specialisation?",
+            "images": [
+              "images/questions21/EC_W21_13_27.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_13_27A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 13,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "6. International trade and globalisation",
+              "6.1 Specialisation and free trade",
+              "Disadvantages of specialisation",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_12_27",
+        "tags": [
+          "Multiple Choice",
+          "6. International trade and globalisation",
+          "Disadvantages of specialisation",
+          "November 2021",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_12_27",
+            "question_text": "A country specialises in the production of steel, toys and textiles. What is a disadvantage of specialisation for the country’s workers?",
+            "images": [
+              "images/questions21/EC_W21_12_27.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_12_27A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "6. International trade and globalisation",
+              "6.1 Specialisation and free trade",
+              "Disadvantages of specialisation",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_11_27",
+        "tags": [
+          "Multiple Choice",
+          "6. International trade and globalisation",
+          "Specialisation and economic growth",
+          "November 2021",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_27",
+            "question_text": "Why can specialisation cause economic growth?",
+            "images": [
+              "images/questions21/EC_W21_11_27.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_27A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "6. International trade and globalisation",
+              "6.1 Specialisation and free trade",
+              "Specialisation and economic growth",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_13_27",
+        "tags": [
+          "Multiple Choice",
+          "6. International trade and globalisation",
+          "Benefits of specialisation",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_27",
+            "question_text": "Country Y decides to specialise in the domestic mining of rare metals required in the production of electric-car batteries. What is a likely benefit of this for country Y?",
+            "images": [
+              "images/questions25/EC_S25_13_27.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_27A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "6. International trade and globalisation",
+              "6.1 Specialisation and free trade",
+              "Benefits of specialisation",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_11_27",
+        "tags": [
+          "Multiple Choice",
+          "6. International trade and globalisation",
+          "Increasing specialisation",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_27",
+            "question_text": "What will increase the level of specialisation in an economy?",
+            "images": [
+              "images/questions25/EC_S25_11_27.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_27A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "6. International trade and globalisation",
+              "6.1 Specialisation and free trade",
+              "Increasing specialisation",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      }
+    ],
+    "6.2 Globalisation and trade restrictions": [
+      {
+        "group_id": "EC_W21_13_29",
+        "tags": [
+          "Multiple Choice",
+          "6. International trade and globalisation",
+          "Reasons for trade protection",
+          "November 2021",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_13_29",
+            "question_text": "What is a reason for trade protection?",
+            "images": [
+              "images/questions21/EC_W21_13_29.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_13_29A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 13,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "6. International trade and globalisation",
+              "6.2 Globalisation and trade restrictions",
+              "Reasons for trade protection",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_12_29",
+        "tags": [
+          "Multiple Choice",
+          "6. International trade and globalisation",
+          "Effects of tariffs",
+          "November 2021",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_12_29",
+            "question_text": "The US imposed tariffs on cars and motorcycles from Germany. What is the effect of these tariffs?",
+            "images": [
+              "images/questions21/EC_W21_12_29.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_12_29A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "6. International trade and globalisation",
+              "6.2 Globalisation and trade restrictions",
+              "Effects of tariffs",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_W21_11_29",
+        "tags": [
+          "Multiple Choice",
+          "6. International trade and globalisation",
+          "Multinational companies",
+          "November 2021",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_29",
+            "question_text": "Why do some governments limit the operations of multinational companies within their domestic economy?",
+            "images": [
+              "images/questions21/EC_W21_11_29.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_29A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "6. International trade and globalisation",
+              "6.2 Globalisation and trade restrictions",
+              "Multinational companies",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_13_28",
+        "tags": [
+          "Multiple Choice",
+          "6. International trade and globalisation",
+          "Effects of tariffs",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_28",
+            "question_text": "The UK government increases the price of steel imported from Germany by increasing an existing tariff. Assuming steel has price-inelastic demand, what would be the effect on the revenues of German steel producers and the UK government?",
+            "images": [
+              "images/questions25/EC_S25_13_28.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_28A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "hard",
+            "tags": [
+              "Multiple Choice",
+              "6. International trade and globalisation",
+              "6.2 Globalisation and trade restrictions",
+              "Effects of tariffs",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_12_28",
+        "tags": [
+          "Multiple Choice",
+          "6. International trade and globalisation",
+          "Costs and benefits of multinational companies",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_28",
+            "question_text": "Mining by multinational companies (MNCs) has both costs and benefits for the host nation. Which activity is least likely to offer a benefit to the host nation?",
+            "images": [
+              "images/questions25/EC_S25_12_28.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_28A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "6. International trade and globalisation",
+              "6.2 Globalisation and trade restrictions",
+              "Costs and benefits of multinational companies",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_11_28",
+        "tags": [
+          "Multiple Choice",
+          "6. International trade and globalisation",
+          "Dumping",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_28",
+            "question_text": "What might an economist consider to be meant by the term dumping?",
+            "images": [
+              "images/questions25/EC_S25_11_28.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_28A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "6. International trade and globalisation",
+              "6.2 Globalisation and trade restrictions",
+              "Dumping",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      }
+    ],
+    "6.3 Foreign exchange rates": [
+      {
+        "group_id": "EC_W21_11_30",
+        "tags": [
+          "Multiple Choice",
+          "6. International trade and globalisation",
+          "Effects of currency depreciation",
+          "November 2021",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_30",
+            "question_text": "What is an immediate effect for a country of a fall in its foreign exchange rate?",
+            "images": [
+              "images/questions21/EC_W21_11_30.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_30A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "6. International trade and globalisation",
+              "6.3 Foreign exchange rates",
+              "Effects of currency depreciation",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_13_29",
+        "tags": [
+          "Multiple Choice",
+          "6. International trade and globalisation",
+          "Effects of exchange rate depreciation",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_29",
+            "question_text": "The table shows the value of the UK pound (£) against the US dollar ($) in June and September. What will be the likely consequence for the UK economy in the short run of the change in the exchange rate?",
+            "images": [
+              "images/questions25/EC_S25_13_29.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_29A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "6. International trade and globalisation",
+              "6.3 Foreign exchange rates",
+              "Effects of exchange rate depreciation",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_12_27",
+        "tags": [
+          "Multiple Choice",
+          "6. International trade and globalisation",
+          "Calculating prices using exchange rates",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_27",
+            "question_text": "An Argentine product initially sells in the US for $50 when the exchange rate between the two countries is 5 pesos to 1 dollar ($). The exchange rate changes to 10 pesos to 1 dollar and the price of the product remains unchanged in Argentina. What will be the new price of the product in the US?",
+            "images": [
+              "images/questions25/EC_S25_12_27.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_27A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "6. International trade and globalisation",
+              "6.3 Foreign exchange rates",
+              "Calculating prices using exchange rates",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_12_29",
+        "tags": [
+          "Multiple Choice",
+          "6. International trade and globalisation",
+          "Using exchange rates for price comparisons",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_29",
+            "question_text": "The table shows the retail price at which the same book can be bought in four countries. What additional information is required to make a meaningful comparison of the price of the book between the countries?",
+            "images": [
+              "images/questions25/EC_S25_12_29.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_29A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "easy",
+            "tags": [
+              "Multiple Choice",
+              "6. International trade and globalisation",
+              "6.3 Foreign exchange rates",
+              "Using exchange rates for price comparisons",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_11_29",
+        "tags": [
+          "Multiple Choice",
+          "6. International trade and globalisation",
+          "Central bank intervention in the foreign exchange market",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_29",
+            "question_text": "In the diagram, D is the demand curve for the Chinese yuan and S is the supply curve of the Chinese yuan. The Chinese central bank wishes to set the price of the yuan at P1. Which action would it have to take?",
+            "images": [
+              "images/questions25/EC_S25_11_29.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_29A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "hard",
+            "tags": [
+              "Multiple Choice",
+              "6. International trade and globalisation",
+              "6.3 Foreign exchange rates",
+              "Central bank intervention in the foreign exchange market",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      }
+    ],
+    "6.4 Current account of the balance of payments": [
+      {
+        "group_id": "EC_W21_11_28",
+        "tags": [
+          "Multiple Choice",
+          "6. International trade and globalisation",
+          "Trade balance",
+          "November 2021",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_W21_11_28",
+            "question_text": "The diagram shows China’s trade with Brazil for two years. What happened to China’s trade balance with Brazil between year 1 and year 2?",
+            "images": [
+              "images/questions21/EC_W21_11_28.png"
+            ],
+            "answer_images": [
+              "images/answers21/EC_W21_11_28A.png"
+            ],
+            "points": 1,
+            "paper": "November 2021",
+            "component": 11,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "6. International trade and globalisation",
+              "6.4 Current account of the balance of payments",
+              "Trade balance",
+              "IGCSE",
+              "Answer D"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_13_30",
+        "tags": [
+          "Multiple Choice",
+          "6. International trade and globalisation",
+          "Calculating the current account balance",
+          "Summer 2025",
+          "Paper 13",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_13_30",
+            "question_text": "The table shows a selection of economic data for a country. What is the current account balance of the balance of payments of this country?",
+            "images": [
+              "images/questions25/EC_S25_13_30.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_13_30A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 13,
+            "difficulty": "hard",
+            "tags": [
+              "Multiple Choice",
+              "6. International trade and globalisation",
+              "6.4 Current account of the balance of payments",
+              "Calculating the current account balance",
+              "IGCSE",
+              "Answer A"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_12_30",
+        "tags": [
+          "Multiple Choice",
+          "6. International trade and globalisation",
+          "Consequences of a current account surplus",
+          "Summer 2025",
+          "Paper 12",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_12_30",
+            "question_text": "What is a consequence of a surplus on the current account of the balance of payments?",
+            "images": [
+              "images/questions25/EC_S25_12_30.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_12_30A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 12,
+            "difficulty": "medium",
+            "tags": [
+              "Multiple Choice",
+              "6. International trade and globalisation",
+              "6.4 Current account of the balance of payments",
+              "Consequences of a current account surplus",
+              "IGCSE",
+              "Answer B"
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "EC_S25_11_30",
+        "tags": [
+          "Multiple Choice",
+          "6. International trade and globalisation",
+          "Calculating net secondary income",
+          "Summer 2025",
+          "Paper 11",
+          "IGCSE"
+        ],
+        "questions": [
+          {
+            "question_id": "EC_S25_11_30",
+            "question_text": "The table shows the values of the items in a country’s current account in two years. How did the value of net secondary income change between year 1 and year 2?",
+            "images": [
+              "images/questions25/EC_S25_11_30.png"
+            ],
+            "answer_images": [
+              "images/answers25/EC_S25_11_30A.png"
+            ],
+            "points": 1,
+            "paper": "Summer 2025",
+            "component": 11,
+            "difficulty": "hard",
+            "tags": [
+              "Multiple Choice",
+              "6. International trade and globalisation",
+              "6.4 Current account of the balance of payments",
+              "Calculating net secondary income",
+              "IGCSE",
+              "Answer C"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

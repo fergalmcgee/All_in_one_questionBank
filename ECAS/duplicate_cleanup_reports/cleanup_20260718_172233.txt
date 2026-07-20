@@ -1,0 +1,15 @@
+Question Bank Importer v1.3 — Duplicate cleanup
+Master: /Users/fergal.mcgee/Documents/Projects/QuestionBankTest/ECAS/ASQuestions.json
+Backup: /Users/fergal.mcgee/Documents/Projects/QuestionBankTest/ECAS/backups/ASQuestions_20260718_172233_before_duplicate_cleanup.json
+Questions removed: 9
+Empty groups removed: 9
+
+REMOVED EC_S25_11_15 | 4.2 Introduction to the circular flow of income | EC_S25_11_15 | What is an example of a transfer payment?
+REMOVED EC_W23_13_22 | 4.1 National income statistics | EC_W23_13_22 | What is not included in the measurement of national income?
+REMOVED EC_W22_12_19 | 3.3 Addressing income and wealth inequality | EC_W22_12_19 | What defines a progressive tax?
+REMOVED EC_W21_13_13 | 2.2 Price elasticity, income elasticity and cross elasticity of demand | EC_W21_13_13 | The cross-elasticity of demand of good S with respect to the price of good P is +1.5. The cross-elasticity of demand of good S with respect to the price of good R is -1.5. The cros
+REMOVED EC_W25_11_04 | 1.6 Classification of goods and services | EC_W25_11_04 | What is an example of a public good?
+REMOVED EC_W22_12_01 | 1.4 Resource allocation in different economic systems | EC_W22_12_01 | What is a function of money?
+REMOVED EC_W21_13_04 | 1.2 Economic methodology | EC_W21_13_04 | Which statement is a positive statement?
+REMOVED EC_S21_13_02 | 1.2 Economic methodology | EC_S21_13_02 | Which statement is a normative statement?
+REMOVED EC_W25_12_01 | 1.2 Economic methodology | EC_W25_12_01 | What is an example of a normative statement?

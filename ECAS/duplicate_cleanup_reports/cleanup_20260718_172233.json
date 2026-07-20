@@ -1,0 +1,273 @@
+{
+  "application": "Question Bank Importer",
+  "application_version": "1.3",
+  "created_at": "2026-07-18T17:22:33",
+  "master_path": "/Users/fergal.mcgee/Documents/Projects/QuestionBankTest/ECAS/ASQuestions.json",
+  "backup_path": "/Users/fergal.mcgee/Documents/Projects/QuestionBankTest/ECAS/backups/ASQuestions_20260718_172233_before_duplicate_cleanup.json",
+  "removed_count": 9,
+  "empty_groups_removed": [
+    {
+      "topic": "1.2 Economic methodology",
+      "group_id": "EC_W21_13_04"
+    },
+    {
+      "topic": "1.2 Economic methodology",
+      "group_id": "EC_S21_13_02"
+    },
+    {
+      "topic": "1.2 Economic methodology",
+      "group_id": "EC_W25_12_01"
+    },
+    {
+      "topic": "1.4 Resource allocation in different economic systems",
+      "group_id": "EC_W22_12_01"
+    },
+    {
+      "topic": "1.6 Classification of goods and services",
+      "group_id": "EC_W25_11_04"
+    },
+    {
+      "topic": "2.2 Price elasticity, income elasticity and cross elasticity of demand",
+      "group_id": "EC_W21_13_13"
+    },
+    {
+      "topic": "3.3 Addressing income and wealth inequality",
+      "group_id": "EC_W22_12_19"
+    },
+    {
+      "topic": "4.1 National income statistics",
+      "group_id": "EC_W23_13_22"
+    },
+    {
+      "topic": "4.2 Introduction to the circular flow of income",
+      "group_id": "EC_S25_11_15"
+    }
+  ],
+  "removed_questions": [
+    {
+      "topic": "4.2 Introduction to the circular flow of income",
+      "group_id": "EC_S25_11_15",
+      "question": {
+        "question_id": "EC_S25_11_15",
+        "question_text": "What is an example of a transfer payment?",
+        "images": [
+          "images/questions25/EC_S25_11_15.png"
+        ],
+        "answer_images": [
+          "images/answers25/EC_S25_11_15A.png"
+        ],
+        "points": 1,
+        "paper": "June 2025",
+        "component": 11,
+        "difficulty": "easy",
+        "tags": [
+          "Multiple Choice",
+          "4. The macroeconomy",
+          "4.2 Introduction to the circular flow of income",
+          "Transfer payments",
+          "Answer D"
+        ]
+      }
+    },
+    {
+      "topic": "4.1 National income statistics",
+      "group_id": "EC_W23_13_22",
+      "question": {
+        "question_id": "EC_W23_13_22",
+        "question_text": "What is not included in the measurement of national income?",
+        "images": [
+          "images/questions23/EC_W23_13_22.png"
+        ],
+        "answer_images": [
+          "images/answers23/EC_W23_13_22A.png"
+        ],
+        "points": 1,
+        "paper": "October/November 2023",
+        "component": 13,
+        "difficulty": "easy",
+        "tags": [
+          "Multiple Choice",
+          "4. The macroeconomy",
+          "4.1 National income statistics",
+          "Measurement of national income",
+          "Answer D"
+        ]
+      }
+    },
+    {
+      "topic": "3.3 Addressing income and wealth inequality",
+      "group_id": "EC_W22_12_19",
+      "question": {
+        "question_id": "EC_W22_12_19",
+        "question_text": "What defines a progressive tax?",
+        "images": [
+          "images/questions22/EC_W22_12_19.png"
+        ],
+        "answer_images": [
+          "images/answers22/EC_W22_12_19A.png"
+        ],
+        "points": 1,
+        "paper": "November 2022",
+        "component": 12,
+        "difficulty": "easy",
+        "tags": [
+          "Multiple Choice",
+          "3. Government microeconomic intervention",
+          "3.3 Addressing income and wealth inequality",
+          "Progressive taxation",
+          "Answer B"
+        ]
+      }
+    },
+    {
+      "topic": "2.2 Price elasticity, income elasticity and cross elasticity of demand",
+      "group_id": "EC_W21_13_13",
+      "question": {
+        "question_id": "EC_W21_13_13",
+        "question_text": "The cross-elasticity of demand of good S with respect to the price of good P is +1.5. The cross-elasticity of demand of good S with respect to the price of good R is -1.5. The cross-elasticity of demand of good P with respect to the price of good R is -1.5. What can be concluded about goods P, R and S?",
+        "images": [
+          "images/questions21/EC_W21_13_13.png"
+        ],
+        "answer_images": [
+          "images/answers21/EC_W21_13_13A.png"
+        ],
+        "points": 1,
+        "paper": "November 2021",
+        "component": 13,
+        "difficulty": "hard",
+        "tags": [
+          "Multiple Choice",
+          "2. The price system and the microeconomy",
+          "2.2 Price elasticity, income elasticity and cross elasticity of demand",
+          "Cross-elasticity and relationships between goods",
+          "Answer C"
+        ]
+      }
+    },
+    {
+      "topic": "1.6 Classification of goods and services",
+      "group_id": "EC_W25_11_04",
+      "question": {
+        "question_id": "EC_W25_11_04",
+        "question_text": "What is an example of a public good?",
+        "images": [
+          "images/questions25/EC_W25_11_04.png"
+        ],
+        "answer_images": [
+          "images/answers25/EC_W25_11_04A.png"
+        ],
+        "points": 1,
+        "paper": "November 2025",
+        "component": 11,
+        "difficulty": "easy",
+        "tags": [
+          "Multiple Choice",
+          "1. Basic economic ideas and resource allocation",
+          "1.6 Classification of goods and services",
+          "Public goods",
+          "Answer D"
+        ]
+      }
+    },
+    {
+      "topic": "1.4 Resource allocation in different economic systems",
+      "group_id": "EC_W22_12_01",
+      "question": {
+        "question_id": "EC_W22_12_01",
+        "question_text": "What is a function of money?",
+        "images": [
+          "images/questions22/EC_W22_12_01.png"
+        ],
+        "answer_images": [
+          "images/answers22/EC_W22_12_01A.png"
+        ],
+        "points": 1,
+        "paper": "November 2022",
+        "component": 12,
+        "difficulty": "easy",
+        "tags": [
+          "Multiple Choice",
+          "1. Basic economic ideas and resource allocation",
+          "1.4 Resource allocation in different economic systems",
+          "Functions of money",
+          "Answer A"
+        ]
+      }
+    },
+    {
+      "topic": "1.2 Economic methodology",
+      "group_id": "EC_W21_13_04",
+      "question": {
+        "question_id": "EC_W21_13_04",
+        "question_text": "Which statement is a positive statement?",
+        "images": [
+          "images/questions21/EC_W21_13_04.png"
+        ],
+        "answer_images": [
+          "images/answers21/EC_W21_13_04A.png"
+        ],
+        "points": 1,
+        "paper": "November 2021",
+        "component": 13,
+        "difficulty": "easy",
+        "tags": [
+          "Multiple Choice",
+          "1. Basic economic ideas and resource allocation",
+          "1.2 Economic methodology",
+          "Positive economic statements",
+          "Answer B"
+        ]
+      }
+    },
+    {
+      "topic": "1.2 Economic methodology",
+      "group_id": "EC_S21_13_02",
+      "question": {
+        "question_id": "EC_S21_13_02",
+        "question_text": "Which statement is a normative statement?",
+        "images": [
+          "images/questions21/EC_S21_13_02.png"
+        ],
+        "answer_images": [
+          "images/answers21/EC_S21_13_02A.png"
+        ],
+        "points": 1,
+        "paper": "June 2021",
+        "component": 13,
+        "difficulty": "easy",
+        "tags": [
+          "Multiple Choice",
+          "1. Basic economic ideas and resource allocation",
+          "1.2 Economic methodology",
+          "Normative economic statements",
+          "Answer D"
+        ]
+      }
+    },
+    {
+      "topic": "1.2 Economic methodology",
+      "group_id": "EC_W25_12_01",
+      "question": {
+        "question_id": "EC_W25_12_01",
+        "question_text": "What is an example of a normative statement?",
+        "images": [
+          "images/questions25/EC_W25_12_01.png"
+        ],
+        "answer_images": [
+          "images/answers25/EC_W25_12_01A.png"
+        ],
+        "points": 1,
+        "paper": "November 2025",
+        "component": 12,
+        "difficulty": "easy",
+        "tags": [
+          "Multiple Choice",
+          "1. Basic economic ideas and resource allocation",
+          "1.2 Economic methodology",
+          "Positive and normative statements",
+          "Answer C"
+        ]
+      }
+    }
+  ]
+}

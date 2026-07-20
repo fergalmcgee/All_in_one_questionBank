@@ -1,0 +1,1701 @@
+{
+  "report_version": 1,
+  "application": "Question Bank Importer",
+  "application_version": "1.0",
+  "created_at": "2026-07-15T06:26:57",
+  "master_path": "/Users/fergal.mcgee/Documents/Projects/QuestionBankTest/ECAS/ASQuestions.json",
+  "import_paths": [
+    "/Users/fergal.mcgee/Downloads/ASQuestions_S22_11.json",
+    "/Users/fergal.mcgee/Downloads/ASQuestions_S22_12.json",
+    "/Users/fergal.mcgee/Downloads/ASQuestions_S22_13.json",
+    "/Users/fergal.mcgee/Downloads/ASQuestions_W22_11.json",
+    "/Users/fergal.mcgee/Downloads/ASQuestions_W22_12.json",
+    "/Users/fergal.mcgee/Downloads/ASQuestions_W22_13.json"
+  ],
+  "master_subject": "Economics",
+  "master_hash_before": "7a5784715e21b193cbb81346d465ce69a9227c85df37ebc5e93667dc20286539",
+  "master_hash_after": "461c6f7d0fbcd4c8f2d99f1cc3503ae252b7440aad6a963733ec2e0d455e93e4",
+  "backup_path": "/Users/fergal.mcgee/Documents/Projects/QuestionBankTest/ECAS/backups/ASQuestions_20260715_062657.json",
+  "options": {
+    "allow_new_topics": false,
+    "validate_image_files": false,
+    "project_root": "/Users/fergal.mcgee/Documents/Projects/QuestionBankTest/ECAS",
+    "require_all_question_fields": true,
+    "create_reports": true,
+    "sort_new_groups": false
+  },
+  "stats": {
+    "master_groups_before": 718,
+    "master_questions_before": 718,
+    "groups_after": 898,
+    "questions_after": 898,
+    "groups_added": 180,
+    "questions_added": 180,
+    "groups_skipped_identical": 0,
+    "groups_blocked": 0,
+    "errors": 0,
+    "warnings": 0
+  },
+  "topic_resolution": {
+    "1.5 Production possibility curves": "1.5 Production possibility curves",
+    "1.2 Economic methodology": "1.2 Economic methodology",
+    "1.1 Scarcity, choice and opportunity cost": "1.1 Scarcity, choice and opportunity cost",
+    "1.4 Resource allocation in different economic systems": "1.4 Resource allocation in different economic systems",
+    "2.2 Price elasticity, income elasticity and cross elasticity of demand": "2.2 Price elasticity, income elasticity and cross elasticity of demand",
+    "2.5 Consumer and producer surplus": "2.5 Consumer and producer surplus",
+    "2.4 Interaction of demand and supply": "2.4 Interaction of demand and supply",
+    "2.1 Demand and supply curves": "2.1 Demand and supply curves",
+    "2.3 Price elasticity of supply": "2.3 Price elasticity of supply",
+    "3.2 Methods and effects of government intervention in markets": "3.2 Methods and effects of government intervention in markets",
+    "3.3 Addressing income and wealth inequality": "3.3 Addressing income and wealth inequality",
+    "6.4 Exchange rates": "6.4 Exchange rates",
+    "4.4 Economic growth": "4.4 Economic growth",
+    "6.2 Protectionism": "6.2 Protectionism",
+    "4.3 Aggregate Demand and Aggregate Supply analysis": "4.3 Aggregate Demand and Aggregate Supply analysis",
+    "6.1 The reasons for international trade": "6.1 The reasons for international trade",
+    "6.3 Current account of the balance of payments": "6.3 Current account of the balance of payments",
+    "5.2 Fiscal policy": "5.2 Fiscal policy",
+    "5.3 Monetary policy": "5.3 Monetary policy",
+    "6.5 Policies to correct imbalances in the current account of the balance of payments": "6.5 Policies to correct imbalances in the current account of the balance of payments",
+    "3.1 Reasons for government intervention in markets": "3.1 Reasons for government intervention in markets",
+    "4.6 Price stability": "4.6 Price stability",
+    "1.3 Factors of production": "1.3 Factors of production",
+    "4.1 National income statistics": "4.1 National income statistics",
+    "5.4 Supply-side policy": "5.4 Supply-side policy",
+    "1.6 Classification of goods and services": "1.6 Classification of goods and services",
+    "5.1 Government macroeconomic policy objectives": "5.1 Government macroeconomic policy objectives"
+  },
+  "unmatched_topics": [],
+  "source_hashes": {
+    "/Users/fergal.mcgee/Documents/Projects/QuestionBankTest/ECAS/ASQuestions.json": "7a5784715e21b193cbb81346d465ce69a9227c85df37ebc5e93667dc20286539",
+    "/Users/fergal.mcgee/Downloads/ASQuestions_S22_11.json": "91a0189ab836dda57216b98462070e5a7958c935ad0ce41d186208226f2b613f",
+    "/Users/fergal.mcgee/Downloads/ASQuestions_S22_12.json": "be576e6dbec02f1bbfc4eb4a4df89f1a9c8ebe94d66574cf9727e5b81fff9a76",
+    "/Users/fergal.mcgee/Downloads/ASQuestions_S22_13.json": "1a1e01068f78ee43de04dc7b4bc30fa6b807cf28e626a6c447b93968e697c6fd",
+    "/Users/fergal.mcgee/Downloads/ASQuestions_W22_11.json": "9022d5728427c6e828a5a8eebbf7d21d4a7b5f12a5218adb996c1e7d7b44f7db",
+    "/Users/fergal.mcgee/Downloads/ASQuestions_W22_12.json": "cc55afa409ad1b02fafc260d1544b43a2205d1a84bdb281816236ef0dbede296",
+    "/Users/fergal.mcgee/Downloads/ASQuestions_W22_13.json": "c5eeafbc43509fe4b9936aa840b0540af93dcfde0bdf814fe010ee54fa654a9c"
+  },
+  "actions": [
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "1.5 Production possibility curves",
+      "target_topic": "1.5 Production possibility curves",
+      "group_id": "EC_S22_11_01",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "1.2 Economic methodology",
+      "target_topic": "1.2 Economic methodology",
+      "group_id": "EC_S22_11_02",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "1.1 Scarcity, choice and opportunity cost",
+      "target_topic": "1.1 Scarcity, choice and opportunity cost",
+      "group_id": "EC_S22_11_03",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "1.4 Resource allocation in different economic systems",
+      "target_topic": "1.4 Resource allocation in different economic systems",
+      "group_id": "EC_S22_11_04",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "1.4 Resource allocation in different economic systems",
+      "target_topic": "1.4 Resource allocation in different economic systems",
+      "group_id": "EC_S22_11_16",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "2.2 Price elasticity, income elasticity and cross elasticity of demand",
+      "target_topic": "2.2 Price elasticity, income elasticity and cross elasticity of demand",
+      "group_id": "EC_S22_11_05",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "2.2 Price elasticity, income elasticity and cross elasticity of demand",
+      "target_topic": "2.2 Price elasticity, income elasticity and cross elasticity of demand",
+      "group_id": "EC_S22_11_13",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "2.5 Consumer and producer surplus",
+      "target_topic": "2.5 Consumer and producer surplus",
+      "group_id": "EC_S22_11_06",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "2.5 Consumer and producer surplus",
+      "target_topic": "2.5 Consumer and producer surplus",
+      "group_id": "EC_S22_11_10",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "2.4 Interaction of demand and supply",
+      "target_topic": "2.4 Interaction of demand and supply",
+      "group_id": "EC_S22_11_07",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "2.4 Interaction of demand and supply",
+      "target_topic": "2.4 Interaction of demand and supply",
+      "group_id": "EC_S22_11_11",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "2.4 Interaction of demand and supply",
+      "target_topic": "2.4 Interaction of demand and supply",
+      "group_id": "EC_S22_11_12",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "2.1 Demand and supply curves",
+      "target_topic": "2.1 Demand and supply curves",
+      "group_id": "EC_S22_11_08",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "2.3 Price elasticity of supply",
+      "target_topic": "2.3 Price elasticity of supply",
+      "group_id": "EC_S22_11_09",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "3.2 Methods and effects of government intervention in markets",
+      "target_topic": "3.2 Methods and effects of government intervention in markets",
+      "group_id": "EC_S22_11_14",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "3.2 Methods and effects of government intervention in markets",
+      "target_topic": "3.2 Methods and effects of government intervention in markets",
+      "group_id": "EC_S22_11_15",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "3.2 Methods and effects of government intervention in markets",
+      "target_topic": "3.2 Methods and effects of government intervention in markets",
+      "group_id": "EC_S22_11_17",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "3.3 Addressing income and wealth inequality",
+      "target_topic": "3.3 Addressing income and wealth inequality",
+      "group_id": "EC_S22_11_18",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "6.4 Exchange rates",
+      "target_topic": "6.4 Exchange rates",
+      "group_id": "EC_S22_11_19",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "6.4 Exchange rates",
+      "target_topic": "6.4 Exchange rates",
+      "group_id": "EC_S22_11_26",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "6.4 Exchange rates",
+      "target_topic": "6.4 Exchange rates",
+      "group_id": "EC_S22_11_27",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "4.4 Economic growth",
+      "target_topic": "4.4 Economic growth",
+      "group_id": "EC_S22_11_20",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "6.2 Protectionism",
+      "target_topic": "6.2 Protectionism",
+      "group_id": "EC_S22_11_21",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "6.2 Protectionism",
+      "target_topic": "6.2 Protectionism",
+      "group_id": "EC_S22_11_23",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "4.3 Aggregate Demand and Aggregate Supply analysis",
+      "target_topic": "4.3 Aggregate Demand and Aggregate Supply analysis",
+      "group_id": "EC_S22_11_22",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "6.1 The reasons for international trade",
+      "target_topic": "6.1 The reasons for international trade",
+      "group_id": "EC_S22_11_24",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "6.3 Current account of the balance of payments",
+      "target_topic": "6.3 Current account of the balance of payments",
+      "group_id": "EC_S22_11_25",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "5.2 Fiscal policy",
+      "target_topic": "5.2 Fiscal policy",
+      "group_id": "EC_S22_11_28",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "5.3 Monetary policy",
+      "target_topic": "5.3 Monetary policy",
+      "group_id": "EC_S22_11_29",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_11.json",
+      "source_topic": "6.5 Policies to correct imbalances in the current account of the balance of payments",
+      "target_topic": "6.5 Policies to correct imbalances in the current account of the balance of payments",
+      "group_id": "EC_S22_11_30",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "1.2 Economic methodology",
+      "target_topic": "1.2 Economic methodology",
+      "group_id": "EC_S22_12_01",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "1.4 Resource allocation in different economic systems",
+      "target_topic": "1.4 Resource allocation in different economic systems",
+      "group_id": "EC_S22_12_02",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "1.4 Resource allocation in different economic systems",
+      "target_topic": "1.4 Resource allocation in different economic systems",
+      "group_id": "EC_S22_12_04",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "1.5 Production possibility curves",
+      "target_topic": "1.5 Production possibility curves",
+      "group_id": "EC_S22_12_03",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "2.3 Price elasticity of supply",
+      "target_topic": "2.3 Price elasticity of supply",
+      "group_id": "EC_S22_12_05",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "2.5 Consumer and producer surplus",
+      "target_topic": "2.5 Consumer and producer surplus",
+      "group_id": "EC_S22_12_06",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "2.4 Interaction of demand and supply",
+      "target_topic": "2.4 Interaction of demand and supply",
+      "group_id": "EC_S22_12_07",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "2.4 Interaction of demand and supply",
+      "target_topic": "2.4 Interaction of demand and supply",
+      "group_id": "EC_S22_12_12",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "2.4 Interaction of demand and supply",
+      "target_topic": "2.4 Interaction of demand and supply",
+      "group_id": "EC_S22_12_13",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "2.1 Demand and supply curves",
+      "target_topic": "2.1 Demand and supply curves",
+      "group_id": "EC_S22_12_08",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "2.1 Demand and supply curves",
+      "target_topic": "2.1 Demand and supply curves",
+      "group_id": "EC_S22_12_11",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "2.2 Price elasticity, income elasticity and cross elasticity of demand",
+      "target_topic": "2.2 Price elasticity, income elasticity and cross elasticity of demand",
+      "group_id": "EC_S22_12_09",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "2.2 Price elasticity, income elasticity and cross elasticity of demand",
+      "target_topic": "2.2 Price elasticity, income elasticity and cross elasticity of demand",
+      "group_id": "EC_S22_12_10",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "3.3 Addressing income and wealth inequality",
+      "target_topic": "3.3 Addressing income and wealth inequality",
+      "group_id": "EC_S22_12_14",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "3.3 Addressing income and wealth inequality",
+      "target_topic": "3.3 Addressing income and wealth inequality",
+      "group_id": "EC_S22_12_17",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "3.2 Methods and effects of government intervention in markets",
+      "target_topic": "3.2 Methods and effects of government intervention in markets",
+      "group_id": "EC_S22_12_15",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "3.2 Methods and effects of government intervention in markets",
+      "target_topic": "3.2 Methods and effects of government intervention in markets",
+      "group_id": "EC_S22_12_16",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "3.1 Reasons for government intervention in markets",
+      "target_topic": "3.1 Reasons for government intervention in markets",
+      "group_id": "EC_S22_12_18",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "4.3 Aggregate Demand and Aggregate Supply analysis",
+      "target_topic": "4.3 Aggregate Demand and Aggregate Supply analysis",
+      "group_id": "EC_S22_12_19",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "4.3 Aggregate Demand and Aggregate Supply analysis",
+      "target_topic": "4.3 Aggregate Demand and Aggregate Supply analysis",
+      "group_id": "EC_S22_12_27",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "6.4 Exchange rates",
+      "target_topic": "6.4 Exchange rates",
+      "group_id": "EC_S22_12_20",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "6.4 Exchange rates",
+      "target_topic": "6.4 Exchange rates",
+      "group_id": "EC_S22_12_23",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "6.1 The reasons for international trade",
+      "target_topic": "6.1 The reasons for international trade",
+      "group_id": "EC_S22_12_21",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "4.6 Price stability",
+      "target_topic": "4.6 Price stability",
+      "group_id": "EC_S22_12_22",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "6.5 Policies to correct imbalances in the current account of the balance of payments",
+      "target_topic": "6.5 Policies to correct imbalances in the current account of the balance of payments",
+      "group_id": "EC_S22_12_24",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "6.5 Policies to correct imbalances in the current account of the balance of payments",
+      "target_topic": "6.5 Policies to correct imbalances in the current account of the balance of payments",
+      "group_id": "EC_S22_12_30",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "6.2 Protectionism",
+      "target_topic": "6.2 Protectionism",
+      "group_id": "EC_S22_12_25",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "6.2 Protectionism",
+      "target_topic": "6.2 Protectionism",
+      "group_id": "EC_S22_12_26",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "5.2 Fiscal policy",
+      "target_topic": "5.2 Fiscal policy",
+      "group_id": "EC_S22_12_28",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_12.json",
+      "source_topic": "5.2 Fiscal policy",
+      "target_topic": "5.2 Fiscal policy",
+      "group_id": "EC_S22_12_29",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "1.4 Resource allocation in different economic systems",
+      "target_topic": "1.4 Resource allocation in different economic systems",
+      "group_id": "EC_S22_13_01",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "1.4 Resource allocation in different economic systems",
+      "target_topic": "1.4 Resource allocation in different economic systems",
+      "group_id": "EC_S22_13_09",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "1.2 Economic methodology",
+      "target_topic": "1.2 Economic methodology",
+      "group_id": "EC_S22_13_02",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "1.1 Scarcity, choice and opportunity cost",
+      "target_topic": "1.1 Scarcity, choice and opportunity cost",
+      "group_id": "EC_S22_13_03",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "1.3 Factors of production",
+      "target_topic": "1.3 Factors of production",
+      "group_id": "EC_S22_13_04",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "2.4 Interaction of demand and supply",
+      "target_topic": "2.4 Interaction of demand and supply",
+      "group_id": "EC_S22_13_05",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "2.4 Interaction of demand and supply",
+      "target_topic": "2.4 Interaction of demand and supply",
+      "group_id": "EC_S22_13_08",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "2.4 Interaction of demand and supply",
+      "target_topic": "2.4 Interaction of demand and supply",
+      "group_id": "EC_S22_13_10",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "2.3 Price elasticity of supply",
+      "target_topic": "2.3 Price elasticity of supply",
+      "group_id": "EC_S22_13_06",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "2.1 Demand and supply curves",
+      "target_topic": "2.1 Demand and supply curves",
+      "group_id": "EC_S22_13_07",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "2.1 Demand and supply curves",
+      "target_topic": "2.1 Demand and supply curves",
+      "group_id": "EC_S22_13_12",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "2.5 Consumer and producer surplus",
+      "target_topic": "2.5 Consumer and producer surplus",
+      "group_id": "EC_S22_13_11",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "2.2 Price elasticity, income elasticity and cross elasticity of demand",
+      "target_topic": "2.2 Price elasticity, income elasticity and cross elasticity of demand",
+      "group_id": "EC_S22_13_13",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "3.2 Methods and effects of government intervention in markets",
+      "target_topic": "3.2 Methods and effects of government intervention in markets",
+      "group_id": "EC_S22_13_14",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "3.2 Methods and effects of government intervention in markets",
+      "target_topic": "3.2 Methods and effects of government intervention in markets",
+      "group_id": "EC_S22_13_17",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "3.2 Methods and effects of government intervention in markets",
+      "target_topic": "3.2 Methods and effects of government intervention in markets",
+      "group_id": "EC_S22_13_18",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "3.3 Addressing income and wealth inequality",
+      "target_topic": "3.3 Addressing income and wealth inequality",
+      "group_id": "EC_S22_13_15",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "3.3 Addressing income and wealth inequality",
+      "target_topic": "3.3 Addressing income and wealth inequality",
+      "group_id": "EC_S22_13_16",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "4.3 Aggregate Demand and Aggregate Supply analysis",
+      "target_topic": "4.3 Aggregate Demand and Aggregate Supply analysis",
+      "group_id": "EC_S22_13_19",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "4.3 Aggregate Demand and Aggregate Supply analysis",
+      "target_topic": "4.3 Aggregate Demand and Aggregate Supply analysis",
+      "group_id": "EC_S22_13_21",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "6.1 The reasons for international trade",
+      "target_topic": "6.1 The reasons for international trade",
+      "group_id": "EC_S22_13_20",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "6.3 Current account of the balance of payments",
+      "target_topic": "6.3 Current account of the balance of payments",
+      "group_id": "EC_S22_13_22",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "4.1 National income statistics",
+      "target_topic": "4.1 National income statistics",
+      "group_id": "EC_S22_13_23",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "6.4 Exchange rates",
+      "target_topic": "6.4 Exchange rates",
+      "group_id": "EC_S22_13_24",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "6.4 Exchange rates",
+      "target_topic": "6.4 Exchange rates",
+      "group_id": "EC_S22_13_27",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "4.6 Price stability",
+      "target_topic": "4.6 Price stability",
+      "group_id": "EC_S22_13_25",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "6.5 Policies to correct imbalances in the current account of the balance of payments",
+      "target_topic": "6.5 Policies to correct imbalances in the current account of the balance of payments",
+      "group_id": "EC_S22_13_26",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "6.5 Policies to correct imbalances in the current account of the balance of payments",
+      "target_topic": "6.5 Policies to correct imbalances in the current account of the balance of payments",
+      "group_id": "EC_S22_13_28",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "5.4 Supply-side policy",
+      "target_topic": "5.4 Supply-side policy",
+      "group_id": "EC_S22_13_29",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_S22_13.json",
+      "source_topic": "5.2 Fiscal policy",
+      "target_topic": "5.2 Fiscal policy",
+      "group_id": "EC_S22_13_30",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "1.4 Resource allocation in different economic systems",
+      "target_topic": "1.4 Resource allocation in different economic systems",
+      "group_id": "EC_W22_11_01",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "1.6 Classification of goods and services",
+      "target_topic": "1.6 Classification of goods and services",
+      "group_id": "EC_W22_11_02",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "1.2 Economic methodology",
+      "target_topic": "1.2 Economic methodology",
+      "group_id": "EC_W22_11_03",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "1.1 Scarcity, choice and opportunity cost",
+      "target_topic": "1.1 Scarcity, choice and opportunity cost",
+      "group_id": "EC_W22_11_04",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "2.1 Demand and supply curves",
+      "target_topic": "2.1 Demand and supply curves",
+      "group_id": "EC_W22_11_05",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "2.1 Demand and supply curves",
+      "target_topic": "2.1 Demand and supply curves",
+      "group_id": "EC_W22_11_06",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "2.1 Demand and supply curves",
+      "target_topic": "2.1 Demand and supply curves",
+      "group_id": "EC_W22_11_09",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "2.3 Price elasticity of supply",
+      "target_topic": "2.3 Price elasticity of supply",
+      "group_id": "EC_W22_11_07",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "2.3 Price elasticity of supply",
+      "target_topic": "2.3 Price elasticity of supply",
+      "group_id": "EC_W22_11_12",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "2.2 Price elasticity, income elasticity and cross elasticity of demand",
+      "target_topic": "2.2 Price elasticity, income elasticity and cross elasticity of demand",
+      "group_id": "EC_W22_11_08",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "2.4 Interaction of demand and supply",
+      "target_topic": "2.4 Interaction of demand and supply",
+      "group_id": "EC_W22_11_10",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "2.4 Interaction of demand and supply",
+      "target_topic": "2.4 Interaction of demand and supply",
+      "group_id": "EC_W22_11_13",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "2.5 Consumer and producer surplus",
+      "target_topic": "2.5 Consumer and producer surplus",
+      "group_id": "EC_W22_11_11",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "3.1 Reasons for government intervention in markets",
+      "target_topic": "3.1 Reasons for government intervention in markets",
+      "group_id": "EC_W22_11_14",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "3.2 Methods and effects of government intervention in markets",
+      "target_topic": "3.2 Methods and effects of government intervention in markets",
+      "group_id": "EC_W22_11_15",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "3.2 Methods and effects of government intervention in markets",
+      "target_topic": "3.2 Methods and effects of government intervention in markets",
+      "group_id": "EC_W22_11_16",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "3.2 Methods and effects of government intervention in markets",
+      "target_topic": "3.2 Methods and effects of government intervention in markets",
+      "group_id": "EC_W22_11_17",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "3.3 Addressing income and wealth inequality",
+      "target_topic": "3.3 Addressing income and wealth inequality",
+      "group_id": "EC_W22_11_18",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "4.6 Price stability",
+      "target_topic": "4.6 Price stability",
+      "group_id": "EC_W22_11_19",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "6.4 Exchange rates",
+      "target_topic": "6.4 Exchange rates",
+      "group_id": "EC_W22_11_20",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "6.4 Exchange rates",
+      "target_topic": "6.4 Exchange rates",
+      "group_id": "EC_W22_11_25",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "6.2 Protectionism",
+      "target_topic": "6.2 Protectionism",
+      "group_id": "EC_W22_11_21",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "4.3 Aggregate Demand and Aggregate Supply analysis",
+      "target_topic": "4.3 Aggregate Demand and Aggregate Supply analysis",
+      "group_id": "EC_W22_11_22",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "6.3 Current account of the balance of payments",
+      "target_topic": "6.3 Current account of the balance of payments",
+      "group_id": "EC_W22_11_23",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "6.3 Current account of the balance of payments",
+      "target_topic": "6.3 Current account of the balance of payments",
+      "group_id": "EC_W22_11_26",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "6.1 The reasons for international trade",
+      "target_topic": "6.1 The reasons for international trade",
+      "group_id": "EC_W22_11_24",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "6.5 Policies to correct imbalances in the current account of the balance of payments",
+      "target_topic": "6.5 Policies to correct imbalances in the current account of the balance of payments",
+      "group_id": "EC_W22_11_27",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "6.5 Policies to correct imbalances in the current account of the balance of payments",
+      "target_topic": "6.5 Policies to correct imbalances in the current account of the balance of payments",
+      "group_id": "EC_W22_11_29",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "5.4 Supply-side policy",
+      "target_topic": "5.4 Supply-side policy",
+      "group_id": "EC_W22_11_28",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_11.json",
+      "source_topic": "5.3 Monetary policy",
+      "target_topic": "5.3 Monetary policy",
+      "group_id": "EC_W22_11_30",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "1.4 Resource allocation in different economic systems",
+      "target_topic": "1.4 Resource allocation in different economic systems",
+      "group_id": "EC_W22_12_01",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "1.4 Resource allocation in different economic systems",
+      "target_topic": "1.4 Resource allocation in different economic systems",
+      "group_id": "EC_W22_12_02",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "1.4 Resource allocation in different economic systems",
+      "target_topic": "1.4 Resource allocation in different economic systems",
+      "group_id": "EC_W22_12_18",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "1.6 Classification of goods and services",
+      "target_topic": "1.6 Classification of goods and services",
+      "group_id": "EC_W22_12_03",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "1.2 Economic methodology",
+      "target_topic": "1.2 Economic methodology",
+      "group_id": "EC_W22_12_04",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "1.5 Production possibility curves",
+      "target_topic": "1.5 Production possibility curves",
+      "group_id": "EC_W22_12_05",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "2.2 Price elasticity, income elasticity and cross elasticity of demand",
+      "target_topic": "2.2 Price elasticity, income elasticity and cross elasticity of demand",
+      "group_id": "EC_W22_12_06",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "2.2 Price elasticity, income elasticity and cross elasticity of demand",
+      "target_topic": "2.2 Price elasticity, income elasticity and cross elasticity of demand",
+      "group_id": "EC_W22_12_14",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "2.3 Price elasticity of supply",
+      "target_topic": "2.3 Price elasticity of supply",
+      "group_id": "EC_W22_12_07",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "2.3 Price elasticity of supply",
+      "target_topic": "2.3 Price elasticity of supply",
+      "group_id": "EC_W22_12_09",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "2.3 Price elasticity of supply",
+      "target_topic": "2.3 Price elasticity of supply",
+      "group_id": "EC_W22_12_12",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "2.4 Interaction of demand and supply",
+      "target_topic": "2.4 Interaction of demand and supply",
+      "group_id": "EC_W22_12_08",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "2.5 Consumer and producer surplus",
+      "target_topic": "2.5 Consumer and producer surplus",
+      "group_id": "EC_W22_12_10",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "2.1 Demand and supply curves",
+      "target_topic": "2.1 Demand and supply curves",
+      "group_id": "EC_W22_12_11",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "2.1 Demand and supply curves",
+      "target_topic": "2.1 Demand and supply curves",
+      "group_id": "EC_W22_12_13",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "3.2 Methods and effects of government intervention in markets",
+      "target_topic": "3.2 Methods and effects of government intervention in markets",
+      "group_id": "EC_W22_12_15",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "3.2 Methods and effects of government intervention in markets",
+      "target_topic": "3.2 Methods and effects of government intervention in markets",
+      "group_id": "EC_W22_12_16",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "3.3 Addressing income and wealth inequality",
+      "target_topic": "3.3 Addressing income and wealth inequality",
+      "group_id": "EC_W22_12_17",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "3.3 Addressing income and wealth inequality",
+      "target_topic": "3.3 Addressing income and wealth inequality",
+      "group_id": "EC_W22_12_19",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "4.3 Aggregate Demand and Aggregate Supply analysis",
+      "target_topic": "4.3 Aggregate Demand and Aggregate Supply analysis",
+      "group_id": "EC_W22_12_20",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "4.6 Price stability",
+      "target_topic": "4.6 Price stability",
+      "group_id": "EC_W22_12_21",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "6.1 The reasons for international trade",
+      "target_topic": "6.1 The reasons for international trade",
+      "group_id": "EC_W22_12_22",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "6.1 The reasons for international trade",
+      "target_topic": "6.1 The reasons for international trade",
+      "group_id": "EC_W22_12_25",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "6.2 Protectionism",
+      "target_topic": "6.2 Protectionism",
+      "group_id": "EC_W22_12_23",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "6.2 Protectionism",
+      "target_topic": "6.2 Protectionism",
+      "group_id": "EC_W22_12_27",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "6.4 Exchange rates",
+      "target_topic": "6.4 Exchange rates",
+      "group_id": "EC_W22_12_24",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "6.4 Exchange rates",
+      "target_topic": "6.4 Exchange rates",
+      "group_id": "EC_W22_12_26",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "6.5 Policies to correct imbalances in the current account of the balance of payments",
+      "target_topic": "6.5 Policies to correct imbalances in the current account of the balance of payments",
+      "group_id": "EC_W22_12_28",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "5.2 Fiscal policy",
+      "target_topic": "5.2 Fiscal policy",
+      "group_id": "EC_W22_12_29",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_12.json",
+      "source_topic": "5.2 Fiscal policy",
+      "target_topic": "5.2 Fiscal policy",
+      "group_id": "EC_W22_12_30",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "1.3 Factors of production",
+      "target_topic": "1.3 Factors of production",
+      "group_id": "EC_W22_13_01",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "1.3 Factors of production",
+      "target_topic": "1.3 Factors of production",
+      "group_id": "EC_W22_13_03",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "1.4 Resource allocation in different economic systems",
+      "target_topic": "1.4 Resource allocation in different economic systems",
+      "group_id": "EC_W22_13_02",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "1.4 Resource allocation in different economic systems",
+      "target_topic": "1.4 Resource allocation in different economic systems",
+      "group_id": "EC_W22_13_17",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "1.5 Production possibility curves",
+      "target_topic": "1.5 Production possibility curves",
+      "group_id": "EC_W22_13_04",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "3.1 Reasons for government intervention in markets",
+      "target_topic": "3.1 Reasons for government intervention in markets",
+      "group_id": "EC_W22_13_05",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "2.5 Consumer and producer surplus",
+      "target_topic": "2.5 Consumer and producer surplus",
+      "group_id": "EC_W22_13_06",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "2.5 Consumer and producer surplus",
+      "target_topic": "2.5 Consumer and producer surplus",
+      "group_id": "EC_W22_13_07",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "2.2 Price elasticity, income elasticity and cross elasticity of demand",
+      "target_topic": "2.2 Price elasticity, income elasticity and cross elasticity of demand",
+      "group_id": "EC_W22_13_08",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "2.2 Price elasticity, income elasticity and cross elasticity of demand",
+      "target_topic": "2.2 Price elasticity, income elasticity and cross elasticity of demand",
+      "group_id": "EC_W22_13_12",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "2.3 Price elasticity of supply",
+      "target_topic": "2.3 Price elasticity of supply",
+      "group_id": "EC_W22_13_09",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "2.4 Interaction of demand and supply",
+      "target_topic": "2.4 Interaction of demand and supply",
+      "group_id": "EC_W22_13_10",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "2.4 Interaction of demand and supply",
+      "target_topic": "2.4 Interaction of demand and supply",
+      "group_id": "EC_W22_13_11",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "2.4 Interaction of demand and supply",
+      "target_topic": "2.4 Interaction of demand and supply",
+      "group_id": "EC_W22_13_13",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "2.4 Interaction of demand and supply",
+      "target_topic": "2.4 Interaction of demand and supply",
+      "group_id": "EC_W22_13_14",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "3.3 Addressing income and wealth inequality",
+      "target_topic": "3.3 Addressing income and wealth inequality",
+      "group_id": "EC_W22_13_15",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "3.2 Methods and effects of government intervention in markets",
+      "target_topic": "3.2 Methods and effects of government intervention in markets",
+      "group_id": "EC_W22_13_16",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "3.2 Methods and effects of government intervention in markets",
+      "target_topic": "3.2 Methods and effects of government intervention in markets",
+      "group_id": "EC_W22_13_18",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "3.2 Methods and effects of government intervention in markets",
+      "target_topic": "3.2 Methods and effects of government intervention in markets",
+      "group_id": "EC_W22_13_19",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "6.2 Protectionism",
+      "target_topic": "6.2 Protectionism",
+      "group_id": "EC_W22_13_20",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "4.3 Aggregate Demand and Aggregate Supply analysis",
+      "target_topic": "4.3 Aggregate Demand and Aggregate Supply analysis",
+      "group_id": "EC_W22_13_21",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "4.3 Aggregate Demand and Aggregate Supply analysis",
+      "target_topic": "4.3 Aggregate Demand and Aggregate Supply analysis",
+      "group_id": "EC_W22_13_24",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "5.2 Fiscal policy",
+      "target_topic": "5.2 Fiscal policy",
+      "group_id": "EC_W22_13_22",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "6.1 The reasons for international trade",
+      "target_topic": "6.1 The reasons for international trade",
+      "group_id": "EC_W22_13_23",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "6.3 Current account of the balance of payments",
+      "target_topic": "6.3 Current account of the balance of payments",
+      "group_id": "EC_W22_13_25",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "4.6 Price stability",
+      "target_topic": "4.6 Price stability",
+      "group_id": "EC_W22_13_26",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "4.6 Price stability",
+      "target_topic": "4.6 Price stability",
+      "group_id": "EC_W22_13_27",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "4.6 Price stability",
+      "target_topic": "4.6 Price stability",
+      "group_id": "EC_W22_13_28",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "5.3 Monetary policy",
+      "target_topic": "5.3 Monetary policy",
+      "group_id": "EC_W22_13_29",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    },
+    {
+      "source_file": "ASQuestions_W22_13.json",
+      "source_topic": "5.1 Government macroeconomic policy objectives",
+      "target_topic": "5.1 Government macroeconomic policy objectives",
+      "group_id": "EC_W22_13_30",
+      "question_count": 1,
+      "action": "add",
+      "reason": "exact"
+    }
+  ],
+  "issues": []
+}

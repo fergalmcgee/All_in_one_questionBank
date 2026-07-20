@@ -1,0 +1,972 @@
+{
+  "application": "Question Bank Importer",
+  "application_version": "1.4",
+  "created_at": "2026-07-19T01:16:54",
+  "master_path": "/Users/fergal.mcgee/Documents/Projects/QuestionBankTest/ECIG/IGCSEEconomics.json",
+  "backup_path": "/Users/fergal.mcgee/Documents/Projects/QuestionBankTest/ECIG/backups/IGCSEEconomics_20260719_011654_before_duplicate_cleanup.json",
+  "removed_count": 32,
+  "empty_groups_removed": [
+    {
+      "topic": "1.2 Factors of production",
+      "group_id": "EC_W22_13_02"
+    },
+    {
+      "topic": "1.2 Factors of production",
+      "group_id": "EC_W22_12_02"
+    },
+    {
+      "topic": "1.3 Opportunity cost",
+      "group_id": "EC_W22_12_01"
+    },
+    {
+      "topic": "1.3 Opportunity cost",
+      "group_id": "EC_S22_12_02"
+    },
+    {
+      "topic": "1.3 Opportunity cost",
+      "group_id": "EC_S22_13_02"
+    },
+    {
+      "topic": "3.1 Money and banking",
+      "group_id": "EC_W22_13_10"
+    },
+    {
+      "topic": "3.1 Money and banking",
+      "group_id": "EC_W22_13_09"
+    },
+    {
+      "topic": "3.1 Money and banking",
+      "group_id": "EC_W22_12_10"
+    },
+    {
+      "topic": "3.1 Money and banking",
+      "group_id": "EC_W22_12_09"
+    },
+    {
+      "topic": "3.2 Households",
+      "group_id": "EC_W22_13_11"
+    },
+    {
+      "topic": "3.2 Households",
+      "group_id": "EC_W22_12_11"
+    },
+    {
+      "topic": "3.3 Workers",
+      "group_id": "EC_W22_13_12"
+    },
+    {
+      "topic": "3.3 Workers",
+      "group_id": "EC_W22_12_12"
+    },
+    {
+      "topic": "4.5 Economic growth",
+      "group_id": "EC_S21_12_21"
+    },
+    {
+      "topic": "4.5 Economic growth",
+      "group_id": "EC_S21_13_21"
+    },
+    {
+      "topic": "4.6 Employment and unemployment",
+      "group_id": "EC_S21_12_22"
+    },
+    {
+      "topic": "4.6 Employment and unemployment",
+      "group_id": "EC_S21_13_22"
+    },
+    {
+      "topic": "4.7 Inflation",
+      "group_id": "EC_S21_12_23"
+    },
+    {
+      "topic": "4.7 Inflation",
+      "group_id": "EC_S21_13_23"
+    },
+    {
+      "topic": "5.1 Living standards",
+      "group_id": "EC_S21_12_26"
+    },
+    {
+      "topic": "5.1 Living standards",
+      "group_id": "EC_S21_13_26"
+    },
+    {
+      "topic": "5.1 Living standards",
+      "group_id": "EC_S22_12_26"
+    },
+    {
+      "topic": "5.1 Living standards",
+      "group_id": "EC_S22_13_26"
+    },
+    {
+      "topic": "5.2 Poverty",
+      "group_id": "EC_S21_12_25"
+    },
+    {
+      "topic": "5.2 Poverty",
+      "group_id": "EC_S21_13_25"
+    },
+    {
+      "topic": "5.3 Population",
+      "group_id": "EC_S21_12_24"
+    },
+    {
+      "topic": "5.3 Population",
+      "group_id": "EC_S21_13_24"
+    },
+    {
+      "topic": "6.4 Current account of the balance of payments",
+      "group_id": "EC_W22_13_28"
+    },
+    {
+      "topic": "6.4 Current account of the balance of payments",
+      "group_id": "EC_W22_13_27"
+    },
+    {
+      "topic": "6.4 Current account of the balance of payments",
+      "group_id": "EC_W22_12_28"
+    },
+    {
+      "topic": "6.4 Current account of the balance of payments",
+      "group_id": "EC_S21_12_30"
+    },
+    {
+      "topic": "6.4 Current account of the balance of payments",
+      "group_id": "EC_S21_13_30"
+    }
+  ],
+  "removed_questions": [
+    {
+      "topic": "6.4 Current account of the balance of payments",
+      "group_id": "EC_W22_13_28",
+      "question": {
+        "question_id": "EC_W22_13_28",
+        "question_text": "Vietnamese companies buy insurance from companies in the US. How will this transaction be recorded in the Vietnamese balance of payments?",
+        "images": [
+          "images/questions22/EC_W22_13_28.png"
+        ],
+        "answer_images": [
+          "images/answers22/EC_W22_13_28A.png"
+        ],
+        "points": 1,
+        "paper": "November 2022",
+        "component": 13,
+        "difficulty": "medium",
+        "tags": [
+          "Multiple Choice",
+          "6. International trade and globalisation",
+          "6.4 Current account of the balance of payments",
+          "Trade in services",
+          "IGCSE",
+          "Answer C"
+        ]
+      }
+    },
+    {
+      "topic": "6.4 Current account of the balance of payments",
+      "group_id": "EC_W22_13_27",
+      "question": {
+        "question_id": "EC_W22_13_27",
+        "question_text": "The table shows some details from a country’s balance of payments. The country has no secondary income. What is the country’s balance on its current account?",
+        "images": [
+          "images/questions22/EC_W22_13_27.png"
+        ],
+        "answer_images": [
+          "images/answers22/EC_W22_13_27A.png"
+        ],
+        "points": 1,
+        "paper": "November 2022",
+        "component": 13,
+        "difficulty": "hard",
+        "tags": [
+          "Multiple Choice",
+          "6. International trade and globalisation",
+          "6.4 Current account of the balance of payments",
+          "Calculating the current account balance",
+          "IGCSE",
+          "Answer A"
+        ]
+      }
+    },
+    {
+      "topic": "6.4 Current account of the balance of payments",
+      "group_id": "EC_W22_12_28",
+      "question": {
+        "question_id": "EC_W22_12_28",
+        "question_text": "Vietnamese companies buy insurance from companies in the US. How will this transaction be recorded in the Vietnamese balance of payments?",
+        "images": [
+          "images/questions22/EC_W22_12_28.png"
+        ],
+        "answer_images": [
+          "images/answers22/EC_W22_12_28A.png"
+        ],
+        "points": 1,
+        "paper": "November 2022",
+        "component": 12,
+        "difficulty": "medium",
+        "tags": [
+          "Multiple Choice",
+          "6. International trade and globalisation",
+          "6.4 Current account of the balance of payments",
+          "Trade in services",
+          "IGCSE",
+          "Answer C"
+        ]
+      }
+    },
+    {
+      "topic": "6.4 Current account of the balance of payments",
+      "group_id": "EC_S21_12_30",
+      "question": {
+        "question_id": "EC_S21_12_30",
+        "question_text": "A country has a deficit on its current account of its balance of payments. What could increase the size of its deficit?",
+        "images": [
+          "images/questions21/EC_S21_12_30.png"
+        ],
+        "answer_images": [
+          "images/answers21/EC_S21_12_30A.png"
+        ],
+        "points": 1,
+        "paper": "Summer 2021",
+        "component": 12,
+        "difficulty": "medium",
+        "tags": [
+          "Multiple Choice",
+          "6. International trade and globalisation",
+          "6.4 Current account of the balance of payments",
+          "Causes of a larger current account deficit",
+          "IGCSE",
+          "Answer D"
+        ]
+      }
+    },
+    {
+      "topic": "6.4 Current account of the balance of payments",
+      "group_id": "EC_S21_13_30",
+      "question": {
+        "question_id": "EC_S21_13_30",
+        "question_text": "A country has a deficit on its current account of its balance of payments. What could increase the size of its deficit?",
+        "images": [
+          "images/questions21/EC_S21_13_30.png"
+        ],
+        "answer_images": [
+          "images/answers21/EC_S21_13_30A.png"
+        ],
+        "points": 1,
+        "paper": "Summer 2021",
+        "component": 13,
+        "difficulty": "medium",
+        "tags": [
+          "Multiple Choice",
+          "6. International trade and globalisation",
+          "6.4 Current account of the balance of payments",
+          "Causes of a larger current account deficit",
+          "IGCSE",
+          "Answer D"
+        ]
+      }
+    },
+    {
+      "topic": "5.3 Population",
+      "group_id": "EC_S21_12_24",
+      "question": {
+        "question_id": "EC_S21_12_24",
+        "question_text": "The diagrams show birth rate (BR) and death rate (DR) in three countries, X, Y and Z, in two years, 1 and 2. There was no migration. Where was there a rise in population in year 1 and a fall in population in year 2?",
+        "images": [
+          "images/questions21/EC_S21_12_24.png"
+        ],
+        "answer_images": [
+          "images/answers21/EC_S21_12_24A.png"
+        ],
+        "points": 1,
+        "paper": "Summer 2021",
+        "component": 12,
+        "difficulty": "hard",
+        "tags": [
+          "Multiple Choice",
+          "5. Economic development",
+          "5.3 Population",
+          "Birth rates, death rates and population change",
+          "IGCSE",
+          "Answer D"
+        ]
+      }
+    },
+    {
+      "topic": "5.3 Population",
+      "group_id": "EC_S21_13_24",
+      "question": {
+        "question_id": "EC_S21_13_24",
+        "question_text": "The diagrams show birth rate (BR) and death rate (DR) in three countries, X, Y and Z, in two years, 1 and 2. There was no migration. Where was there a rise in population in year 1 and a fall in population in year 2?",
+        "images": [
+          "images/questions21/EC_S21_13_24.png"
+        ],
+        "answer_images": [
+          "images/answers21/EC_S21_13_24A.png"
+        ],
+        "points": 1,
+        "paper": "Summer 2021",
+        "component": 13,
+        "difficulty": "hard",
+        "tags": [
+          "Multiple Choice",
+          "5. Economic development",
+          "5.3 Population",
+          "Birth rates, death rates and population change",
+          "IGCSE",
+          "Answer D"
+        ]
+      }
+    },
+    {
+      "topic": "5.2 Poverty",
+      "group_id": "EC_S21_12_25",
+      "question": {
+        "question_id": "EC_S21_12_25",
+        "question_text": "The richest 60% of the population of a high-income economy received an increase in income. The income of the rest of the population did not change. What happened to absolute and relative poverty?",
+        "images": [
+          "images/questions21/EC_S21_12_25.png"
+        ],
+        "answer_images": [
+          "images/answers21/EC_S21_12_25A.png"
+        ],
+        "points": 1,
+        "paper": "Summer 2021",
+        "component": 12,
+        "difficulty": "medium",
+        "tags": [
+          "Multiple Choice",
+          "5. Economic development",
+          "5.2 Poverty",
+          "Absolute and relative poverty",
+          "IGCSE",
+          "Answer C"
+        ]
+      }
+    },
+    {
+      "topic": "5.2 Poverty",
+      "group_id": "EC_S21_13_25",
+      "question": {
+        "question_id": "EC_S21_13_25",
+        "question_text": "The richest 60% of the population of a high-income economy received an increase in income. The income of the rest of the population did not change. What happened to absolute and relative poverty?",
+        "images": [
+          "images/questions21/EC_S21_13_25.png"
+        ],
+        "answer_images": [
+          "images/answers21/EC_S21_13_25A.png"
+        ],
+        "points": 1,
+        "paper": "Summer 2021",
+        "component": 13,
+        "difficulty": "medium",
+        "tags": [
+          "Multiple Choice",
+          "5. Economic development",
+          "5.2 Poverty",
+          "Absolute and relative poverty",
+          "IGCSE",
+          "Answer C"
+        ]
+      }
+    },
+    {
+      "topic": "5.1 Living standards",
+      "group_id": "EC_S21_12_26",
+      "question": {
+        "question_id": "EC_S21_12_26",
+        "question_text": "Gross Domestic Product (GDP) is a better measure of comparative living standards when it is adjusted for the effects of",
+        "images": [
+          "images/questions21/EC_S21_12_26.png"
+        ],
+        "answer_images": [
+          "images/answers21/EC_S21_12_26A.png"
+        ],
+        "points": 1,
+        "paper": "Summer 2021",
+        "component": 12,
+        "difficulty": "easy",
+        "tags": [
+          "Multiple Choice",
+          "5. Economic development",
+          "5.1 Living standards",
+          "GDP and comparative living standards",
+          "IGCSE",
+          "Answer D"
+        ]
+      }
+    },
+    {
+      "topic": "5.1 Living standards",
+      "group_id": "EC_S21_13_26",
+      "question": {
+        "question_id": "EC_S21_13_26",
+        "question_text": "Gross Domestic Product (GDP) is a better measure of comparative living standards when it is adjusted for the effects of",
+        "images": [
+          "images/questions21/EC_S21_13_26.png"
+        ],
+        "answer_images": [
+          "images/answers21/EC_S21_13_26A.png"
+        ],
+        "points": 1,
+        "paper": "Summer 2021",
+        "component": 13,
+        "difficulty": "easy",
+        "tags": [
+          "Multiple Choice",
+          "5. Economic development",
+          "5.1 Living standards",
+          "GDP and comparative living standards",
+          "IGCSE",
+          "Answer D"
+        ]
+      }
+    },
+    {
+      "topic": "5.1 Living standards",
+      "group_id": "EC_S22_12_26",
+      "question": {
+        "question_id": "EC_S22_12_26",
+        "question_text": "The table shows some economic indicators. Which increase in the first indicator is most likely to lead to an increase in the second indicator?",
+        "images": [
+          "images/questions22/EC_S22_12_26.png"
+        ],
+        "answer_images": [
+          "images/answers22/EC_S22_12_26A.png"
+        ],
+        "points": 1,
+        "paper": "Summer 2022",
+        "component": 12,
+        "difficulty": "medium",
+        "tags": [
+          "Multiple Choice",
+          "5. Economic development",
+          "5.1 Living standards",
+          "Productivity and living standards",
+          "IGCSE",
+          "Answer D"
+        ]
+      }
+    },
+    {
+      "topic": "5.1 Living standards",
+      "group_id": "EC_S22_13_26",
+      "question": {
+        "question_id": "EC_S22_13_26",
+        "question_text": "The table shows some economic indicators. Which increase in the first indicator is most likely to lead to an increase in the second indicator?",
+        "images": [
+          "images/questions22/EC_S22_13_26.png"
+        ],
+        "answer_images": [
+          "images/answers22/EC_S22_13_26A.png"
+        ],
+        "points": 1,
+        "paper": "Summer 2022",
+        "component": 13,
+        "difficulty": "medium",
+        "tags": [
+          "Multiple Choice",
+          "5. Economic development",
+          "5.1 Living standards",
+          "Productivity and living standards",
+          "IGCSE",
+          "Answer D"
+        ]
+      }
+    },
+    {
+      "topic": "4.7 Inflation",
+      "group_id": "EC_S21_12_23",
+      "question": {
+        "question_id": "EC_S21_12_23",
+        "question_text": "In a year, two changes occurred in a company. Company directors’ salaries increased by 15%. Office workers’ wages increased by 5%. The rate of inflation was 3.4%. What happened to real income?",
+        "images": [
+          "images/questions21/EC_S21_12_23.png"
+        ],
+        "answer_images": [
+          "images/answers21/EC_S21_12_23A.png"
+        ],
+        "points": 1,
+        "paper": "Summer 2021",
+        "component": 12,
+        "difficulty": "medium",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "4.7 Inflation",
+          "Nominal and real income",
+          "IGCSE",
+          "Answer D"
+        ]
+      }
+    },
+    {
+      "topic": "4.7 Inflation",
+      "group_id": "EC_S21_13_23",
+      "question": {
+        "question_id": "EC_S21_13_23",
+        "question_text": "In a year, two changes occurred in a company. Company directors’ salaries increased by 15%. Office workers’ wages increased by 5%. The rate of inflation was 3.4%. What happened to real income?",
+        "images": [
+          "images/questions21/EC_S21_13_23.png"
+        ],
+        "answer_images": [
+          "images/answers21/EC_S21_13_23A.png"
+        ],
+        "points": 1,
+        "paper": "Summer 2021",
+        "component": 13,
+        "difficulty": "medium",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "4.7 Inflation",
+          "Nominal and real income",
+          "IGCSE",
+          "Answer D"
+        ]
+      }
+    },
+    {
+      "topic": "4.6 Employment and unemployment",
+      "group_id": "EC_S21_12_22",
+      "question": {
+        "question_id": "EC_S21_12_22",
+        "question_text": "The table compares the distribution of employment in selected industries in two years. How did the distribution of employment change between year 1 and year 2?",
+        "images": [
+          "images/questions21/EC_S21_12_22.png"
+        ],
+        "answer_images": [
+          "images/answers21/EC_S21_12_22A.png"
+        ],
+        "points": 1,
+        "paper": "Summer 2021",
+        "component": 12,
+        "difficulty": "medium",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "4.6 Employment and unemployment",
+          "Sectoral distribution of employment",
+          "IGCSE",
+          "Answer B"
+        ]
+      }
+    },
+    {
+      "topic": "4.6 Employment and unemployment",
+      "group_id": "EC_S21_13_22",
+      "question": {
+        "question_id": "EC_S21_13_22",
+        "question_text": "The table compares the distribution of employment in selected industries in two years. How did the distribution of employment change between year 1 and year 2?",
+        "images": [
+          "images/questions21/EC_S21_13_22.png"
+        ],
+        "answer_images": [
+          "images/answers21/EC_S21_13_22A.png"
+        ],
+        "points": 1,
+        "paper": "Summer 2021",
+        "component": 13,
+        "difficulty": "medium",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "4.6 Employment and unemployment",
+          "Sectoral distribution of employment",
+          "IGCSE",
+          "Answer B"
+        ]
+      }
+    },
+    {
+      "topic": "4.5 Economic growth",
+      "group_id": "EC_S21_12_21",
+      "question": {
+        "question_id": "EC_S21_12_21",
+        "question_text": "Economic growth can be defined as",
+        "images": [
+          "images/questions21/EC_S21_12_21.png"
+        ],
+        "answer_images": [
+          "images/answers21/EC_S21_12_21A.png"
+        ],
+        "points": 1,
+        "paper": "Summer 2021",
+        "component": 12,
+        "difficulty": "easy",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "4.5 Economic growth",
+          "Definition of economic growth",
+          "IGCSE",
+          "Answer D"
+        ]
+      }
+    },
+    {
+      "topic": "4.5 Economic growth",
+      "group_id": "EC_S21_13_21",
+      "question": {
+        "question_id": "EC_S21_13_21",
+        "question_text": "Economic growth can be defined as",
+        "images": [
+          "images/questions21/EC_S21_13_21.png"
+        ],
+        "answer_images": [
+          "images/answers21/EC_S21_13_21A.png"
+        ],
+        "points": 1,
+        "paper": "Summer 2021",
+        "component": 13,
+        "difficulty": "easy",
+        "tags": [
+          "Multiple Choice",
+          "4. Government and the macroeconomy",
+          "4.5 Economic growth",
+          "Definition of economic growth",
+          "IGCSE",
+          "Answer D"
+        ]
+      }
+    },
+    {
+      "topic": "3.3 Workers",
+      "group_id": "EC_W22_13_12",
+      "question": {
+        "question_id": "EC_W22_13_12",
+        "question_text": "A musician has a choice of playing for an orchestra in either Germany or England. Which combination of incomes and cost of living is most likely to cause her to choose the German orchestra?",
+        "images": [
+          "images/questions22/EC_W22_13_12.png"
+        ],
+        "answer_images": [
+          "images/answers22/EC_W22_13_12A.png"
+        ],
+        "points": 1,
+        "paper": "November 2022",
+        "component": 13,
+        "difficulty": "medium",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "3.3 Workers",
+          "Income, cost of living and occupational choice",
+          "IGCSE",
+          "Answer D"
+        ]
+      }
+    },
+    {
+      "topic": "3.3 Workers",
+      "group_id": "EC_W22_12_12",
+      "question": {
+        "question_id": "EC_W22_12_12",
+        "question_text": "A musician has a choice of playing for an orchestra in either Germany or England. Which combination of incomes and cost of living is most likely to cause her to choose the German orchestra?",
+        "images": [
+          "images/questions22/EC_W22_12_12.png"
+        ],
+        "answer_images": [
+          "images/answers22/EC_W22_12_12A.png"
+        ],
+        "points": 1,
+        "paper": "November 2022",
+        "component": 12,
+        "difficulty": "medium",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "3.3 Workers",
+          "Income, cost of living and occupational choice",
+          "IGCSE",
+          "Answer D"
+        ]
+      }
+    },
+    {
+      "topic": "3.2 Households",
+      "group_id": "EC_W22_13_11",
+      "question": {
+        "question_id": "EC_W22_13_11",
+        "question_text": "Which statement about different income groups is correct?",
+        "images": [
+          "images/questions22/EC_W22_13_11.png"
+        ],
+        "answer_images": [
+          "images/answers22/EC_W22_13_11A.png"
+        ],
+        "points": 1,
+        "paper": "November 2022",
+        "component": 13,
+        "difficulty": "easy",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "3.2 Households",
+          "Income and saving",
+          "IGCSE",
+          "Answer D"
+        ]
+      }
+    },
+    {
+      "topic": "3.2 Households",
+      "group_id": "EC_W22_12_11",
+      "question": {
+        "question_id": "EC_W22_12_11",
+        "question_text": "Which statement about different income groups is correct?",
+        "images": [
+          "images/questions22/EC_W22_12_11.png"
+        ],
+        "answer_images": [
+          "images/answers22/EC_W22_12_11A.png"
+        ],
+        "points": 1,
+        "paper": "November 2022",
+        "component": 12,
+        "difficulty": "easy",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "3.2 Households",
+          "Income and saving",
+          "IGCSE",
+          "Answer D"
+        ]
+      }
+    },
+    {
+      "topic": "3.1 Money and banking",
+      "group_id": "EC_W22_13_10",
+      "question": {
+        "question_id": "EC_W22_13_10",
+        "question_text": "Which advantage do coins have that makes them more suitable than paper banknotes to act as money?",
+        "images": [
+          "images/questions22/EC_W22_13_10.png"
+        ],
+        "answer_images": [
+          "images/answers22/EC_W22_13_10A.png"
+        ],
+        "points": 1,
+        "paper": "November 2022",
+        "component": 13,
+        "difficulty": "easy",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "3.1 Money and banking",
+          "Characteristics of money",
+          "IGCSE",
+          "Answer B"
+        ]
+      }
+    },
+    {
+      "topic": "3.1 Money and banking",
+      "group_id": "EC_W22_13_09",
+      "question": {
+        "question_id": "EC_W22_13_09",
+        "question_text": "Which organisations can directly fund the growth of firms?",
+        "images": [
+          "images/questions22/EC_W22_13_09.png"
+        ],
+        "answer_images": [
+          "images/answers22/EC_W22_13_09A.png"
+        ],
+        "points": 1,
+        "paper": "November 2022",
+        "component": 13,
+        "difficulty": "medium",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "3.1 Money and banking",
+          "Sources of finance for firms",
+          "IGCSE",
+          "Answer B"
+        ]
+      }
+    },
+    {
+      "topic": "3.1 Money and banking",
+      "group_id": "EC_W22_12_10",
+      "question": {
+        "question_id": "EC_W22_12_10",
+        "question_text": "Which advantage do coins have that makes them more suitable than paper banknotes to act as money?",
+        "images": [
+          "images/questions22/EC_W22_12_10.png"
+        ],
+        "answer_images": [
+          "images/answers22/EC_W22_12_10A.png"
+        ],
+        "points": 1,
+        "paper": "November 2022",
+        "component": 12,
+        "difficulty": "easy",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "3.1 Money and banking",
+          "Characteristics of money",
+          "IGCSE",
+          "Answer B"
+        ]
+      }
+    },
+    {
+      "topic": "3.1 Money and banking",
+      "group_id": "EC_W22_12_09",
+      "question": {
+        "question_id": "EC_W22_12_09",
+        "question_text": "Which organisations can directly fund the growth of firms?",
+        "images": [
+          "images/questions22/EC_W22_12_09.png"
+        ],
+        "answer_images": [
+          "images/answers22/EC_W22_12_09A.png"
+        ],
+        "points": 1,
+        "paper": "November 2022",
+        "component": 12,
+        "difficulty": "medium",
+        "tags": [
+          "Multiple Choice",
+          "3. Microeconomic decision-makers",
+          "3.1 Money and banking",
+          "Sources of finance for firms",
+          "IGCSE",
+          "Answer B"
+        ]
+      }
+    },
+    {
+      "topic": "1.3 Opportunity cost",
+      "group_id": "EC_W22_12_01",
+      "question": {
+        "question_id": "EC_W22_12_01",
+        "question_text": "The Chinese government is concerned about the level of poverty and the need for more resources in low-income regions of the country. As a result, it is increasing its expenditure in those regions and reducing it in high-income regions. Which economic concept does this government policy illustrate?",
+        "images": [
+          "images/questions22/EC_W22_12_01.png"
+        ],
+        "answer_images": [
+          "images/answers22/EC_W22_12_01A.png"
+        ],
+        "points": 1,
+        "paper": "November 2022",
+        "component": 12,
+        "difficulty": "medium",
+        "tags": [
+          "Multiple Choice",
+          "1. The basic economic problem",
+          "1.3 Opportunity cost",
+          "Government spending and opportunity cost",
+          "IGCSE",
+          "Answer C"
+        ]
+      }
+    },
+    {
+      "topic": "1.3 Opportunity cost",
+      "group_id": "EC_S22_12_02",
+      "question": {
+        "question_id": "EC_S22_12_02",
+        "question_text": "A student has nothing to do on a Friday evening. She withdraws $5 from the $100 she has in a savings account and buys a present to take to a party, to which admission is free. What does this involve?",
+        "images": [
+          "images/questions22/EC_S22_12_02.png"
+        ],
+        "answer_images": [
+          "images/answers22/EC_S22_12_02A.png"
+        ],
+        "points": 1,
+        "paper": "Summer 2022",
+        "component": 12,
+        "difficulty": "medium",
+        "tags": [
+          "Multiple Choice",
+          "1. The basic economic problem",
+          "1.3 Opportunity cost",
+          "Identifying opportunity cost",
+          "IGCSE",
+          "Answer B"
+        ]
+      }
+    },
+    {
+      "topic": "1.3 Opportunity cost",
+      "group_id": "EC_S22_13_02",
+      "question": {
+        "question_id": "EC_S22_13_02",
+        "question_text": "A student has nothing to do on a Friday evening. She withdraws $5 from the $100 she has in a savings account and buys a present to take to a party, to which admission is free. What does this involve?",
+        "images": [
+          "images/questions22/EC_S22_13_02.png"
+        ],
+        "answer_images": [
+          "images/answers22/EC_S22_13_02A.png"
+        ],
+        "points": 1,
+        "paper": "Summer 2022",
+        "component": 13,
+        "difficulty": "medium",
+        "tags": [
+          "Multiple Choice",
+          "1. The basic economic problem",
+          "1.3 Opportunity cost",
+          "Identifying opportunity cost",
+          "IGCSE",
+          "Answer B"
+        ]
+      }
+    },
+    {
+      "topic": "1.2 Factors of production",
+      "group_id": "EC_W22_13_02",
+      "question": {
+        "question_id": "EC_W22_13_02",
+        "question_text": "An airline needs people and equipment. These can be divided into factors of production. What is allocated to its correct factor of production?",
+        "images": [
+          "images/questions22/EC_W22_13_02.png"
+        ],
+        "answer_images": [
+          "images/answers22/EC_W22_13_02A.png"
+        ],
+        "points": 1,
+        "paper": "November 2022",
+        "component": 13,
+        "difficulty": "easy",
+        "tags": [
+          "Multiple Choice",
+          "1. The basic economic problem",
+          "1.2 Factors of production",
+          "Classifying factors of production",
+          "IGCSE",
+          "Answer A"
+        ]
+      }
+    },
+    {
+      "topic": "1.2 Factors of production",
+      "group_id": "EC_W22_12_02",
+      "question": {
+        "question_id": "EC_W22_12_02",
+        "question_text": "An airline needs people and equipment. These can be divided into factors of production. What is allocated to its correct factor of production?",
+        "images": [
+          "images/questions22/EC_W22_12_02.png"
+        ],
+        "answer_images": [
+          "images/answers22/EC_W22_12_02A.png"
+        ],
+        "points": 1,
+        "paper": "November 2022",
+        "component": 12,
+        "difficulty": "easy",
+        "tags": [
+          "Multiple Choice",
+          "1. The basic economic problem",
+          "1.2 Factors of production",
+          "Classifying factors of production",
+          "IGCSE",
+          "Answer A"
+        ]
+      }
+    }
+  ]
+}
