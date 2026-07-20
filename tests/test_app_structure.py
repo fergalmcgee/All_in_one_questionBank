@@ -53,12 +53,20 @@ class AppStructureTests(unittest.TestCase):
         )
         csas_response = client.get("/bank/CSAS")
         self.assertEqual(csas_response.status_code, 200)
-        self.assertIn("mailto:fergalmcgee@gmail.com", csas_response.get_data(as_text=True))
-        self.assertIn('class="contact-link__icon"', csas_response.get_data(as_text=True))
+        csas_content = csas_response.get_data(as_text=True)
+        self.assertIn("mailto:fergalmcgee@gmail.com", csas_content)
+        self.assertIn('class="contact-link__icon"', csas_content)
+        self.assertIn(
+            'rel="canonical" href="https://qb.papercuts.school/bank/CSAS"',
+            csas_content,
+        )
+        self.assertIn("https://review.papercuts.school/practice/CSAS", csas_content)
         self.assertEqual(client.get("/bank/ECAS").status_code, 200)
         self.assertEqual(client.get("/bank/ECIG").status_code, 200)
         self.assertEqual(client.get("/robots.txt").status_code, 200)
-        self.assertEqual(client.get("/sitemap.xml").status_code, 200)
+        sitemap_content = client.get("/sitemap.xml").get_data(as_text=True)
+        self.assertIn("/bank/CSAS", sitemap_content)
+        self.assertNotIn("/practice/CSAS", sitemap_content)
 
     def test_question_bank_manual_builder_has_topic_bulk_controls(self) -> None:
         response = question_bank_app.test_client().get("/bank/CSAS")
@@ -164,12 +172,27 @@ class AppStructureTests(unittest.TestCase):
 
     def test_student_practice_core_routes(self) -> None:
         client = student_practice_app.test_client()
-        self.assertEqual(client.get("/").status_code, 302)
-        self.assertEqual(client.get("/practice/CSAS").status_code, 200)
+        landing_response = client.get("/")
+        self.assertEqual(landing_response.status_code, 200)
+        self.assertIn(
+            "Practise questions and track your marks",
+            landing_response.get_data(as_text=True),
+        )
+        practice_response = client.get("/practice/CSAS")
+        self.assertEqual(practice_response.status_code, 200)
+        practice_content = practice_response.get_data(as_text=True)
+        self.assertIn("Cambridge AS Computer Science Practice Bank", practice_content)
+        self.assertIn(
+            'rel="canonical" href="https://review.papercuts.school/practice/CSAS"',
+            practice_content,
+        )
+        self.assertIn("https://qb.papercuts.school/bank/CSAS", practice_content)
         self.assertEqual(client.get("/practice/ECAS").status_code, 200)
         self.assertEqual(client.get("/practice/ECIG").status_code, 200)
         self.assertEqual(client.get("/robots.txt").status_code, 200)
-        self.assertEqual(client.get("/sitemap.xml").status_code, 200)
+        sitemap_content = client.get("/sitemap.xml").get_data(as_text=True)
+        self.assertIn("/practice/CSAS", sitemap_content)
+        self.assertNotIn("/bank/CSAS", sitemap_content)
 
     def test_student_practice_group_route_returns_parts(self) -> None:
         questions = student_practice_module.load_questions_data("CSAS")

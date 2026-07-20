@@ -3,7 +3,9 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{{ bank_label }} Practice</title>
+    <title>{{ page_title }}</title>
+    <meta name="description" content="{{ page_description }}" />
+    <link rel="canonical" href="{{ canonical_url }}" />
     <link
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap"
@@ -151,6 +153,22 @@
         background: rgba(56, 189, 248, 0.18);
         color: var(--text-main);
         border-color: rgba(56, 189, 248, 0.45);
+      }
+      .teacher-link {
+        display: inline-flex;
+        align-items: center;
+        padding: 9px 13px;
+        border: 1px solid rgba(56, 189, 248, 0.34);
+        border-radius: 999px;
+        background: rgba(56, 189, 248, 0.1);
+        color: var(--accent);
+        font-weight: 700;
+        text-decoration: none;
+      }
+      .teacher-link:hover {
+        border-color: rgba(56, 189, 248, 0.62);
+        background: rgba(56, 189, 248, 0.17);
+        color: var(--text-main);
       }
       .controls {
         display: flex;
@@ -566,6 +584,11 @@
           </p>
           <p style="margin: 8px 0 0; color: var(--text-subtle); font-size: 0.92rem;">
             Generate a practice set first, then download that exact question paper and answer paper as PDFs.
+          </p>
+          <p style="margin: 12px 0 0;">
+            <a class="teacher-link" href="{{ cross_site_url }}">
+              Teacher? Build a customised paper →
+            </a>
           </p>
         </div>
         <div class="bank-switch">

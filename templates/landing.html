@@ -3,11 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Question Banks · Paper Cuts</title>
+    <title>{{ page_title }}</title>
     <meta
       name="description"
-      content="Browse Paper Cuts question banks and generate classroom-ready worksheets in minutes."
+      content="{{ page_description }}"
     />
+    <link rel="canonical" href="{{ canonical_url }}" />
     <link
       rel="icon"
       type="image/png"
@@ -36,21 +37,33 @@
             decoding="async"
           />
         </div>
-        <h1 class="hero__title">Choose a question bank</h1>
+        {% if site_variant == 'student' %}
+        <div class="hero__eyebrow">Paper Cuts Review</div>
+        <h1 class="hero__title">Practise questions and track your marks</h1>
         <p class="hero__subtitle">
-          Select a subject to dive into its question library, manage notes, and
-          generate tailored papers on the fly.
+          Choose a Cambridge subject, practise questions by topic, reveal the
+          mark scheme and record your progress. No account is required.
         </p>
+        {% else %}
+        <div class="hero__eyebrow">For teachers</div>
+        <h1 class="hero__title">Build customised question papers</h1>
+        <p class="hero__subtitle">
+          Choose a Cambridge subject, find questions by topic or keyword, and
+          generate classroom-ready tests and worksheets in minutes.
+        </p>
+        {% endif %}
       </header>
 
       <section class="bank-grid" aria-label="Available question banks">
         {% for bank in banks %}
         <a
           class="bank-card glass"
-          href="{{ url_for('bank_home', bank_id=bank.id) }}"
+          href="{{ url_for('practice_home' if site_variant == 'student' else 'bank_home', bank_id=bank.id) }}"
         >
           <span class="bank-card__label">{{ bank.label }}</span>
-          <span class="bank-card__cta">Open bank →</span>
+          <span class="bank-card__cta"
+            >{{ 'Start practising' if site_variant == 'student' else 'Open question bank' }} →</span
+          >
         </a>
         {% endfor %}
       </section>

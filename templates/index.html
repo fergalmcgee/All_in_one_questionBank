@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{{ page_title }}</title>
     <meta name="description" content="{{ page_description }}" />
+    <link rel="canonical" href="{{ canonical_url }}" />
     <link
       rel="icon"
       type="image/png"
@@ -252,9 +253,10 @@
           </div>
           <h1 class="hero__title">{{ bank_label }}</h1>
           <p class="hero__subtitle">
-            You can create your paper manually, search by keywords to find
-            questions, or use the random selector. Create workbooks, worksheets,
-            and test papers in minutes.
+            Browse {{ topics|length }} syllabus topics, select questions manually
+            or search by keyword, and balance your paper using the available mark
+            totals. Preview your selection before exporting a classroom-ready
+            question paper and answer paper.
           </p>
           <div class="hero__cta">
             <button
@@ -264,6 +266,9 @@
             >
               Start manual
             </button>
+            <a class="btn btn--review" href="{{ cross_site_url }}">
+              Student practice →
+            </a>
             <script>
               function activateManualTab() {
                 const manualTabButton = document.querySelector(

@@ -29,7 +29,7 @@ CHECKS: list[Check] = [
     (
         "student_practice",
         [
-            ("/", 302),
+            ("/", 200),
             ("/practice/CSAS", 200),
             ("/robots.txt", 200),
             ("/sitemap.xml", 200),

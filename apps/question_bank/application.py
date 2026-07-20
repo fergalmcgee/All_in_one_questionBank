@@ -21,7 +21,6 @@ from pathlib import Path
 from shared.bank_content import (
     QUESTION_BANKS,
     build_bank_config as shared_build_bank_config,
-    default_bank_id,
     load_questions_data as shared_load_questions_data,
 )
 from shared.bank_context import build_template_context as shared_build_template_context
@@ -31,7 +30,6 @@ from shared.bank_generation import (
     select_questions_from_form as shared_select_questions_from_form,
 )
 from shared.bank_helpers import (
-    available_bank_options,
     build_question_lookup,
     calculate_difficulty_breakdown as shared_calculate_difficulty_breakdown,
     calculate_topic_points as shared_calculate_topic_points,
@@ -74,6 +72,8 @@ DEFAULT_TITLE_NOTES = (
     "Leave mark blank (Teachers use)"
 )
 REVIEW_STORAGE_DIR = os.path.join(BASE_DIR, 'review_logs')
+QUESTION_BANK_PUBLIC_URL = os.getenv("QUESTION_BANK_PUBLIC_URL", "https://qb.papercuts.school").rstrip("/")
+REVIEW_PUBLIC_URL = os.getenv("REVIEW_PUBLIC_URL", "https://review.papercuts.school").rstrip("/")
 # Create a Flask application instance
 app = Flask(
     __name__,
@@ -123,7 +123,7 @@ def _sitemap_urls():
     return shared_sitemap_urls(
         QUESTION_BANKS,
         index_url=url_for('index', _external=True),
-        practice_url=url_for('practice_root', _external=True),
+        practice_url=None,
         bank_url_for=lambda bank_id: url_for('bank_home', bank_id=bank_id, _external=True),
     )
 
@@ -216,23 +216,13 @@ def serve_bank_image(bank_id, filename):
 
 @app.route('/practice')
 def practice_root():
-    default_bank = default_bank_id()
-    return redirect(url_for('practice_home', bank_id=default_bank))
+    return redirect(f"{REVIEW_PUBLIC_URL}/")
 
 
 @app.route('/practice/<bank_id>')
 def practice_home(bank_id):
-    questions_data = load_questions_data(bank_id)
-    config = get_bank_config(bank_id)
-    topics = sorted(questions_data.keys())
-    available = available_bank_options(QUESTION_BANKS)
-    return render_template(
-        'practice.html',
-        bank_id=bank_id,
-        bank_label=config['label'],
-        topics=topics,
-        available_banks=available,
-    )
+    get_bank_config(bank_id)
+    return redirect(f"{REVIEW_PUBLIC_URL}/practice/{bank_id}")
 
 
 @app.route('/practice/<bank_id>/session')
@@ -326,7 +316,14 @@ def build_template_context(bank_id, questions_data=None, additional_data=None):
 @app.route('/')
 def index():
     landing_options = shared_landing_options(QUESTION_BANKS)
-    return render_template('landing.html', banks=landing_options)
+    return render_template(
+        'landing.html',
+        banks=landing_options,
+        site_variant='teacher',
+        page_title='Cambridge Question Bank and Test Generator | Paper Cuts',
+        page_description='Build customised Cambridge question papers and worksheets by subject, topic and marks with Paper Cuts.',
+        canonical_url=f"{QUESTION_BANK_PUBLIC_URL}/",
+    )
 
 
 def _build_base_additional(bank_id):
@@ -347,7 +344,12 @@ def _build_base_additional(bank_id):
 @app.route('/bank/<bank_id>')
 def bank_home(bank_id):
     questions_data = load_questions_data(bank_id)
-    context = build_template_context(bank_id, questions_data, additional_data=_build_base_additional(bank_id))
+    additional = _build_base_additional(bank_id)
+    additional.update({
+        'canonical_url': f"{QUESTION_BANK_PUBLIC_URL}/bank/{bank_id}",
+        'cross_site_url': f"{REVIEW_PUBLIC_URL}/practice/{bank_id}",
+    })
+    context = build_template_context(bank_id, questions_data, additional_data=additional)
     return render_template('index.html', **context)
 
 

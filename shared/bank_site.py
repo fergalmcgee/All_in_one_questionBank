@@ -14,10 +14,12 @@ def sitemap_urls(
     question_banks: Dict[str, Dict[str, Any]],
     *,
     index_url: str,
-    practice_url: str,
+    practice_url: str | None,
     bank_url_for: Callable[[str], str],
 ) -> List[str]:
-    urls = [index_url, practice_url]
+    urls = [index_url]
+    if practice_url:
+        urls.append(practice_url)
     for bank_id in question_banks.keys():
         urls.append(bank_url_for(bank_id))
     return urls

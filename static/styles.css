@@ -312,6 +312,18 @@ body.gallery-open::before {
   box-shadow: 0 22px 46px rgba(76, 184, 255, 0.36);
 }
 
+.btn--review {
+  border-color: rgba(34, 197, 94, 0.36);
+  background: rgba(34, 197, 94, 0.1);
+  color: #8ff0b1;
+  text-decoration: none;
+}
+
+.btn--review:hover {
+  border-color: rgba(34, 197, 94, 0.62);
+  background: rgba(34, 197, 94, 0.17);
+}
+
 .page--landing .shell {
   width: min(880px, 94vw);
 }

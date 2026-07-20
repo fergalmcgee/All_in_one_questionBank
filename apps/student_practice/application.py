@@ -77,6 +77,8 @@ DEFAULT_TITLE_NOTES = (
 STUDENT_DATA_DIR = os.path.join(BASE_DIR, 'student_records')
 STUDENT_UPLOAD_DIR = os.path.join(STUDENT_DATA_DIR, 'uploads')
 ALLOWED_UPLOAD_EXTENSIONS = {'.png', '.jpg', '.jpeg', '.gif', '.heic', '.heif', '.pdf'}
+QUESTION_BANK_PUBLIC_URL = os.getenv("QUESTION_BANK_PUBLIC_URL", "https://qb.papercuts.school").rstrip("/")
+REVIEW_PUBLIC_URL = os.getenv("REVIEW_PUBLIC_URL", "https://review.papercuts.school").rstrip("/")
 RATING_SCORES = {
     'correct': 1.0,
     'partial': 0.5,
@@ -132,8 +134,8 @@ def _sitemap_urls():
     return shared_sitemap_urls(
         QUESTION_BANKS,
         index_url=url_for('index', _external=True),
-        practice_url=url_for('practice_root', _external=True),
-        bank_url_for=lambda bank_id: url_for('bank_home', bank_id=bank_id, _external=True),
+        practice_url=None,
+        bank_url_for=lambda bank_id: url_for('practice_home', bank_id=bank_id, _external=True),
     )
 
 
@@ -475,8 +477,15 @@ def _clear_practice_responses(bank_id, *, student_id='', session_id=''):
 
 @app.route("/")
 def home():
-    default_bank = default_bank_id()
-    return redirect(url_for("practice_home", bank_id=default_bank))
+    landing_options = shared_landing_options(QUESTION_BANKS)
+    return render_template(
+        'landing.html',
+        banks=landing_options,
+        site_variant='student',
+        page_title='Cambridge Past-Paper Practice and Self-Marking | Paper Cuts',
+        page_description='Practise Cambridge questions by topic, reveal mark schemes, award your marks and track weak areas with Paper Cuts Review.',
+        canonical_url=f"{REVIEW_PUBLIC_URL}/",
+    )
 
 
 @app.route('/bank/<bank_id>/images/<path:filename>')
@@ -501,6 +510,10 @@ def practice_home(bank_id):
         'practice.html',
         bank_id=bank_id,
         bank_label=config['label'],
+        page_title=SEO_COPY.get(bank_id, {}).get('title', f"{config['label']} Practice | Paper Cuts"),
+        page_description=SEO_COPY.get(bank_id, {}).get('description', f"Practise {config['label']} questions with Paper Cuts."),
+        canonical_url=f"{REVIEW_PUBLIC_URL}/practice/{bank_id}",
+        cross_site_url=f"{QUESTION_BANK_PUBLIC_URL}/bank/{bank_id}",
         topics=topics,
         available_banks=available,
         practice_pdf_url=url_for('generate_practice_pdfs', bank_id=bank_id),
@@ -835,9 +848,8 @@ def _build_base_additional(bank_id):
 
 @app.route('/bank/<bank_id>')
 def bank_home(bank_id):
-    questions_data = load_questions_data(bank_id)
-    context = build_template_context(bank_id, questions_data, additional_data=_build_base_additional(bank_id))
-    return render_template('index.html', **context)
+    get_bank_config(bank_id)
+    return redirect(f"{QUESTION_BANK_PUBLIC_URL}/bank/{bank_id}")
 
 
 # Define the route for generating a PDF based on selected topics and points
